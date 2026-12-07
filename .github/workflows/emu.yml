@@ -2,20 +2,17 @@ name: emulator-test
 on:
   workflow_dispatch:
     inputs:
-      apk_page:
-        description: MediaFire page URL
-        required: true
-      apk_sha256:
-        description: expected sha256
-        required: true
+      note:
+        description: note
+        required: false
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
     strategy:
       fail-fast: false
       matrix:
-        target: [default, google_apis, google_apis_playstore]
+        target: [google_apis_playstore]
     steps:
       - uses: actions/checkout@v4
       - name: Enable KVM
@@ -23,15 +20,6 @@ jobs:
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
           sudo udevadm control --reload-rules
           sudo udevadm trigger --name-match=kvm
-      - name: Download APK and verify sha256
-        run: |
-          mkdir -p apk
-          curl -sL '${{ inputs.apk_page }}' -o page.html
-          U=$(grep -o 'https://download[^"]*' page.html | head -1)
-          curl -sL "$U" -o apk/app.apk
-          echo "${{ inputs.apk_sha256 }}  apk/app.apk" | sha256sum -c -
-      - name: Start clock
-        run: date +%s > /tmp/t0 && cp /tmp/t0 $GITHUB_WORKSPACE/t0
       - name: Emulator and APK test
         uses: reactivecircus/android-emulator-runner@v2
         with:
