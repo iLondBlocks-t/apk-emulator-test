@@ -21,7 +21,7 @@ printf 'mp_username:iLondAgent\n' > /tmp/options.txt; printf '1:Genisys:144.217.
 adb push /tmp/options.txt $D/options.txt </dev/null >> $L 2>&1; adb push /tmp/external_servers.txt $D/external_servers.txt </dev/null >> $L 2>&1
 adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 </dev/null >/dev/null 2>&1; sleep 18
 adb shell input tap 297 184 </dev/null; sleep 4; adb shell input tap 200 95 </dev/null; sleep 15
-adb shell input tap 575 20 </dev/null; sleep 4
+sleep 4
 adb exec-out screencap -p > /tmp/outrepo/boot/world.png </dev/null; st "join attempted"
 LAST=""; END=$(( $(date +%s)+19500 ))
 while [ $(date +%s) -lt $END ]; do
