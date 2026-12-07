@@ -13,9 +13,11 @@ while read -u 3 B URL SHA; do
   adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1
   sleep 30; shot 1menu
   tap 297 184; sleep 6; shot 2afterplay
-  tap 297 130; sleep 6; shot 3next
-  tap 297 184; sleep 8; shot 4next2
-  tap 297 184; sleep 25; shot 5world
+  tap 560 25; sleep 6; shot 3new
+  tap 297 290; sleep 6; shot 4a
+  tap 297 160; sleep 6; shot 5b
+  tap 297 290; sleep 40; shot 6c
+  tap 40 30; sleep 3; shot 7d
   adb shell pidof $P | tee -a out/summary.txt
   adb logcat -d > out/logcat$B.txt
   grep -iE 'FATAL|UnsatisfiedLink|SIGSEGV' out/logcat$B.txt | head -5 | tee -a out/summary.txt
