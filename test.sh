@@ -14,10 +14,10 @@ while read -u 3 B URL SHA; do
   adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1
   sleep 30; shot 1menu
   tap 297 184; sleep 6; shot 2play
-  tap 200 95; sleep 10; shot 3join10
-  sleep 20; shot 4join30
-  adb shell input keyevent 4 </dev/null; sleep 2; shot 5menu
-  tap 297 95 ; sleep 2
+  tap 200 95; sleep 20; shot 3join20
+  tap 575 20; sleep 4; shot 4closed
+  sleep 6; shot 5world
+  tap 320 160; sleep 3; shot 6tap
   adb logcat -d > out/logcat.txt
   adb shell cat $D/options.txt </dev/null | head -5
   adb shell ls $D </dev/null
