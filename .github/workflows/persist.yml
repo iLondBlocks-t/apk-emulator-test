@@ -22,7 +22,7 @@ jobs:
           git show origin/blob:blob.enc > /tmp/pk.enc
           openssl enc -d -aes-256-cbc -pbkdf2 -pass env:ENCKEY -in /tmp/pk.enc -out /tmp/pk.tar
           mkdir -p /tmp/pk && tar -C /tmp/pk -xf /tmp/pk.tar
-          cp /tmp/pk/b100.apk /tmp/a.apk; cp /tmp/pk/test.voice /tmp/test.voice
+          cp /tmp/pk/b100.apk /tmp/a.apk; cp /tmp/pk/b101.apk /tmp/b101.apk; cp /tmp/pk/test.voice /tmp/test.voice
           echo "906053662edca8e6b4d3d603ea7b0b64e4a0fb802d3c033d6f83d576ce4cf02b  /tmp/a.apk" | sha256sum -c -
           rm -f /tmp/pk.enc /tmp/pk.tar
       - run: date +%s > t0
@@ -32,6 +32,6 @@ jobs:
           arch: x86
           target: google_apis_playstore
           ram-size: 2048M
-          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim
+          emulator-options: -no-window -gpu guest -noaudio -no-boot-anim
           disable-animations: true
           script: bash ./agent.sh
