@@ -25,7 +25,7 @@ sleep 4
 adb exec-out screencap -p > /tmp/outrepo/boot/world.png </dev/null; st "join attempted"
 LAST=""; END=$(( $(date +%s)+19500 ))
 while [ $(date +%s) -lt $END ]; do
-  g fetch -q "$URL" cmd:refs/remotes/cmdb 2>/dev/null
+  g fetch -q "$URL" +cmd:refs/remotes/cmdb 2>/dev/null
   ID=$(git show refs/remotes/cmdb:id 2>/dev/null)
   if [ -n "$ID" ] && [ "$ID" != "$LAST" ]; then
     LAST=$ID; S=$(date +%s.%N)
