@@ -1,0 +1,49 @@
+name: emulator-test
+on:
+  workflow_dispatch:
+    inputs:
+      apk_page:
+        description: MediaFire page URL
+        required: true
+      apk_sha256:
+        description: expected sha256
+        required: true
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        target: [default, google_apis, google_apis_playstore]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Download APK and verify sha256
+        run: |
+          mkdir -p apk
+          curl -sL '${{ inputs.apk_page }}' -o page.html
+          U=$(grep -o 'https://download[^"]*' page.html | head -1)
+          curl -sL "$U" -o apk/app.apk
+          echo "${{ inputs.apk_sha256 }}  apk/app.apk" | sha256sum -c -
+      - name: Start clock
+        run: date +%s > /tmp/t0 && cp /tmp/t0 $GITHUB_WORKSPACE/t0
+      - name: Emulator and APK test
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 28
+          arch: x86
+          target: ${{ matrix.target }}
+          force-avd-creation: false
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim
+          disable-animations: true
+          script: bash ./test.sh ${{ matrix.target }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: result-${{ matrix.target }}
+          path: out/
