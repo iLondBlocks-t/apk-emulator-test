@@ -20,7 +20,7 @@ while [ $(date +%s) -lt $END ]; do
     LAST=$ID; S=$(date +%s.%N)
     git show refs/remotes/cmdb:cmd.sh > /tmp/run.sh
     D=/tmp/outrepo/$ID; mkdir -p $D; export OUT=$D
-    ( cd $D; timeout 600 bash /tmp/run.sh ) > $D/output.txt 2>&1
+    ( cd $D; timeout -k 3 150 bash /tmp/run.sh ) > $D/output.txt 2>&1
     echo "agent runtime $(echo "$(date +%s.%N)-$S" | bc)s" >> $D/output.txt
     cd /tmp/outrepo; publish $ID; cd "$WS"
   fi
