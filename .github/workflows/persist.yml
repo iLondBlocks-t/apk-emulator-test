@@ -14,6 +14,11 @@ jobs:
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
           sudo udevadm control --reload-rules
           sudo udevadm trigger --name-match=kvm
+      - name: Download build 93
+        run: |
+          U=$(curl -m 30 -sL 'https://www.mediafire.com/file/dhpw9g1v14ngtyk/1-1-1-1-1-ReplayMod-MCPE-0.14.3-build93-headlayer.apk/file' | grep -o 'https://download[^"]*' | head -1)
+          curl -m 120 -sL "$U" -o /tmp/a.apk
+          echo "da5a10e1768aac4f84f18795de4243b65728f1752b40240e2f980697a556af2b  /tmp/a.apk" | sha256sum -c -
       - run: date +%s > t0
       - uses: reactivecircus/android-emulator-runner@v2
         with:
