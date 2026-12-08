@@ -1,0 +1,15 @@
++ RC=/sdcard/games/com.mojang/replay_cmd.txt
++ adb shell 'printf '\''play replay_20261208_170052.mcreplay\n'\'' > /sdcard/games/com.mojang/replay_cmd.txt'
++ sleep 9
++ grep REPLAYMOD
++ grep -i 'replay loaded\|keyframe'
++ adb logcat -d -t '12-08 17:36:50.000'
++ tail -4
+12-08 17:37:03.284 27141 27159 I REPLAYMOD: replay loaded: replay_20261208_170052.mcreplay records=12475 (keyframes: restored its own saved set)
++ adb shell input swipe 26 155 27 155 150
++ sleep 2
++ adb exec-out screencap -p
++ adb shell input swipe 300 260 300 90 600
++ sleep 1
++ adb exec-out screencap -p
+agent runtime 15.468735751s
