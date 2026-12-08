@@ -1,0 +1,58 @@
+name: fetchvid
+on:
+  push:
+    branches: [fetchvid]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    env:
+      IP: '100.94.183.60'
+      SP: ${{ secrets.SESSION_PASS }}
+    steps:
+      - name: Join tailnet
+        uses: tailscale/github-action@v4
+        with:
+          authkey: ${{ secrets.TAILSCALE_AUTH_KEY }}
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq sshpass openssh-client netcat-openbsd
+      - name: Probe SSH
+        id: probe
+        run: |
+          if nc -z -w5 "$IP" 22; then echo "SSH_UP"; else echo "SSH_DOWN"; echo "ssh_down=true" >> "$GITHUB_OUTPUT"; fi
+      - name: Wait for export and pull
+        id: pull
+        if: steps.probe.outputs.ssh_down != 'true'
+        run: |
+          set +e
+          GOT=""
+          PREVSZ=""; PREVFP=""
+          for i in $(seq 1 80); do
+            LIST=$(sshpass -p "$SP" ssh -o StrictHostKeyChecking=no -o ConnectTimeout=10 "RDP@$IP" "find /home/RDP -maxdepth 6 -type f \( -iname '*.mp4' -o -iname '*.mkv' -o -iname '*.webm' -o -iname '*.mov' \) -printf '%s %p\n' 2>/dev/null | sort -rn | head -5" 2>/dev/null)
+            echo "--- poll $i ---"
+            echo "$LIST"
+            TOP=$(echo "$LIST" | head -1)
+            SZ=$(echo "$TOP" | awk '{print $1}')
+            FP=$(echo "$TOP" | cut -d' ' -f2-)
+            if [ -n "$SZ" ] && [ "$SZ" -gt 100000 ] 2>/dev/null && [ "$SZ" = "$PREVSZ" ] && [ "$FP" = "$PREVFP" ]; then
+              echo "STABLE FILE: $FP ($SZ bytes)"
+              sshpass -p "$SP" ssh -o StrictHostKeyChecking=no "RDP@$IP" "cp \"$FP\" /tmp/flashback-export.bin && chmod a+r /tmp/flashback-export.bin" || true
+              sshpass -p "$SP" scp -o StrictHostKeyChecking=no "RDP@$IP:/tmp/flashback-export.bin" ./export_video.bin && GOT=1 && break
+            fi
+            PREVSZ="$SZ"; PREVFP="$FP"
+            sleep 75
+          done
+          if [ -z "$GOT" ]; then echo "NO FILE RETRIEVED"; exit 2; fi
+          ls -la export_video.bin
+          file export_video.bin || true
+      - name: Upload video artifact
+        if: steps.pull.outcome == 'success'
+        uses: actions/upload-artifact@v4
+        with:
+          name: flashback-export
+          path: export_video.bin
+          retention-days: 1
