@@ -1,0 +1,12 @@
+12-08 17:18:13.643 25828 25939 I REPLAYMOD: ghost: stats client 0: from player 73 pkts/3639 B, to player 72 pkts/1347 B
+12-08 17:18:18.644 25828 25939 I REPLAYMOD: ghost: stats client 0: from player 79 pkts/3739 B, to player 79 pkts/1454 B
+12-08 17:18:23.659 25828 25939 I REPLAYMOD: ghost: stats client 0: from player 86 pkts/3846 B, to player 87 pkts/1565 B
+12-08 17:18:28.764 25828 25939 I REPLAYMOD: ghost: stats client 0: from player 93 pkts/3950 B, to player 93 pkts/1668 B
+12-08 17:18:33.781 25828 25939 I REPLAYMOD: ghost: stats client 0: from player 99 pkts/4050 B, to player 99 pkts/1771 B
+12-08 17:18:38.793 25828 25939 I REPLAYMOD: ghost: stats client 0: from player 106 pkts/4157 B, to player 106 pkts/1878 B
+12-08 17:18:43.806 25828 25939 I REPLAYMOD: ghost: stats client 0: from player 113 pkts/4264 B, to player 113 pkts/1985 B
+12-08 17:18:48.809 25828 25939 I REPLAYMOD: ghost: stats client 0: from player 120 pkts/4371 B, to player 120 pkts/2092 B
+12-08 17:18:53.922 25828 25939 I REPLAYMOD: ghost: stats client 0: from player 127 pkts/4478 B, to player 128 pkts/2203 B
+12-08 17:18:59.021 25828 25939 I REPLAYMOD: ghost: stats client 0: from player 135 pkts/4589 B, to player 136 pkts/2314 B
+12-08 17:19:04.044 25828 25939 I REPLAYMOD: ghost: stats client 0: from player 142 pkts/4696 B, to player 143 pkts/2421 B
+12-08 17:19:09.165 25828 25939 I REPLAYMOD: ghost: stats client 0: from player 149 pkts/4800 B, to player 149 pkts/2524 B

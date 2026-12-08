@@ -1,0 +1,5 @@
+ingame=0
+server=0
+worldopen=0
+title=1
+join=0
