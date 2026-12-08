@@ -1,0 +1,14 @@
+t1 pid=16552
+t2 pid=16552
+t3 pid=16552
+t4 pid=16552
+t5 pid=16552
+t6 pid=
+DIED_AT_6
+expfps=30
+ingame=0
+server=0
+fps=0
+px=0.0
+pz=0.0
+agent runtime 54.760201374s
