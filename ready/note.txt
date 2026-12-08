@@ -1,0 +1,3 @@
+emulator ready 98s after job step start; 12:16:00
+x86,armeabi-v7a,armeabi
+MemTotal:        2046996 kB
