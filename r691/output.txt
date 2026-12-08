@@ -1,0 +1,17 @@
+/sdcard/games/com.mojang/opt_voice.txt
+/sdcard/games/com.mojang/voice_rx.bin
+@Voice Chat
+Options rows: Voice Chat + Replay Studio added after Hide GUI (Experimental)
+Options: Voice Chat + Replay Studio rows added under Hide GUI (Experimental)
+Options: Voice Speak %s
+_ZL11vc_rx_writeRKNSt6__ndk16vectorIhNS_9allocatorIhEEEE
+_ZL9g_vc_rx_n
+_ZL9g_vc_tx_n
+_ZZL11vc_rx_writeRKNSt6__ndk16vectorIhNS_9allocatorIhEEEEE1f
+_ZZL11vc_rx_writeRKNSt6__ndk16vectorIhNS_9allocatorIhEEEEE2sz
+gates: voice=%d studio=%d
+hudpos=%d
+voice send failed (skipped)
+voice: gnustl assign=%p
+---rxbin---
+agent runtime .454315508s
