@@ -1,0 +1,8 @@
+UI hierchary dumped to: /sdcard/uig.xml
+text="Social"
+text="Log in"
+text="friends, hosting and voice need an account"
+text="iLondBlocks2"
+text="••••••••••"
+text="REGISTER"
+agent runtime 6.297684595s
