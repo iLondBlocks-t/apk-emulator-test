@@ -1,0 +1,74 @@
+0
+/tmp/replay_cmd.txt: 1 file pushed, 0 skipped. 0.0 MB/s (10 bytes in 0.001s)
+/tmp/replay_cmd.txt: 1 file pushed, 0 skipped. 0.2 MB/s (10 bytes in 0.000s)
+[13:16:58.056 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:17:00.058 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:17:02.090 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:17:04.118 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:17:06.156 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:17:08.194 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:17:10.232 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:17:12.258 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:17:14.271 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:17:16.299 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:17:18.313 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:17:20.348 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:17:22.354 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:17:24.359 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:17:26.383 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:17:28.389 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:17:30.424 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:17:32.430 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:17:34.432 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:17:36.454 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:17:38.483 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:17:40.497 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:17:42.536 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:17:44.556 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:17:46.569 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:17:48.579 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:17:50.579 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:17:52.607 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:17:54.640 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:17:56.670 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:17:58.707 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:18:00.745 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:18:02.758 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:18:04.775 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:18:06.812 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:18:08.820 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:18:10.849 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:18:12.886 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:18:14.922 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:18:16.923 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:18:18.922 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:18:20.951 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:18:20.992 t12306] cmd: autorec 1
+[13:18:20.992 t12306] auto-record ARMED: recording starts when you enter a world
+[13:18:20.992 t12306] cmd: autorec 1
+[13:18:22.974 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:18:25.009 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:18:27.032 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:18:29.069 t12306] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:18:29.804 t12313] dance: world reset (rig generation 1); stale own-model parts dropped
+[13:18:29.804 t12313] world type: single-player (native Level layer)
+[13:18:29.804 t12313] world entered (player tick resumed)
+[13:18:29.804 t12313] auto-record: starting for this world
+[13:18:29.805 t12313] recording in single-player: sampling the Level directly
+[13:18:29.805 t12313] recording started: replay_20261208_131829.mcreplay (0 chunks cached, 0 outside radius 5 skipped, 0 entities)
+[13:18:31.107 t12306] hb play=0 rec=1 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=5ms
+[13:18:31.800 t12313] path line: off (pathline toggle) (keys=0 playing=0)
+[13:18:33.144 t12306] hb play=0 rec=1 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=28ms
+[13:18:35.170 t12306] hb play=0 rec=1 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=31ms
+[13:18:37.192 t12306] hb play=0 rec=1 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=29ms
+[13:18:39.231 t12306] hb play=0 rec=1 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=40ms
+[13:18:41.252 t12306] hb play=0 rec=1 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=18ms
+[13:18:43.279 t12306] hb play=0 rec=1 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=8ms
+[13:18:45.313 t12306] hb play=0 rec=1 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=23ms
+[13:18:47.319 t12306] hb play=0 rec=1 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=22ms
+[13:18:49.320 t12306] hb play=0 rec=1 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=2ms
+[13:18:51.347 t12306] hb play=0 rec=1 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=22ms
+[13:18:53.371 t12306] hb play=0 rec=1 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=41ms
+[13:18:55.397 t12306] hb play=0 rec=1 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=12ms
+FAULT sig=11 addr=0x0 pc=0x0(off 0x367b8000) lr=0xcaeb6ba9(off 0x166eba9) guarded=0 thread=12313
+agent runtime 80.953284030s
