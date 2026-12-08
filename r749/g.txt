@@ -1,0 +1,6 @@
+[16:53:50.869 t24617] cmd: ghost name LondTest3
+[16:53:50.869 t24617] cmd: ghost name LondTest3
+[16:54:39.424 t24617] cmd: ghost on
+[16:54:39.426 t24721] ghost: registering with relay 147.185.221.217:49426 as 'LondTest3'
+[16:54:39.426 t24617] cmd: ghost on
+[16:54:39.573 t24721] ghost: relay confirmed - hosting live at 147.185.221.217:49426
