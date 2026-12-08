@@ -1,0 +1,27 @@
++ for i in 1 2 3 4 5 6 7 8
++ adb shell input keyevent 20
++ sleep 0.3
++ for i in 1 2 3 4 5 6 7 8
++ adb shell input keyevent 20
++ sleep 0.3
++ for i in 1 2 3 4 5 6 7 8
++ adb shell input keyevent 20
++ sleep 0.3
++ for i in 1 2 3 4 5 6 7 8
++ adb shell input keyevent 20
++ sleep 0.3
++ for i in 1 2 3 4 5 6 7 8
++ adb shell input keyevent 20
++ sleep 0.3
++ for i in 1 2 3 4 5 6 7 8
++ adb shell input keyevent 20
++ sleep 0.3
++ for i in 1 2 3 4 5 6 7 8
++ adb shell input keyevent 20
++ sleep 0.3
++ for i in 1 2 3 4 5 6 7 8
++ adb shell input keyevent 20
++ sleep 0.3
++ sleep 1
++ adb exec-out screencap -p
+agent runtime 6.744484387s
