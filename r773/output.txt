@@ -1,0 +1,4 @@
+0 tomb.txt
+0 ff.txt
+0 total
+agent runtime 3.284604573s
