@@ -1,1 +1,4 @@
 06:41:08 install start
+Performing Streamed Install
+Success
+06:41:17 install rc=0
