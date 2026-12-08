@@ -1,0 +1,3 @@
+/tmp/run.sh: line 3: /tmp/getout2/r680/dance1.png: No such file or directory
+/tmp/run.sh: line 5: /tmp/getout2/r680/dance1b.png: No such file or directory
+agent runtime 5.837077481s
