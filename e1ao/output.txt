@@ -1,0 +1,16 @@
+UI hierchary dumped to: /sdcard/ui5.xml
+text="Social"
+text="  iLondBlocks2"
+text="+ ADD FRIEND"
+text="SIGN OUT"
+text="HOST WORLD: OFF"
+text="ADDRESS"
+text="LondTest1"
+text="Hosting a world"
+text="JOIN"
+text="CHAT"
+12-08 07:18:31.799 11881 11881 D HostConnection: createUnique: call
+12-08 07:18:31.799 11881 11881 D HostConnection: HostConnection::get() New Host Connection established 0xf0520b90, tid 11881
+12-08 07:18:31.805 11881 11881 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_YUV420_888_to_NV21 ANDROID_EMU_YUV_Cache ANDROID_EMU_sync_buffer_data ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_1 
+12-08 07:18:31.805 11881 11881 E eglCodecCommon: GoldfishAddressSpaceHostMemoryAllocator: ioctl_ping failed for device_type=5, ret=-1
+agent runtime 17.199497936s
