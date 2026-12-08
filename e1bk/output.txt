@@ -1,0 +1,2 @@
+UI hierchary dumped to: /sdcard/uid.xml
+agent runtime 4.665081893s
