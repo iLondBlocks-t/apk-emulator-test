@@ -1,2 +1,1 @@
-cc(){ xdotool mousemove $(($1+17)) $(($2+28)); sleep 1; xdotool click 1; sleep ${3:-3}; }
-cc 804 399 5
+xdotool keydown w; for i in 1 2 3 4; do xdotool key space; sleep 1; done; xdotool keyup w; sleep 1; xdotool mousemove_relative -- 150 0; sleep 2; xdotool mousemove_relative -- 150 0; sleep 2
