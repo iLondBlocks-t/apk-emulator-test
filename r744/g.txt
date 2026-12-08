@@ -1,0 +1,8 @@
+[16:50:37.457 t23622] ghost: stats client 0: from player 2 pkts/2400 B, to player 0 pkts/0 B
+[16:50:42.552 t23622] ghost: stats client 0: from player 2 pkts/2400 B, to player 0 pkts/0 B
+[16:50:47.662 t23622] ghost: stats client 0: from player 2 pkts/2400 B, to player 0 pkts/0 B
+[16:50:51.545 t23622] ghost: a player timed out (0 connected)
+[16:53:44.854 t24617] cmd: ghost relay 147.185.221.217:49426
+[16:53:44.855 t24617] cmd: ghost relay 147.185.221.217:49426
+[16:53:50.869 t24617] cmd: ghost name LondTest3
+[16:53:50.869 t24617] cmd: ghost name LondTest3
