@@ -1,0 +1,3 @@
+[16:24:44.203 t16324] world entered (player tick resumed)
+[16:24:44.236 t16322] export finished cleanly, crash marker removed
+agent runtime 5.240244085s
