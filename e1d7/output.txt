@@ -1,0 +1,7 @@
+md5sum: /data/app/com.mojang.minecraftpe-*/base.apk: No such file or directory
+ls: /data/app/: Permission denied
+ls: /data/app/com.mojang.minecraftpe-*/: No such file or directory
+    versionCode=760140300 minSdk=9 targetSdk=22
+    firstInstallTime=2026-12-08 06:50:23
+    lastUpdateTime=2026-12-08 06:50:23
+agent runtime .265934043s
