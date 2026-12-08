@@ -1,0 +1,22 @@
++ RC=/sdcard/games/com.mojang/replay_cmd.txt
++ adb shell 'printf '\''pause\n'\'' > /sdcard/games/com.mojang/replay_cmd.txt'
++ sleep 7
++ adb shell 'printf '\''seek 0\n'\'' > /sdcard/games/com.mojang/replay_cmd.txt'
++ sleep 7
++ adb shell 'printf '\''keys clearall\n'\'' > /sdcard/games/com.mojang/replay_cmd.txt'
++ sleep 7
++ adb logcat -d -t '12-08 17:34:55.000'
++ grep -vi 'hb play\|own: piece'
++ grep REPLAYMOD
++ tail -10
+12-08 17:35:13.466 27141 27159 I REPLAYMOD: dance: world reset (rig generation 4); stale own-model parts dropped
+12-08 17:35:13.466 27141 27159 I REPLAYMOD: rewind: queued removal of 16 packet entities, 8 native entities, avatar=1
+12-08 17:35:13.504 27141 27159 I REPLAYMOD: rewind: removing 16+8 entities now
+12-08 17:35:13.507 27141 27159 I REPLAYMOD: avatar removed (RemovePlayer)
+12-08 17:35:13.508 27141 27159 I REPLAYMOD: dance: world reset (rig generation 5); stale own-model parts dropped
+12-08 17:35:13.508 27141 27159 I REPLAYMOD: rewind: done
+12-08 17:35:13.523 27141 27159 I REPLAYMOD: avatar spawned
+12-08 17:35:20.496 27141 27159 I REPLAYMOD: cmd: keys clearall
+12-08 17:35:20.496 27141 27159 I REPLAYMOD: all keyframes cleared (camera keys, time keys, markers) - key undo restores camera keys
+12-08 17:35:20.496 27141 27159 I REPLAYMOD: cmd: keys clearall
+agent runtime 23.308945437s
