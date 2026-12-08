@@ -1,0 +1,10 @@
+[16:27:19.217 t16324] dance: loaded 'back flip' ticks=82 begin=0 end=71 stop=81 ret=2 loop=0
+[16:27:19.217 t16324] dancesync: player starts backflip.emt
+[16:28:17.144 t16324] dance: loaded 'clap' ticks=47 begin=0 end=34 stop=46 ret=0 loop=0
+[16:28:17.146 t16324] dance: loaded 'clap' ticks=47 begin=0 end=34 stop=46 ret=0 loop=0
+[16:28:17.146 t16324] dancesync: player starts clap.emt
+[16:28:58.520 t16324] dance: loaded 'kazotsky kick' ticks=62 begin=0 end=60 stop=61 ret=11 loop=1
+[16:28:58.533 t16324] dance: loaded 'kazotsky kick' ticks=62 begin=0 end=60 stop=61 ret=11 loop=1
+[16:28:58.533 t16324] dancesync: player starts kazotsky_kick.emt
+2
+agent runtime 3.998211925s
