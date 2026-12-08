@@ -1,0 +1,5 @@
+ERROR: null root node returned by UiTestAutomationBridge.
+grep: /sdcard/u5.xml: No such file or directory
+grep: /sdcard/u5.xml: No such file or directory
+grep: /sdcard/u5.xml: No such file or directory
+agent runtime 10.594235256s
