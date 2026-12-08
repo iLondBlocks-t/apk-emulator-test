@@ -1,0 +1,4 @@
++ adb shell input keyevent KEYCODE_BACK
++ sleep 3
++ adb exec-out screencap -p
+agent runtime 3.623632951s
