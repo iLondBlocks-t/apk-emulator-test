@@ -1,0 +1,4 @@
+clientId.txt
+options.txt
+/tmp/es.txt: 1 file pushed, 0 skipped. 0.5 MB/s (33 bytes in 0.000s)
+agent runtime 25.115253136s
