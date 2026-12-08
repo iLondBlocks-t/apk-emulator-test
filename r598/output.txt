@@ -1,0 +1,16 @@
+-rw-r--r-- 1 runner runner 22799906 Dec  8 12:18 /tmp/b136.apk
+93ff4055ca3c3b7da3e7e810d5964548
+Success
+args: [-p, com.mojang.minecraftrp, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "com.mojang.minecraftrp"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="com.mojang.minecraftrp"
+data="android.intent.category.LAUNCHER"
+1796732859245 options gates: voice=true studio=true
+[12:27:41.379 t7089] gates: voice=1 studio=1
+[12:27:41.408 t7089] Options rows: Voice Chat + Replay Studio added after Hide GUI (Experimental)
+[12:27:41.411 t7089] voice: gnustl assign=0xcaf50cf1
+agent runtime 56.089560004s
