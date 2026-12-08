@@ -1,0 +1,6 @@
+UI hierchary dumped to: /sdcard/uio.xml
+text="Add Friend"	bounds="[154,26][486,52]"
+text="LondTest1"	bounds="[154,52][486,85]"
+text="SEND REQUEST"	bounds="[244,94][334,124]"
+text="CANCEL"	bounds="[340,94][396,124]"
+agent runtime 9.616693379s
