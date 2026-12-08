@@ -40,7 +40,7 @@ jobs:
       - name: Verify RDP works (local client connect)
         run: |
           PASS=$(cat /tmp/rdp_pass)
-          timeout 60 xfreerdp /v:127.0.0.1:3389 /u:RDP /p:"$PASS" /cert:ignore /auth-only 2>&1 | tail -5
+          timeout 60 xfreerdp3 /v:127.0.0.1:3389 /u:RDP /p:"$PASS" /cert:ignore /auth-only 2>&1 | tail -5
           echo "RDP local auth check done"
 
       - name: Install Tailscale
