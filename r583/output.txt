@@ -1,0 +1,5 @@
+text="Allow Minecraft - Pocket Edition to access photos, media, and files on your device?"
+text="1 of 2"
+text="DENY"
+text="ALLOW"
+agent runtime 5.105350698s
