@@ -69,9 +69,9 @@ for FY in 0.80 0.83 0.77; do
 done
 
 # 3) confirm Create New World: bottom-left button of the two (~x=0.25W,y=0.89H)
-for FX in 0.25 0.3125; do
-  clk $(python3 -c "print(int($W*$FX))") $(python3 -c "print(int($H*0.89))")
-  sleep 4
+for FY in 0.805 0.78 0.83; do
+  clk $(python3 -c "print(int($W*0.3125))") $(python3 -c "print(int($H*$FY))")
+  sleep 5
   grep -q 'Preparing spawn area' boot.log && break
 done
 
