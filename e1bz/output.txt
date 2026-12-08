@@ -1,0 +1,6 @@
+gfx_renderdistance_new:96
+gfx_renderdistance_new:56
+MemTotal:        2046996 kB
+MemFree:          949840 kB
+MemAvailable:    1540488 kB
+agent runtime 19.054588413s
