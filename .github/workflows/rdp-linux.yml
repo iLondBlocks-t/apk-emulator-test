@@ -16,7 +16,7 @@ jobs:
       - name: Install xrdp + desktop
         run: |
           sudo apt-get update -qq
-          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq xrdp xfce4 xfce4-terminal dbus-x11 freerdp2-x11
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq xrdp xfce4 xfce4-terminal dbus-x11 freerdp3-x11
           sudo systemctl enable xrdp
 
       - name: Create RDP user with secure password
@@ -77,7 +77,7 @@ jobs:
         if: env.TAILSCALE_IP != ''
         run: |
           PASS=$(cat /tmp/rdp_pass)
-          timeout 60 xfreerdp /v:$TAILSCALE_IP:3389 /u:RDP /p:"$PASS" /cert:ignore /auth-only 2>&1 | tail -3
+          timeout 60 xfreerdp3 /v:$TAILSCALE_IP:3389 /u:RDP /p:"$PASS" /cert:ignore /auth-only 2>&1 | tail -3
           echo "RDP over Tailscale reachable"
 
       - name: Maintain connection
