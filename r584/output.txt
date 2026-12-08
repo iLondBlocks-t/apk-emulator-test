@@ -1,0 +1,5 @@
+text="Allow Minecraft - Pocket Edition to record audio?"
+text="2 of 2"
+text="DENY"
+text="ALLOW"
+agent runtime 5.611995238s
