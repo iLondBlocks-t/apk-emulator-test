@@ -1,0 +1,6 @@
++ adb shell input tap 270 158
++ sleep 16
++ adb exec-out screencap -p
++ adb shell pidof com.mojang.minecraftrp
+26345
+agent runtime 16.544513795s
