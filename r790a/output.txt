@@ -1,0 +1,10 @@
++ adb shell am force-stop com.mojang.minecraftrp
++ sleep 2
++ adb shell 'su -c '\''cat /data/data/com.mojang.minecraftrp/games/com.mojang/minecraftpe/options.txt'\'''
++ adb shell 'run-as com.mojang.minecraftrp cat games/com.mojang/minecraftpe/options.txt'
++ adb shell 'cat /sdcard/Android/data/com.mojang.minecraftrp/games/com.mojang/minecraftpe/options.txt'
++ grep -in 'lang\|locale' /tmp/opt.txt
++ head -20
++ wc -l /tmp/opt.txt
+0 /tmp/opt.txt
+agent runtime 2.295230795s
