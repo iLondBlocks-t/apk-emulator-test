@@ -1,0 +1,10 @@
+/tmp/replay_cmd.txt: 1 file pushed, 0 skipped. 0.2 MB/s (10 bytes in 0.000s)
+[13:13:49.763 t11896] hb play=1 rec=0 paused=0 speed=1.00 t=21062/144930 idx=1732/13656 fed=959 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=30ms
+[13:13:51.806 t11896] hb play=1 rec=0 paused=0 speed=1.00 t=22974/144930 idx=1837/13656 fed=997 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=160ms
+[13:13:53.845 t11896] hb play=1 rec=0 paused=0 speed=1.00 t=25022/144930 idx=2001/13656 fed=1039 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=151ms
+[13:13:55.849 t11896] hb play=1 rec=0 paused=0 speed=1.00 t=27040/144930 idx=2136/13656 fed=1080 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=137ms
+[13:13:57.853 t11896] hb play=1 rec=0 paused=0 speed=1.00 t=29165/144930 idx=2402/13656 fed=1125 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=17ms
+[13:13:59.904 t11896] hb play=1 rec=0 paused=0 speed=1.00 t=31019/144930 idx=2511/13656 fed=1168 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=214ms
+[13:14:01.938 t11896] hb play=1 rec=0 paused=0 speed=1.00 t=33156/144930 idx=2579/13656 fed=1219 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=111ms
+[13:14:03.951 t11896] hb play=1 rec=0 paused=0 speed=1.00 t=35266/144930 idx=2742/13656 fed=1265 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=14ms
+agent runtime 48.419116173s
