@@ -1,0 +1,50 @@
+[16:21:11.268 t16324] export: started 592x320 (screen 595x320) 10 fps color=NV12 file=/sdcard/games/com.mojang/replays/export_20261208_162111.mp4
+[16:21:11.269 t16324] export: OFFLINE frame-by-frame (fixed step 100.00 ms, replay clock paused between frames)
+[16:21:11.481 t20147] export: muxer started track=0
+[16:21:14.887 t16324] export: frame 30, replay time 41064 of 43064 ms (readback avg 88 ms)
+[16:21:17.166 t16324] export: capture stats frames=51 dropped=0 avg readback=87.5 ms avg convert+encode=30.6 ms
+[16:21:17.166 t16324] export: finishing, 51 frames
+[16:21:21.201 t16324] export: DONE export_20261208_162111.mp4 frames=51 video=5.1s took=9933 ms
+[16:21:21.218 t16322] export finished cleanly, crash marker removed
+run-as: package not debuggable: com.mojang.minecraftrp
+/sdcard/games/com.mojang:
+autorec.txt
+campreset_p1.txt
+emotes
+external_servers.txt
+minecraftWorlds
+minecraftpe
+replay_java.txt
+replay_log.txt
+replay_status.txt
+replays
+
+/sdcard/games/com.mojang/emotes:
+README.txt
+backflip.emt
+bendtest.emt
+bendtest_bin.emt
+clap.emt
+crying.emt
+here.emt
+kazotsky_kick.emt
+palm.emt
+point.emt
+roblox_potion_dance.emt
+waving.emt
+
+/sdcard/games/com.mojang/minecraftWorlds:
+sQIAAODKAAA=
+
+/sdcard/games/com.mojang/minecraftWorlds/sQIAAODKAAA=:
+db
+level.dat
+levelname.txt
+
+/sdcard/games/com.mojang/minecraftWorlds/sQIAAODKAAA=/db:
+000088.log
+000089.ldb
+CURRENT
+LOCK
+LOG
+agent runtime .410030480s
