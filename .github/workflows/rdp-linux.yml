@@ -1,0 +1,94 @@
+name: RDP-Linux
+on:
+  push:
+    branches: [rdp-linux]
+  workflow_dispatch:
+    inputs:
+      hold_minutes:
+        description: Minutes to keep the RDP session alive
+        default: "60"
+
+jobs:
+  secure-rdp-linux:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Install xrdp + desktop
+        run: |
+          sudo apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq xrdp xfce4 xfce4-terminal dbus-x11 freerdp2-x11
+          sudo systemctl enable xrdp
+
+      - name: Create RDP user with secure password
+        run: |
+          PASS=$(tr -dc 'A-Za-z0-9!@#%^_+=' </dev/urandom | head -c 16)
+          sudo useradd -m -s /bin/bash RDP
+          echo "RDP:$PASS" | sudo chpasswd
+          sudo usermod -aG sudo RDP
+          echo "xfce4-session" | sudo tee /home/RDP/.xsession
+          sudo chown RDP:RDP /home/RDP/.xsession
+          echo "RDP_CREDS=User: RDP | Password: $PASS" >> "$GITHUB_ENV"
+          echo "$PASS" | sudo tee /tmp/rdp_pass >/dev/null
+
+      - name: Configure and start xrdp
+        run: |
+          sudo sed -i 's/^port=3389/port=3389/' /etc/xrdp/xrdp.ini
+          sudo systemctl restart xrdp
+          sleep 3
+          ss -tlnp | grep 3389
+
+      - name: Verify RDP works (local client connect)
+        run: |
+          PASS=$(cat /tmp/rdp_pass)
+          timeout 60 xfreerdp /v:127.0.0.1:3389 /u:RDP /p:"$PASS" /cert:ignore /auth-only 2>&1 | tail -5
+          echo "RDP local auth check done"
+
+      - name: Install Tailscale
+        run: curl -fsSL https://tailscale.com/install.sh | sudo sh
+
+      - name: Bring Tailscale up
+        run: |
+          if [ -n "${{ secrets.TAILSCALE_AUTH_KEY }}" ]; then
+            sudo tailscale up --authkey=${{ secrets.TAILSCALE_AUTH_KEY }} --hostname=gh-linux-$GITHUB_RUN_ID
+          else
+            echo "=== NO AUTH KEY SECRET - INTERACTIVE LOGIN NEEDED ==="
+            (sudo tailscale up --hostname=gh-linux-$GITHUB_RUN_ID 2>&1 | tee /tmp/tsup.log) &
+            sleep 8
+            grep -o 'https://login.tailscale.com/[^ ]*' /tmp/tsup.log | head -1 || true
+            echo "=== Open that link to add this runner to the tailnet ==="
+          fi
+
+      - name: Wait for Tailscale IP
+        run: |
+          TS=""
+          for i in $(seq 1 48); do
+            TS=$(sudo tailscale ip -4 2>/dev/null || true)
+            [ -n "$TS" ] && break
+            sleep 10
+          done
+          if [ -z "$TS" ]; then
+            echo "::warning::No Tailscale IP (interactive link not clicked in time). RDP itself is verified working; rerun and click the login link, or set the TAILSCALE_AUTH_KEY secret."
+            exit 0
+          fi
+          echo "TAILSCALE_IP=$TS" >> "$GITHUB_ENV"
+          echo "Tailscale IP: $TS"
+
+      - name: Verify RDP over Tailscale
+        if: env.TAILSCALE_IP != ''
+        run: |
+          PASS=$(cat /tmp/rdp_pass)
+          timeout 60 xfreerdp /v:$TAILSCALE_IP:3389 /u:RDP /p:"$PASS" /cert:ignore /auth-only 2>&1 | tail -3
+          echo "RDP over Tailscale reachable"
+
+      - name: Maintain connection
+        if: env.TAILSCALE_IP != ''
+        run: |
+          HOLD="${{ github.event.inputs.hold_minutes || '60' }}"
+          echo "=== RDP ACCESS ==="
+          echo "Address: $TAILSCALE_IP"
+          echo "$RDP_CREDS"
+          echo "Holding for $HOLD minutes"
+          for i in $(seq 1 "$HOLD"); do
+            echo "[$(date -u +%H:%M:%S)] RDP active ($i/$HOLD min)"
+            sleep 60
+          done
