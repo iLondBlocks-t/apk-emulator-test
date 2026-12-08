@@ -1,0 +1,4 @@
+[12:28:52.860 t7248] gates: voice=1 studio=1
+[12:28:52.879 t7248] Options rows: Voice Chat + Replay Studio added after Hide GUI (Experimental)
+[12:28:52.881 t7248] voice: gnustl assign=0xcaf60cf1
+agent runtime 38.830398388s
