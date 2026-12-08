@@ -1,0 +1,8 @@
+[13:51:09.413 t16324] avatar spawned
+[13:51:20.206 t16324] cmd: keys save p1
+[13:51:20.207 t16324] camera preset saved: /sdcard/games/com.mojang/campreset_p1.txt (1 keys, 1 time keys, 1 markers)
+[13:51:20.207 t16324] cmd: keys save p1
+[13:51:38.587 t16324] cmd: actor rec
+[13:51:38.587 t16324] actor: recording movement as type 32 (synced to the replay clock)
+[13:51:38.587 t16324] cmd: actor rec
+agent runtime 31.610682184s
