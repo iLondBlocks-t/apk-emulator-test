@@ -1,0 +1,11 @@
++ adb shell 'sed -i '\''s/^game_language:.*/game_language:en_US/'\'' /sdcard/games/com.mojang/minecraftpe/options.txt'
++ adb shell 'grep -n '\''game_language'\'' /sdcard/games/com.mojang/minecraftpe/options.txt'
+9:game_language:en_US
++ adb shell 'am start -n com.mojang.minecraftrp/.MainActivity'
+Starting: Intent { cmp=com.mojang.minecraftrp/.MainActivity }
+Error type 3
+Error: Activity class {com.mojang.minecraftrp/com.mojang.minecraftrp.MainActivity} does not exist.
++ sleep 14
++ adb exec-out screencap -p
++ adb shell pidof com.mojang.minecraftrp
+agent runtime 14.147596312s
