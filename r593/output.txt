@@ -1,0 +1,12 @@
+adb: failed to install /tmp/b134.apk: Failure [-26: Package com.mojang.minecraftrp new target SDK 22 doesn't support runtime permissions but the old target SDK 23 does.]
+
+Performing Streamed Install
+args: [-p, com.mojang.minecraftrp, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "com.mojang.minecraftrp"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="com.mojang.minecraftrp"
+data="android.intent.category.LAUNCHER"
+agent runtime 68.312214328s
