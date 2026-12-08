@@ -1,0 +1,4 @@
++ adb shell input tap 298 160
++ sleep 4
++ adb exec-out screencap -p
+agent runtime 4.478045044s
