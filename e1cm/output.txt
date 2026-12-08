@@ -1,0 +1,15 @@
+1:Genisys:144.217.64.5:6837
+1:LondTest1's world:147.185.221.217:49426
+--- after strip:
+1:Genisys:144.217.64.5:6837
+text="Social"
+text="  iLondBlocks7"
+text="+ ADD FRIEND"
+text="SIGN OUT"
+text="HOST WORLD: OFF"
+text="ADDRESS"
+text="LondTest1"
+text="Hosting a world"
+text="JOIN"
+text="CHAT"
+agent runtime 21.760563525s
