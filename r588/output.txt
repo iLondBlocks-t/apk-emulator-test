@@ -1,0 +1,10 @@
+text="Social"
+text="  iLondBlocks2"
+text="+ ADD FRIEND"
+text="SIGN OUT"
+text="HOST WORLD: OFF"
+text="ADDRESS"
+text="LondTest1"
+text="Offline"
+text="CHAT"
+agent runtime 4.811942221s
