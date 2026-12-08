@@ -1,0 +1,13 @@
++ adb shell am force-stop com.mojang.minecraftrp
++ sleep 2
++ adb shell 'sed -i '\''s/^game_thirdperson:.*/game_thirdperson:1/'\'' /sdcard/games/com.mojang/minecraftpe/options.txt'
++ adb shell grep game_thirdperson /sdcard/games/com.mojang/minecraftpe/options.txt
+game_thirdperson:1
++ adb shell 'monkey -p com.mojang.minecraftrp -c android.intent.category.LAUNCHER 1'
++ sleep 14
++ adb shell input tap 298 160
++ sleep 4
++ adb shell input tap 270 158
++ sleep 15
++ adb exec-out screencap -p
+agent runtime 36.189538317s
