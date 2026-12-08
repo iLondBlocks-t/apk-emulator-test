@@ -1,0 +1,71 @@
+name: MC-live-fix
+on:
+  push:
+    branches: [mc-deb-test]
+
+jobs:
+  fix-live-session:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      RDP_PASS: 'Utjyk#k%%8gYglEX'
+    steps:
+      - name: Join tailnet
+        uses: tailscale/github-action@v4
+        with:
+          authkey: ${{ secrets.TAILSCALE_AUTH_KEY }}
+
+      - name: Install RDP client and X tools
+        run: |
+          sudo apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq xvfb freerdp3-x11 xdotool xclip x11-apps netpbm
+
+      - name: Check reachability of live session
+        run: ping -c 3 100.78.129.47
+
+      - name: Connect RDP, open terminal, paste and run the verified Minecraft.deb fix
+        run: |
+          Xvfb :99 -screen 0 1280x960x24 &
+          sleep 2
+          export DISPLAY=:99
+          cat > /tmp/clip.txt <<'CLIP'
+          cat > /tmp/fix.sh <<'SH'
+          cd /tmp
+          wget -q https://launcher.mojang.com/download/Minecraft.deb
+          dpkg-deb -R Minecraft.deb mcfixed
+          sed -i -E 's/libasound2([ ,]|$)/libasound2t64\1/; s/libatk1.0-0([ ,])/libatk1.0-0t64\1/; s/libatk-bridge2.0-0([ ,])/libatk-bridge2.0-0t64\1/; s/libatspi2.0-0([ ,])/libatspi2.0-0t64\1/; s/libcups2([ ,])/libcups2t64\1/; s/libglib2.0-0([ ,])/libglib2.0-0t64/; s/libgtk-3-0([ ,])/libgtk-3-0t64\1/; s/libgdk-pixbuf2.0-0/libgdk-pixbuf-2.0-0/' mcfixed/DEBIAN/control
+          dpkg-deb -b mcfixed Minecraft-fixed.deb
+          apt-get update -qq
+          apt-get install -y ./Minecraft-fixed.deb
+          SH
+          echo '__PASS__' | sudo -S bash /tmp/fix.sh && echo MC-LIVE-FIX-OK || echo MC-LIVE-FIX-FAIL
+          nohup minecraft-launcher >/dev/null 2>&1 &
+          CLIP
+          sed -i "s/__PASS__/$RDP_PASS/" /tmp/clip.txt
+          sed -i 's/^          //' /tmp/clip.txt
+          nohup xfreerdp3 /v:100.78.129.47 /u:RDP /p:"$RDP_PASS" /cert:ignore /size:1200x900 +clipboard > /tmp/rdp.log 2>&1 &
+          sleep 25
+          xclip -selection clipboard < /tmp/clip.txt
+          WIN=$(xdotool search --name "100.78.129.47" | head -1)
+          echo "rdp window: $WIN"
+          xdotool windowactivate $WIN
+          sleep 2
+          xdotool key ctrl+alt+t
+          sleep 8
+          xwd -root -silent | xwdtopnm | pnmtopng > stage1-terminal.png
+          xdotool windowactivate $WIN
+          sleep 1
+          xdotool key ctrl+shift+v
+          sleep 3
+          xdotool key Return
+          sleep 3
+          xwd -root -silent | xwdtopnm | pnmtopng > stage2-pasted.png
+          sleep 270
+          xwd -root -silent | xwdtopnm | pnmtopng > stage3-final.png
+
+      - name: Upload stage screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: live-fix-stages
+          path: stage*.png
