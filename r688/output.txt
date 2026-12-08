@@ -1,0 +1,8 @@
+adb: error: failed to stat remote object '/data/app/com.mojang.minecraftrp-1/base.apk': No such file or directory
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "/usr/lib/python3.14/zipfile/__init__.py", line 1453, in __init__
+    self.fp = io.open(file, filemode)
+              ~~~~~~~^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'apk.apk'
+agent runtime .221711851s
