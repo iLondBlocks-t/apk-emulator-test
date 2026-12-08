@@ -1,0 +1,23 @@
+7916862f279a1e588ec7519a3019a290  /tmp/b142.apk
+Success
+12-08 13:26:58.668 14847 14869 I REPLAYMOD: b142: chooser hook ok (title show)
+12-08 13:26:58.669 14847 14869 I REPLAYMOD: b142: chooser hook ok (worlds list)
+12-08 13:26:58.669 14847 14869 I REPLAYMOD: b142: chooser hook ok (servers list)
+12-08 13:26:58.669 14847 14869 I REPLAYMOD: b142: chooser hook ok (play screen get)
+12-08 13:26:58.669 14847 14869 I REPLAYMOD: b142: chooser hook ok (gameplay)
+12-08 13:26:58.670 14847 14869 I REPLAYMOD: b142: chooser hook ok (hud)
+12-08 13:26:58.670 14847 14869 I REPLAYMOD: b142: chooser hook ok (leave level)
+12-08 13:26:58.670 14847 14869 I REPLAYMOD: b142: chooser hook ok (pause show)
+12-08 13:26:58.670 14847 14869 I REPLAYMOD: b142: chooser hook ok (disconnect)
+12-08 13:26:58.670 14847 14869 I REPLAYMOD: b142: title controller dtor (complete) hooked (vtable slot 2)
+12-08 13:26:58.670 14847 14869 I REPLAYMOD: b142: title controller dtor (deleting) hooked (vtable slot 3)
+12-08 13:26:58.670 14847 14869 I REPLAYMOD: b142: pause dtor (complete) hooked (vtable slot 2)
+12-08 13:26:58.670 14847 14869 I REPLAYMOD: b142: pause dtor (deleting) hooked (vtable slot 3)
+12-08 13:26:58.670 14847 14869 I REPLAYMOD: b142: menu hooks done (jni ready)
+---
+12-08 13:26:54.325  1723  1999 E installd: Failed to delete /data/app/vmdl1726844777.tmp: No such file or directory
+12-08 13:26:54.431 10024 13228 W RcsProvisioning: Failed to read configuration: /data/user/0/com.google.android.apps.messaging/files/rcsconfig (No such file or directory)
+12-08 13:26:54.656 10024 13228 W RcsProvisioning: Failed to read configuration: /data/user/0/com.google.android.apps.messaging/files/rcsconfig (No such file or directory)
+12-08 13:26:54.749 10909 11036 E Finsky  : [584] rju.a(16): ItemStore: getItems RPC failed.
+12-08 13:26:54.776 10024 13228 W RcsProvisioning: Failed to read configuration: /data/user/0/com.google.android.apps.messaging/files/rcsconfig (No such file or directory)
+agent runtime 40.698761512s
