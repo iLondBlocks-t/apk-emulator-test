@@ -1,0 +1,6 @@
+[16:21:14.887 t16324] export: frame 30, replay time 41064 of 43064 ms (readback avg 88 ms)
+[16:21:17.157 t16324] path cam: t=43235 pos=1648.5 71.6 4.5 yaw=76.0 pitch=0.0
+[16:21:17.166 t16324] export: capture stats frames=51 dropped=0 avg readback=87.5 ms avg convert+encode=30.6 ms
+[16:21:17.166 t16324] export: finishing, 51 frames
+[16:21:19.685 t16322] hb play=1 rec=0 paused=0 speed=1.00 t=43236/105976 idx=6444/14162 fed=11941 err=0 sp=1 mode=2 exp=3 rwpend=0 tick_age=2528ms menu=00
+agent runtime 10.063261305s
