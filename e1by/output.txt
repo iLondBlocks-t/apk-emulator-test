@@ -1,0 +1,8 @@
+t1 pid=20938 ingame=0 server=0 
+t2 pid=20938 ingame=0 server=0 
+t3 pid=20938 ingame=0 server=0 
+t4 pid=20938 ingame=0 server=0 
+t5 pid=20938 ingame=0 server=0 
+t6 pid= ingame=0 server=0 
+DIED_AT_6
+agent runtime 55.260996678s
