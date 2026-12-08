@@ -1,0 +1,2 @@
+[16:24:44.196 t16324] export: DONE export_20261208_162434.mp4 frames=50 video=5.0s took=9900 ms
+agent runtime 26.196576915s
