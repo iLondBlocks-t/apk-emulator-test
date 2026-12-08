@@ -1,0 +1,9 @@
+UI hierchary dumped to: /sdcard/uil.xml
+text="Social"
+text="  iLondBlocks7"
+text="+ ADD FRIEND"
+text="SIGN OUT"
+text="HOST WORLD: OFF"
+text="ADDRESS"
+text="No friends yet - tap ADD FRIEND and search their username"
+agent runtime 32.021725645s
