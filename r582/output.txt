@@ -1,0 +1,13 @@
+args: [-p, com.mojang.minecraftrp, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "com.mojang.minecraftrp"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="com.mojang.minecraftrp"
+data="android.intent.category.LAUNCHER"
+text="Allow Minecraft - Pocket Edition to access photos, media, and files on your device?"
+text="1 of 2"
+text="DENY"
+text="ALLOW"
+agent runtime 14.567434695s
