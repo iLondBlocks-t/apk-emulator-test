@@ -1,0 +1,3 @@
+[16:22:59.629 t16324] export: DONE export_20261208_162249.mp4 frames=51 video=5.1s took=10012 ms
+[16:23:53.882 t16324] export: DONE export_20261208_162343.mp4 frames=50 video=5.0s took=10040 ms
+agent runtime .069383269s
