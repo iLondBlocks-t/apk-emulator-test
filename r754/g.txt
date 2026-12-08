@@ -1,0 +1,9 @@
+12-08 16:59:57.946 24888 24911 I REPLAYMOD: cmd: ghost relay 147.185.221.217:49426
+12-08 16:59:57.947 24888 24911 I REPLAYMOD: cmd: ghost relay 147.185.221.217:49426
+12-08 17:00:03.991 24888 24911 I REPLAYMOD: cmd: ghost name LondTest3
+12-08 17:00:03.992 24888 24911 I REPLAYMOD: cmd: ghost name LondTest3
+12-08 17:00:10.046 24888 24911 I REPLAYMOD: cmd: ghost on
+12-08 17:00:10.046 24888 25008 I REPLAYMOD: ghost: registering with relay 147.185.221.217:49426 as 'LondTest3'
+12-08 17:00:10.047 24888 24911 I REPLAYMOD: ghost: Multiplayer Game + Broadcast to LAN forced ON - if a world is open, leave and re-enter it once so the listen socket opens
+12-08 17:00:10.048 24888 24911 I REPLAYMOD: cmd: ghost on
+12-08 17:00:10.193 24888 25008 I REPLAYMOD: ghost: relay confirmed - hosting live at 147.185.221.217:49426
