@@ -1,0 +1,10 @@
+Success
+args: [-p, com.mojang.minecraftpe, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "com.mojang.minecraftpe"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="com.mojang.minecraftpe"
+data="android.intent.category.LAUNCHER"
+agent runtime 66.433811917s
