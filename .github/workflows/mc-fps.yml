@@ -1,0 +1,22 @@
+name: mc-java-fps
+on:
+  push:
+    branches: [mc-fps]
+jobs:
+  fps:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - name: deps
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq xvfb x11-apps netpbm xdotool
+      - name: download minecraft + fabric + mods
+        run: bash ci/dl.sh
+      - name: launch and capture
+        run: bash ci/run.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mc-fps
+          path: out/*.png
