@@ -31,7 +31,7 @@ jobs:
           WIN=$(xdotool search --name "100.78.129.47" | tail -1)
           eval $(xdotool getwindowgeometry --shell $WIN)
           xwd -root -silent | xwdtopnm | pnmtopng > g0-start.png
-          xdotool mousemove $((X+587)) $((Y+704)) click 1
+          xdotool mousemove $((X+527)) $((Y+876)) click 1
           sleep 8
           xdotool mousemove $((X+400)) $((Y+300)) click 1
           sleep 1
