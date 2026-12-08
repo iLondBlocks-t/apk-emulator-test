@@ -1,0 +1,3 @@
+2
+[16:25:52.669 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=46ms menu=00
+agent runtime 33.897198130s
