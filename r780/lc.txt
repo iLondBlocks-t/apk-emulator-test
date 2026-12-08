@@ -1,0 +1,7 @@
+12-08 17:14:44.013  1929  1943 W BroadcastQueue: Skipping deliver [background] BroadcastRecord{6213420 u-1 android.net.conn.CONNECTIVITY_CHANGE} to ReceiverList{ac521d9 25814 (unknown name)/2000/u-1 remote:f2d6852}: process gone or crashing
+12-08 17:16:27.147 25828 25939 I REPLAYMOD: ghost: a player joined (1 connected)
+12-08 17:17:21.208 25828 25849 I REPLAYMOD: cmd: join 147.185.221.217 49426
+12-08 17:17:21.209 25828 25849 I REPLAYMOD: join requested: 147.185.221.217:49426
+12-08 17:17:21.209 25828 25849 I REPLAYMOD: cmd: join 147.185.221.217 49426
+12-08 17:17:21.259 25828 25849 I REPLAYMOD: join: leaving the world (LeaveLevelScreen path)...
+12-08 17:17:22.365 25828 25849 I REPLAYMOD: join: connecting to 147.185.221.217:49426

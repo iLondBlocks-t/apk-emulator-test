@@ -1,0 +1,4 @@
+[17:18:28.764 t25939] ghost: stats client 0: from player 93 pkts/3950 B, to player 93 pkts/1668 B
+[17:18:33.781 t25939] ghost: stats client 0: from player 99 pkts/4050 B, to player 99 pkts/1771 B
+[17:18:38.793 t25939] ghost: stats client 0: from player 106 pkts/4157 B, to player 106 pkts/1878 B
+[17:18:43.806 t25939] ghost: stats client 0: from player 113 pkts/4264 B, to player 113 pkts/1985 B
