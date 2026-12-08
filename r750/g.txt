@@ -1,0 +1,5 @@
+[16:54:39.573 t24721] ghost: relay confirmed - hosting live at 147.185.221.217:49426
+[16:57:35.657 t24721] ghost: a player joined (1 connected)
+[16:57:35.657 t24721] ghost: stats client 0: from player 1 pkts/33 B, to player 0 pkts/0 B
+[16:57:40.672 t24721] ghost: stats client 0: from player 4 pkts/1272 B, to player 4 pkts/203 B
+[16:57:45.674 t24721] ghost: stats client 0: from player 98 pkts/27737 B, to player 357 pkts/343761 B
