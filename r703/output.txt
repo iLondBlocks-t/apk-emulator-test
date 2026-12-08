@@ -1,0 +1,5 @@
+[16:28:58.520 t16324] dance: loaded 'kazotsky kick' ticks=62 begin=0 end=60 stop=61 ret=11 loop=1
+[16:28:58.533 t16324] dance: loaded 'kazotsky kick' ticks=62 begin=0 end=60 stop=61 ret=11 loop=1
+[16:28:58.533 t16324] dancesync: player starts kazotsky_kick.emt
+[16:31:10.887 t16324] Options: Voice Chat + Replay Studio rows added under Hide GUI (Experimental)
+agent runtime 5.307831154s
