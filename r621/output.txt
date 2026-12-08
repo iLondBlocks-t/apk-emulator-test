@@ -1,0 +1,6 @@
+newest replay: replay_20261208_132915.mcreplay
+/tmp/replay_cmd.txt: 1 file pushed, 0 skipped. 0.7 MB/s (37 bytes in 0.000s)
+[13:30:31.645 t14869] hb play=1 rec=0 paused=0 speed=1.00 t=0/40905 idx=0/7884 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=35238ms menu=00
+[13:30:33.672 t14869] hb play=1 rec=0 paused=0 speed=1.00 t=0/40905 idx=0/7884 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=37265ms menu=00
+[13:30:35.700 t14869] hb play=1 rec=0 paused=0 speed=1.00 t=0/40905 idx=0/7884 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=39292ms menu=00
+agent runtime 43.861011565s
