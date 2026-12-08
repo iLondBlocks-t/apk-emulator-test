@@ -1,0 +1,10 @@
+autorec.txt
+campreset_p1.txt
+emotes
+external_servers.txt
+minecraftWorlds
+minecraftpe
+replay_java.txt
+replay_log.txt
+replay_status.txt
+replays
