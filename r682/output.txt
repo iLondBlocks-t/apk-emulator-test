@@ -1,0 +1,53 @@
+[16:26:47.308 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=60ms menu=00
+[16:26:49.331 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=69ms menu=00
+[16:26:51.351 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=145ms menu=00
+[16:26:53.368 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=109ms menu=00
+[16:26:55.424 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=15ms menu=00
+[16:26:57.517 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=192ms menu=00
+[16:26:59.522 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=82ms menu=00
+[16:27:01.559 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=191ms menu=00
+[16:27:03.578 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=155ms menu=00
+[16:27:05.598 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=30ms menu=00
+[16:27:07.614 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=59ms menu=00
+[16:27:09.633 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=156ms menu=00
+[16:27:11.640 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=24ms menu=00
+[16:27:13.669 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=25ms menu=00
+[16:27:15.683 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=65ms menu=00
+[16:27:17.696 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=225ms menu=00
+[16:27:19.205 t16324] dance: loaded 'back flip' ticks=82 begin=0 end=71 stop=81 ret=2 loop=0
+[16:27:19.217 t16324] dance: loaded 'back flip' ticks=82 begin=0 end=71 stop=81 ret=2 loop=0
+[16:27:19.217 t16324] dancesync: player starts backflip.emt
+[16:27:19.735 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=58ms menu=00
+[16:27:21.756 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=33ms menu=00
+[16:27:23.778 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=49ms menu=00
+[16:27:25.786 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=44ms menu=00
+[16:27:27.790 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=177ms menu=00
+[16:27:29.828 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=13ms menu=00
+[16:27:31.869 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=132ms menu=00
+[16:27:33.885 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=77ms menu=00
+[16:27:35.906 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=40ms menu=00
+[16:27:37.924 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=46ms menu=00
+[16:27:39.958 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=20ms menu=00
+[16:27:41.978 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=121ms menu=00
+[16:27:43.998 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=29ms menu=00
+[16:27:46.031 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=60ms menu=00
+[16:27:48.072 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=39ms menu=00
+[16:27:50.088 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=19ms menu=00
+[16:27:52.088 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=155ms menu=00
+[16:27:54.128 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=9ms menu=00
+[16:27:56.165 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=54ms menu=00
+[16:27:58.180 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=166ms menu=00
+[16:28:00.207 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=44ms menu=00
+README.txt
+backflip.emt
+bendtest.emt
+bendtest_bin.emt
+clap.emt
+crying.emt
+here.emt
+kazotsky_kick.emt
+palm.emt
+point.emt
+roblox_potion_dance.emt
+waving.emt
+agent runtime .126428223s
