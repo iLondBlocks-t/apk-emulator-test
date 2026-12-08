@@ -1,0 +1,29 @@
+name: scene-engine
+on:
+  push:
+    branches: [scene-engine]
+jobs:
+  setup-doctor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: deps
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq xvfb mesa-utils libgl1-mesa-dri libglx-mesa0 libopenal1 ffmpeg xdotool
+      - name: clone scene engine
+        run: git clone --depth 1 https://github.com/tenaxtime/claude-mc-shorts scene
+      - name: setup
+        run: xvfb-run -a -s "-screen 0 1280x720x24" python3 engine/tools/scene.py setup
+        working-directory: scene
+      - name: doctor
+        run: xvfb-run -a -s "-screen 0 1280x720x24" python3 engine/tools/scene.py doctor
+        working-directory: scene
+      - name: upload logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: scene-engine-logs
+          path: |
+            scene/engine/run/scene-engine/game.log
+            scene/engine/out/**
+          if-no-files-found: warn
