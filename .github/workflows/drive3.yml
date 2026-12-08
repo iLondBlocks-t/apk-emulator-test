@@ -1,0 +1,63 @@
+name: drive3
+on:
+  push:
+    branches: [mc-deb-test]
+    paths: ['.github/workflows/drive3.yml']
+permissions:
+  contents: write
+jobs:
+  drive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      RDP_IP: '100.94.183.60'
+      RDP_PASS: '%bMhQ7q1MG0rKHPZ'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ctl
+          path: ctl
+      - name: Join tailnet
+        uses: tailscale/github-action@v4
+        with:
+          authkey: ${{ secrets.TAILSCALE_AUTH_KEY }}
+      - name: Install RDP client and X tools
+        run: |
+          sudo apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq xvfb freerdp3-x11 xdotool xclip x11-apps netpbm ffmpeg
+      - name: Remote control loop
+        run: |
+          set +e
+          Xvfb :99 -screen 0 1280x960x24 >/dev/null 2>&1 &
+          sleep 2
+          export DISPLAY=:99
+          nohup xfreerdp3 /v:$RDP_IP /u:RDP /p:"$RDP_PASS" /cert:ignore /size:1200x900 +clipboard > /tmp/rdp.log 2>&1 &
+          sleep 25
+          cat > /tmp/prelude.sh <<'PRE'
+          export DISPLAY=:99
+          click(){ xdotool mousemove $1 $2; sleep 0.3; xdotool click 1; }
+          dclick(){ xdotool mousemove $1 $2; sleep 0.3; xdotool click --repeat 2 --delay 120 1; }
+          rclick(){ xdotool mousemove $1 $2; sleep 0.3; xdotool click 3; }
+          typ(){ xdotool type --delay 40 "$1"; }
+          key(){ xdotool key "$@"; }
+          hold(){ xdotool keydown $1; sleep $2; xdotool keyup $1; }
+          PRE
+          sed -i 's/^          //' /tmp/prelude.sh
+          cd ctl
+          git config user.name ci; git config user.email ci@example.com
+          prev=""
+          xwd -root -silent | xwdtopnm | pnmtopng > shot.png
+          echo ready > out.txt; echo 0 > done.id
+          git add -A; git commit -qm ready; git push -q
+          while [ $SECONDS -lt 6600 ]; do
+            git pull -q --rebase 2>/dev/null
+            id=$(cat cmd.id 2>/dev/null)
+            if [ -n "$id" ] && [ "$id" != "$prev" ]; then
+              prev=$id
+              ( . /tmp/prelude.sh; timeout 600 bash -c ". /tmp/prelude.sh; $(cat cmd.sh)" ) > out.txt 2>&1
+              xwd -root -silent | xwdtopnm | pnmtopng > shot.png
+              echo $id > done.id
+              git add shot.png out.txt done.id; git commit -qm "done $id"; git pull -q --rebase; git push -q
+            fi
+            sleep 3
+          done
