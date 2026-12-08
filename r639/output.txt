@@ -1,0 +1,4 @@
+[13:44:36.584 t16322] hb play=1 rec=0 paused=0 speed=1.00 t=6050/105976 idx=1680/14162 fed=6499 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=14ms menu=00
+[13:44:38.614 t16322] hb play=1 rec=0 paused=0 speed=1.00 t=7964/105976 idx=1952/14162 fed=6553 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=129ms menu=00
+[13:44:40.624 t16322] hb play=1 rec=0 paused=0 speed=1.00 t=10103/105976 idx=2241/14162 fed=6604 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=1ms menu=00
+agent runtime 10.917889909s
