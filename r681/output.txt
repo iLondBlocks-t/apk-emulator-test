@@ -1,0 +1,6 @@
+/tmp/outrepo/r681
+output.txt
+dance1.png
+dance1b.png
+output.txt
+agent runtime 6.453413398s
