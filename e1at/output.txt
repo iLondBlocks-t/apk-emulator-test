@@ -1,0 +1,12 @@
+total 24
+drwxrwx--x 2 root sdcard_rw 4096 2026-12-08 07:17 .
+drwxrwx--x 6 root sdcard_rw 4096 2026-12-08 07:19 ..
+-rw-rw---- 1 root sdcard_rw   20 2026-12-08 06:41 clientId.txt
+-rw-rw---- 1 root sdcard_rw   28 2026-12-08 06:41 external_servers.txt
+-rw-rw---- 1 root sdcard_rw 1419 2026-12-08 07:02 options.txt
+-rw-rw---- 1 root sdcard_rw   79 2026-12-08 07:18 servers.dat
+---
+1:Genisys:144.217.64.5:6837
+/sdcard/games/com.mojang/replay_log.txt
+/sdcard/games/com.mojang/replay_status.txt
+agent runtime .111369326s
