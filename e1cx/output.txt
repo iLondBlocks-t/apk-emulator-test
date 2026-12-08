@@ -1,0 +1,21 @@
+sha256: ad4b2d0e72de189493c29682b165eb480ae3b3186b8ca46501a2df7dd4b12554
+Performing Streamed Install
+Success
+Security exception: Package com.mojang.minecraftpe has not requested permission android.permission.RECORD_AUDIO
+
+java.lang.SecurityException: Package com.mojang.minecraftpe has not requested permission android.permission.RECORD_AUDIO
+	at com.android.server.pm.permission.BasePermission.enforceDeclaredUsedAndRuntimeOrDevelopment(BasePermission.java:379)
+	at com.android.server.pm.permission.PermissionManagerService.grantRuntimePermission(PermissionManagerService.java:1404)
+	at com.android.server.pm.permission.PermissionManagerService.access$900(PermissionManagerService.java:89)
+	at com.android.server.pm.permission.PermissionManagerService$PermissionManagerInternalImpl.grantRuntimePermission(PermissionManagerService.java:2093)
+	at com.android.server.pm.PackageManagerService.grantRuntimePermission(PackageManagerService.java:5411)
+	at com.android.server.pm.PackageManagerShellCommand.runGrantRevokePermission(PackageManagerShellCommand.java:1730)
+	at com.android.server.pm.PackageManagerShellCommand.onCommand(PackageManagerShellCommand.java:217)
+	at android.os.ShellCommand.exec(ShellCommand.java:103)
+	at com.android.server.pm.PackageManagerService.onShellCommand(PackageManagerService.java:21328)
+	at android.os.Binder.shellCommand(Binder.java:634)
+	at android.os.Binder.onTransact(Binder.java:532)
+	at android.content.pm.IPackageManager$Stub.onTransact(IPackageManager.java:2821)
+	at com.android.server.pm.PackageManagerService.onTransact(PackageManagerService.java:3856)
+	at android.os.Binder.execTransact(Binder.java:731)
+agent runtime 17.948830060s
