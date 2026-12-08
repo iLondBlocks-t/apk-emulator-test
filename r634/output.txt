@@ -1,0 +1,7 @@
+/tmp/replay_cmd.txt: 1 file pushed, 0 skipped. 0.3 MB/s (37 bytes in 0.000s)
+[13:41:46.769 t16324] avatar spawned
+[13:41:47.187 t16324] blocked outgoing MovePlayer packets (client-only camera): 1
+[13:41:48.733 t16322] hb play=1 rec=0 paused=0 speed=1.00 t=2202/105976 idx=656/14162 fed=333 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=2ms menu=00
+[13:42:11.122 t16322] hb play=1 rec=0 paused=0 speed=1.00 t=24426/105976 idx=4208/14162 fed=928 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=147ms menu=00
+[13:42:13.110 t16322] hb play=1 rec=0 paused=0 speed=1.00 t=26514/105976 idx=4458/14162 fed=981 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=68ms menu=00
+agent runtime 40.662856946s
