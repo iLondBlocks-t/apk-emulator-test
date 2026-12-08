@@ -1,0 +1,16 @@
+args: [-p, com.mojang.minecraftrp, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "com.mojang.minecraftrp"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="com.mojang.minecraftrp"
+data="android.intent.category.LAUNCHER"
+/tmp/replay_cmd.txt: 1 file pushed, 0 skipped. 0.4 MB/s (37 bytes in 0.000s)
+[13:12:43.067 t11896] hb play=1 rec=0 paused=0 speed=1.00 t=0/144930 idx=0/13656 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:12:45.105 t11896] hb play=1 rec=0 paused=0 speed=1.00 t=0/144930 idx=0/13656 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:12:47.143 t11896] hb play=1 rec=0 paused=0 speed=1.00 t=0/144930 idx=0/13656 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:12:49.161 t11896] hb play=1 rec=0 paused=0 speed=1.00 t=0/144930 idx=0/13656 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:12:51.165 t11896] hb play=1 rec=0 paused=0 speed=1.00 t=0/144930 idx=0/13656 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[13:12:53.175 t11896] hb play=1 rec=0 paused=0 speed=1.00 t=0/144930 idx=0/13656 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+agent runtime 67.776170276s
