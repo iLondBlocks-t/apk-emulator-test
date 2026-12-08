@@ -1,0 +1,18 @@
+461a69feb4bcd8ffa298655966264527  /tmp/b139.apk
+Success
+args: [-p, com.mojang.minecraftrp, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "com.mojang.minecraftrp"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="com.mojang.minecraftrp"
+data="android.intent.category.LAUNCHER"
+12-08 13:06:53.884 11001 11027 I REPLAYMOD: b139: title show hook ok (registerEventHandlers)
+12-08 13:06:53.885 11001 11027 I REPLAYMOD: b139: title hide hook ok (controller dtor)
+12-08 13:06:53.885 11001 11027 I REPLAYMOD: b139: pause hide hook ok (screen dtor)
+12-08 13:06:53.885 11001 11027 I REPLAYMOD: b139: title createScreen hook ok
+12-08 13:06:53.885 11001 11027 I REPLAYMOD: b139: play createScreen hook ok
+12-08 13:06:53.885 11001 11027 I REPLAYMOD: b139: hud createScreen hook ok
+12-08 13:06:53.885 11001 11027 I REPLAYMOD: b139: pause createScreen hook ok
+agent runtime 93.265972787s
