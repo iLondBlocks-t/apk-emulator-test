@@ -1,0 +1,10 @@
+ad4b2d0e72de189493c29682b165eb480ae3b3186b8ca46501a2df7dd4b12554  /tmp/b134.apk
+List of devices attached
+emulator-5554          device product:sdk_gphone_x86_arm model:AOSP_on_IA_Emulator device:generic_x86_arm transport_id:1
+
+emulator-5554
+/tmp/b134.apk: 1 file pushed, 0 skipped. 192.6 MB/s (22799906 bytes in 0.113s)
+ad4b2d0e72de189493c29682b165eb480ae3b3186b8ca46501a2df7dd4b12554  /sdcard/b134check.apk
+Error: Unable to open file: /tmp/nonexistent
+Consider using a file under /data/local/tmp/
+agent runtime .475454165s
