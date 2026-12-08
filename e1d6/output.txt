@@ -1,0 +1,6 @@
+path: /data/app/com.mojang.minecraftpe-QJp2AipOqRKbtuhIS5tLwQ==/base.apk
+f059b8fb71ee4181953765655cff50e88892098bd629bc037ea1c3bd072f8e78  /data/app/com.mojang.minecraftpe-QJp2AipOqRKbtuhIS5tLwQ==/base.apk
+27940       03:43 com.mojang.minecraftpe
+Tue Dec  8 08:48:45 UTC 2026
+7682.51 8247.53
+agent runtime .390189344s
