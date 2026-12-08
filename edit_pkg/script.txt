@@ -1,0 +1,11 @@
+One block can give you Strength, Speed and Regeneration for free.
+It is the beacon, and the pyramid under it decides everything.
+One layer needs nine blocks, and gives Speed or Haste.
+Two layers add Resistance and Jump Boost.
+Three layers unlock Strength.
+Four layers unlock Regeneration, or a level two upgrade.
+Each layer also grows the range, from twenty blocks to fifty.
+And the effect lasts longer, up to seventeen seconds.
+The block type only changes the look, so mix iron, gold and diamond.
+Standing closer will not make it stronger.
+So skip the small pyramid and build all four layers.

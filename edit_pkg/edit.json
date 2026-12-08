@@ -1,0 +1,166 @@
+{
+ "voice": "voice.wav",
+ "script": "script.txt",
+ "words": "words.json",
+ "out": "beacon_short.mp4",
+ "scenes": "../out",
+ "shots": [
+  {
+   "at": 0,
+   "src": "beacon_layers/wide",
+   "start": "start+1.2"
+  },
+  {
+   "at": "It is the beacon",
+   "src": "beacon_layers/side",
+   "start": "start+2.0"
+  },
+  {
+   "at": "One layer needs",
+   "src": "beacon_layers/pov",
+   "start": "start+3.0",
+   "band": "beacon_layers/pov"
+  },
+  {
+   "at": "Two layers add",
+   "src": "beacon_layers/wide",
+   "start": "layer2-0.4",
+   "whip": true
+  },
+  {
+   "at": "Three layers unlock",
+   "src": "beacon_layers/side",
+   "start": "layer3-0.4"
+  },
+  {
+   "at": "Four layers unlock",
+   "src": "beacon_layers/wide",
+   "start": "layer4-0.4",
+   "burst": true
+  },
+  {
+   "at": "Each layer also",
+   "src": "beacon_layers/wide",
+   "start": "layer4+1.5",
+   "whip": true
+  },
+  {
+   "at": "And the effect",
+   "src": "beacon_layers/side",
+   "start": "layer4+0.5"
+  },
+  {
+   "at": "The block type",
+   "src": "beacon_layers/side",
+   "start": "layer4+2.0"
+  },
+  {
+   "at": "Standing closer",
+   "src": "beacon_layers/pov",
+   "start": "layer4+0.3",
+   "band": "beacon_layers/pov",
+   "whip": true
+  },
+  {
+   "at": "So skip",
+   "src": "beacon_layers/wide",
+   "start": "layer4+2.2"
+  }
+ ],
+ "captions": {
+  "style": "minecraft",
+  "keywords": {
+   "strength": "r",
+   "speed": "a",
+   "haste": "y",
+   "regeneration": "p",
+   "resistance": "g",
+   "jump": "g",
+   "nine": "y",
+   "twenty": "y",
+   "fifty": "y",
+   "seventeen": "y",
+   "four": "g",
+   "closer": "r",
+   "not": "r",
+   "looks": "a",
+   "beacon": "a",
+   "pyramid": "y",
+   "layers": "y",
+   "layer": "y",
+   "free": "g"
+  }
+ },
+ "graphics": [
+  {
+   "kind": "text",
+   "text": "20-50 BLOCKS",
+   "color": "y",
+   "size": 10,
+   "y": 620,
+   "at": "grows the range",
+   "dur": 1.8
+  },
+  {
+   "kind": "text",
+   "text": "11 TO 17 SEC",
+   "color": "g",
+   "size": 10,
+   "y": 620,
+   "at": "lasts longer",
+   "dur": 2.0
+  },
+  {
+   "kind": "text",
+   "text": "LOOKS ONLY",
+   "color": "a",
+   "size": 10,
+   "y": 620,
+   "at": "only changes the look",
+   "dur": 1.8
+  },
+  {
+   "kind": "text",
+   "text": "NOT STRONGER",
+   "color": "r",
+   "size": 10,
+   "y": 620,
+   "at": "will not make it stronger",
+   "dur": 1.8
+  }
+ ],
+ "sounds": [
+  {
+   "at": "Two layers add",
+   "sound": "orb",
+   "vol": 0.6
+  },
+  {
+   "at": "Three layers unlock",
+   "sound": "orb",
+   "vol": 0.6
+  },
+  {
+   "at": "Four layers unlock",
+   "sound": "levelup",
+   "vol": 0.6
+  },
+  {
+   "at": "grows the range",
+   "sound": "pop"
+  },
+  {
+   "at": "lasts longer",
+   "sound": "pop"
+  },
+  {
+   "at": "only changes the look",
+   "sound": "pop"
+  },
+  {
+   "at": "will not make it stronger",
+   "sound": "pop"
+  }
+ ],
+ "game_audio_db": -14
+}
