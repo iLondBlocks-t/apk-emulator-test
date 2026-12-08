@@ -1,0 +1,7 @@
+t1 pid=23296 ingame=0 server=0 
+t2 pid=23296 ingame=0 server=0 
+t3 pid=23296 ingame=0 server=0 
+t4 pid=23296 ingame=0 server=0 
+t5 pid=23296 ingame=0 server=0 
+t6 pid=23296 ingame=0 server=0 
+agent runtime 73.013640777s
