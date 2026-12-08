@@ -1,0 +1,40 @@
+name: mc-shorts-beacon
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/mc-shorts.yml', 'beacon_plans/**']
+jobs:
+  film:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - name: System packages
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y xvfb mesa-utils libgl1-mesa-dri libglx-mesa0 libopenal1 ffmpeg xdotool python3
+      - name: Get the skill
+        run: git clone --depth 1 https://github.com/tenaxtime/claude-mc-shorts skill
+      - name: Setup and doctor
+        working-directory: skill/engine
+        run: |
+          xvfb-run -a -s "-screen 0 1280x720x24" python3 tools/scene.py setup || true
+          python3 tools/scene.py doctor || true
+      - name: Film the beacon plan
+        working-directory: skill/engine
+        env:
+          LIBGL_ALWAYS_SOFTWARE: "1"
+          MESA_GL_VERSION_OVERRIDE: "4.5"
+          MESA_GLSL_VERSION_OVERRIDE: "450"
+        run: |
+          cp ../../beacon_plans/*.json plans/
+          xvfb-run -a -s "-screen 0 1280x720x24" python3 tools/scene.py run plans/beacon_layers.json --retakes 2
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: beacon-footage
+          path: |
+            skill/engine/out/**
+            skill/engine/run/scene-engine/game.log
+          if-no-files-found: warn
