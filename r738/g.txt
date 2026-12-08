@@ -1,0 +1,18 @@
+[16:45:33.451 t21624] cmd: ghost name LondTest3
+[16:45:37.495 t21624] cmd: ghost on
+[16:45:37.496 t23600] ghost: registering with relay 147.185.221.220:51082 as 'LondTest3'
+[16:45:37.496 t21624] cmd: ghost on
+[16:45:52.572 t23600] ghost: relay not answering (check the address and your internet)
+[16:46:01.353 t21624] cmd: ghost off
+[16:46:01.354 t21624] cmd: ghost off
+[16:46:01.373 t23600] ghost: hosting off
+[16:46:08.398 t21624] cmd: ghost relay 147.185.221.217:49426
+[16:46:08.399 t21624] cmd: ghost relay 147.185.221.217:49426
+[16:46:15.399 t21624] cmd: ghost on
+[16:46:15.400 t23622] ghost: registering with relay 147.185.221.217:49426 as 'LondTest3'
+[16:46:15.401 t21624] cmd: ghost on
+[16:46:15.547 t23622] ghost: relay confirmed - hosting live at 147.185.221.217:49426
+[16:48:50.491 t23622] ghost: a player joined (1 connected)
+[16:50:12.037 t23622] ghost: stats client 0: from player 2 pkts/2400 B, to player 0 pkts/0 B
+[16:50:12.894 t21622] hb play=0 rec=1 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=30ms menu=00
+[16:50:14.926 t21622] hb play=0 rec=1 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=2ms menu=00
