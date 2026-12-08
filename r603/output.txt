@@ -1,0 +1,15 @@
+args: [-p, com.mojang.minecraftrp, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "com.mojang.minecraftrp"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="com.mojang.minecraftrp"
+data="android.intent.category.LAUNCHER"
+0
+---
+text="" resource-id="" class="android.widget.FrameLayout" package="com.mojang.minecraftrp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" bounds="[0,0][595,320]"
+text="" resource-id="" class="android.widget.LinearLayout" package="com.mojang.minecraftrp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" bounds="[0,0][595,320]"
+text="" resource-id="android:id/content" class="android.widget.FrameLayout" package="com.mojang.minecraftrp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" bounds="[0,0][595,320]"
+text="" resource-id="" class="android.view.View" package="com.mojang.minecraftrp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" bounds="[0,0][595,320]"
+agent runtime 60.945392822s
