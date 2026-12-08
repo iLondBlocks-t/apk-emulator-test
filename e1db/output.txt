@@ -1,0 +1,11 @@
+PID=27940
+cat: /proc/27940/maps: Permission denied
+0
+cat: /proc/27940/maps: Permission denied
+cat: /proc/27940/maps: Permission denied
+0
+[08:44:56.894 t26811] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[08:44:58.896 t26811] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+
+1796719819
+agent runtime .181636651s
