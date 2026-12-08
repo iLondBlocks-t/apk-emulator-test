@@ -1,0 +1,7 @@
+[13:49:01.638 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=105976/105976 idx=14162/14162 fed=9014 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=194ms menu=00
+[13:49:03.677 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=105976/105976 idx=14162/14162 fed=9014 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=116ms menu=00
+[13:49:05.711 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=105976/105976 idx=14162/14162 fed=9014 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=139ms menu=00
+replay_20261208_133339.mcreplay
+replay_20261208_133421.mcreplay
+replay_20261208_133455.mcreplay
+agent runtime 15.362909023s
