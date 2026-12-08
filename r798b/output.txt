@@ -1,0 +1,26 @@
++ RC=/sdcard/games/com.mojang/replay_cmd.txt
++ adb shell 'printf '\''seek 100\n'\'' > /sdcard/games/com.mojang/replay_cmd.txt'
++ sleep 7
++ adb shell 'printf '\''key setcur\n'\'' > /sdcard/games/com.mojang/replay_cmd.txt'
++ sleep 7
++ adb shell 'printf '\''seek 200\n'\'' > /sdcard/games/com.mojang/replay_cmd.txt'
++ sleep 7
++ adb shell 'printf '\''key setcur\n'\'' > /sdcard/games/com.mojang/replay_cmd.txt'
++ sleep 7
++ adb logcat -d -t '12-08 17:35:25.000'
++ grep REPLAYMOD
++ tail -12
++ grep -vi 'hb play\|own: piece'
+12-08 17:35:39.857 27141 27159 I REPLAYMOD: cmd: seek 100
+12-08 17:35:39.858 27141 27159 I REPLAYMOD: cmd: seek 100
+12-08 17:35:39.859 27141 27159 I REPLAYMOD: seek start to=100 pt=0 idx=1
+12-08 17:35:39.859 27141 27159 I REPLAYMOD: dance: world reset (rig generation 6); stale own-model parts dropped
+12-08 17:35:46.919 27141 27159 I REPLAYMOD: cmd: key setcur
+12-08 17:35:46.920 27141 27159 I REPLAYMOD: cmd: key setcur
+12-08 17:35:54.008 27141 27159 I REPLAYMOD: cmd: seek 200
+12-08 17:35:54.008 27141 27159 I REPLAYMOD: cmd: seek 200
+12-08 17:35:54.009 27141 27159 I REPLAYMOD: seek start to=200 pt=100 idx=92
+12-08 17:35:54.009 27141 27159 I REPLAYMOD: dance: world reset (rig generation 7); stale own-model parts dropped
+12-08 17:36:01.021 27141 27159 I REPLAYMOD: cmd: key setcur
+12-08 17:36:01.021 27141 27159 I REPLAYMOD: cmd: key setcur
+agent runtime 30.997218231s
