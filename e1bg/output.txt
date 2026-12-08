@@ -1,0 +1,18 @@
+gfx_renderdistance_new:80
+vr_renderdistance:128
+t1 pid=16059
+t2 pid=16059
+t3 pid=16059
+t4 pid=16059
+t5 pid=16059
+t6 pid=16059
+t7 pid=16059
+t8 pid=16059
+expfps=30
+ingame=1
+server=1
+fps=43
+px=7.9
+py=66.0
+pz=47.7
+agent runtime 90.500823781s
