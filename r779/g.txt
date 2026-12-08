@@ -1,0 +1,6 @@
+12-08 17:16:05.077 25828 25939 I REPLAYMOD: ghost: relay confirmed - hosting live at 147.185.221.217:49426
+12-08 17:16:27.147 25828 25939 I REPLAYMOD: ghost: a player joined (1 connected)
+12-08 17:16:27.147 25828 25939 I REPLAYMOD: ghost: stats client 0: from player 1 pkts/33 B, to player 0 pkts/0 B
+12-08 17:16:32.256 25828 25939 I REPLAYMOD: ghost: stats client 0: from player 3 pkts/99 B, to player 3 pkts/99 B
+12-08 17:16:37.264 25828 25939 I REPLAYMOD: ghost: stats client 0: from player 3 pkts/99 B, to player 3 pkts/99 B
+12-08 17:16:42.274 25828 25939 I REPLAYMOD: ghost: stats client 0: from player 3 pkts/99 B, to player 3 pkts/99 B
