@@ -7,6 +7,10 @@ export LIBGL_ALWAYS_SOFTWARE=1
 GPID=$!
 for i in $(seq 1 90); do sleep 5; grep -q 'atlas/map_decorations' boot.log && break; done
 sleep 8
+# reuse the xvfb-run auth cookie (its display is cookie-protected)
+XAUTH=$(ls -dt /tmp/xvfb-run.* 2>/dev/null | head -1)/Xauthority
+[ -f "$XAUTH" ] && export XAUTHORITY="$XAUTH"
+echo "XAUTHORITY=$XAUTHORITY"
 # find the display the game actually rendered on
 BEST=""; BSZ=0
 for s in /tmp/.X11-unix/X*; do
