@@ -1,0 +1,5 @@
+[16:19:56.217 t16324] cmd: keys clear
+[16:19:56.217 t16324] cmd: keys clear
+[16:19:57.548 t16324] cmd: key
+[16:19:57.549 t16324] cmd: key
+agent runtime 5.598629231s
