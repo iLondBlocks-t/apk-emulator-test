@@ -2,3 +2,6 @@
 Performing Streamed Install
 Success
 06:41:17 install rc=0
+/tmp/options.txt: 1 file pushed, 0 skipped. 0.2 MB/s (23 bytes in 0.000s)
+/tmp/external_servers.txt: 1 file pushed, 0 skipped. 0.4 MB/s (28 bytes in 0.000s)
+06:42:02 join attempted
