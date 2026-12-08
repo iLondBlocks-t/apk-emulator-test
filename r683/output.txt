@@ -1,0 +1,20 @@
+DANCES FOLDER (Replay mod)
+
+This folder: /sdcard/games/com.mojang/emotes/
+(Android > internal storage > games > com.mojang > emotes)
+
+HOW TO ADD A DANCE
+1. Download an emote from emotes.redlance.org (.emotecraft or .json file).
+2. Copy the downloaded file into this folder.
+3. Open the game and tap DANCES. New files are converted automatically (a .emt file with the same name appears next to it) and show up in the list.
+
+If a file does not appear, look at import_errors.txt in this folder and replay_log.txt in games/com.mojang.
+.emt files (already converted) work too.
+A dance stops when you walk far or jump.
+===OPENLIST===
+===TAPCLAP===
+[16:28:17.144 t16324] dance: loaded 'clap' ticks=47 begin=0 end=34 stop=46 ret=0 loop=0
+[16:28:17.146 t16324] dance: loaded 'clap' ticks=47 begin=0 end=34 stop=46 ret=0 loop=0
+[16:28:17.146 t16324] dancesync: player starts clap.emt
+===OPENLIST2===
+agent runtime 11.270620729s
