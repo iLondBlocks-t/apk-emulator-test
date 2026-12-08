@@ -1,0 +1,5 @@
+[16:20:37.286 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43064/105976 idx=6424/14162 fed=10476 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=121ms menu=00
+[16:20:36.622 t16324] dance: world reset (rig generation 15); stale own-model parts dropped
+[16:20:44.655 t16324] cmd: key undo
+[16:20:44.655 t16324] cmd: key undo
+agent runtime 17.017436571s
