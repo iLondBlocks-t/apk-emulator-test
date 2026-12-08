@@ -1,0 +1,8 @@
+UI hierchary dumped to: /sdcard/uic.xml
+text="Social"	bounds="[12,16][600,36]"
+text="Log in"	bounds="[180,86][460,106]"
+text="friends, hosting and voice need an account"	bounds="[180,106][460,132]"
+text="username (3-16 letters/numbers)"	bounds="[180,132][460,180]"
+text="password"	bounds="[180,180][460,228]"
+text="REGISTER"	bounds="[180,241][456,283]"
+agent runtime 14.833161155s
