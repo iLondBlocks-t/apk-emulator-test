@@ -1,0 +1,7 @@
+12-08 17:17:22.365 25828 25849 I REPLAYMOD: join: connecting to 147.185.221.217:49426
+12-08 17:17:22.871 25828 25939 I REPLAYMOD: ghost: stats client 0: from player 3 pkts/99 B, to player 3 pkts/99 B
+12-08 17:17:27.960 25828 25939 I REPLAYMOD: ghost: stats client 0: from player 13 pkts/2706 B, to player 12 pkts/399 B
+12-08 17:17:33.079 25828 25939 I REPLAYMOD: ghost: stats client 0: from player 19 pkts/2806 B, to player 19 pkts/506 B
+12-08 17:17:38.106 25828 25939 I REPLAYMOD: ghost: stats client 0: from player 26 pkts/2910 B, to player 25 pkts/609 B
+12-08 17:17:43.228 25828 25939 I REPLAYMOD: ghost: stats client 0: from player 32 pkts/3010 B, to player 32 pkts/716 B
+12-08 17:17:48.329 25828 25939 I REPLAYMOD: ghost: stats client 0: from player 39 pkts/3114 B, to player 38 pkts/819 B
