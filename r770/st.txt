@@ -1,0 +1,16 @@
+actkeys=0
+play=1
+mode=0
+keys=0
+t=0
+dur=299896
+name=replay_20261208_170052.mcreplay
+out=0
+export=0
+expname=
+ingame=0
+worldopen=0
+title=1
+keyt=
+ghost=0
+lobbykept=0
