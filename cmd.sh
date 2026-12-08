@@ -1,1 +1,1 @@
-xdotool mousemove_relative -- 0 120; sleep 2; xdotool keydown w; sleep 1; xdotool keyup w; sleep 1
+xdotool mousemove_relative -- 0 50; sleep 2; xdotool mousedown 1; sleep 1; xdotool mouseup 1; sleep 2; xdotool mousedown 1; sleep 1; xdotool mouseup 1; sleep 2; xdotool keydown w; xdotool key space; sleep 1; xdotool key space; sleep 1; xdotool keyup w; sleep 1
