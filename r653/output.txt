@@ -1,0 +1,13 @@
+[13:45:50.842 t16324] replay reached the end: fed=9014 errors=0 (use seek or END)
+[13:46:02.925 t16324] cmd: mark 105976 Marker
+[13:46:02.925 t16324] marker 'Marker' at 105976 ms (1 total)
+[13:46:02.926 t16324] cmd: mark 105976 Marker
+[13:48:03.383 t16324] cmd: export 10 480
+[13:48:03.383 t16324] export: need 2+ camera keyframes (+KEY) in PATH mode, or use ORBIT/SHOULDER/FIRST with IN/OUT
+[13:48:03.383 t16324] cmd: export 10 480
+[13:48:03.417 t16322] export finished cleanly, crash marker removed
+[13:48:54.512 t16324] cmd: export 30 480
+[13:48:54.527 t16324] export: need 2+ camera keyframes (+KEY) in PATH mode, or use ORBIT/SHOULDER/FIRST with IN/OUT
+[13:48:54.527 t16324] cmd: export 30 480
+[13:48:54.530 t16322] export finished cleanly, crash marker removed
+agent runtime .083878871s
