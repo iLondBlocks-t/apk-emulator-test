@@ -1,0 +1,14 @@
+[08:44:36.654 t26811] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[08:44:38.655 t26811] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[08:44:40.661 t26811] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[08:44:42.735 t26811] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[08:44:44.814 t26811] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[08:44:46.814 t26811] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[08:44:48.816 t26811] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[08:44:50.894 t26811] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[08:44:52.894 t26811] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[08:44:54.894 t26811] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[08:44:56.894 t26811] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+[08:44:58.896 t26811] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms
+    mResumedActivity: ActivityRecord{900c8c2 u0 com.mojang.minecraftpe/.MainActivity t28}
+agent runtime 15.357887327s
