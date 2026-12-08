@@ -1,1 +1,1 @@
-xdotool mousemove 500 250; sleep 2; xdotool mousemove 520 255; sleep 5
+sleep 40; xdotool mousemove 800 400; sleep 3; xdotool key F1; sleep 6
