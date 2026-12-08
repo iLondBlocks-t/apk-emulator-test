@@ -1,0 +1,9 @@
+[13:01:09.113 t9635] cmd: autorec 1
+[13:01:09.115 t9635] cmd: autorec 1
+[13:01:19.338 t9635] cmd: autorec 0
+[13:01:19.339 t9635] cmd: autorec 0
+[13:01:55.423 t9635] cmd: autorec 1
+[13:01:55.423 t9635] cmd: autorec 1
+[13:02:12.972 t9635] cmd: autorec 0
+[13:02:12.973 t9635] cmd: autorec 0
+agent runtime 3.925154968s
