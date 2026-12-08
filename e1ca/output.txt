@@ -1,0 +1,9 @@
+gfx_renderdistance_new:96
+t1 pid=22081 ingame=0 server=0 
+t2 pid=22081 ingame=0 server=0 
+t3 pid=22081 ingame=0 server=0 
+t4 pid=22081 ingame=0 server=0 
+t5 pid=22081 ingame=0 server=0 
+t6 pid= ingame=0 server=0 
+DIED_AT_6
+agent runtime 56.198468032s
