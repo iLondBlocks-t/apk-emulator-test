@@ -1,0 +1,2 @@
+/system/bin/sh: invite: not found
+agent runtime 3.026179986s
