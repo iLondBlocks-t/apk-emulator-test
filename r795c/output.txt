@@ -1,0 +1,13 @@
++ adb logcat -c
++ adb shell input swipe 302 172 303 172 150
++ sleep 3
++ adb exec-out screencap -p
++ sleep 2
++ adb exec-out screencap -p
++ adb logcat -d
++ grep -i 'dance\|bend'
++ tail -15
+12-08 17:28:55.265 26345 26364 I REPLAYMOD: dance: loaded 'bend test' ticks=46 begin=0 end=40 stop=45 ret=10 loop=1
+12-08 17:28:55.267 26345 26364 I REPLAYMOD: dance: loaded 'bend test' ticks=46 begin=0 end=40 stop=45 ret=10 loop=1
+12-08 17:28:55.268 26345 26364 I REPLAYMOD: dancesync: player starts bendtest.emt
+agent runtime 6.328275316s
