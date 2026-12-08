@@ -1,0 +1,14 @@
+=== pid:
+=== log tail:
+12-08 07:48:52.901  1952  2035 I ActivityManager: Killing 20023:com.google.android.googlequicksearchbox:search/u0a41 (adj 904): 61642k from cached
+12-08 07:48:52.901  1614  1614 E lowmemorykiller: Error writing /proc/20023/oom_score_adj; errno=22
+=== status:
+actors=0
+actrec=0
+acttype=32
+actkeys=0
+autorec=0
+rec=0
+play=0
+paused=0
+agent runtime 12.762911226s
