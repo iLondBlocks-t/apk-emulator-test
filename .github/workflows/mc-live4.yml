@@ -1,0 +1,80 @@
+name: MC-live-typed
+on:
+  push:
+    branches: [mc-deb-test]
+
+jobs:
+  typed-exec:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      RDP_PASS: 'Utjyk#k%%8gYglEX'
+    steps:
+      - name: Join tailnet
+        uses: tailscale/github-action@v4
+        with:
+          authkey: ${{ secrets.TAILSCALE_AUTH_KEY }}
+
+      - name: Install RDP client and X tools
+        run: |
+          sudo apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq xvfb freerdp3-x11 xdotool xclip x11-apps netpbm
+
+      - name: Type the install commands into his session (keystrokes execute line by line)
+        run: |
+          set +e
+          Xvfb :99 -screen 0 1280x960x24 &
+          sleep 2
+          export DISPLAY=:99
+          nohup xfreerdp3 /v:100.78.129.47 /u:RDP /p:"$RDP_PASS" /cert:ignore /size:1200x900 +clipboard > /tmp/rdp.log 2>&1 &
+          sleep 25
+          WIN=$(xdotool search --name "100.78.129.47" | tail -1)
+          eval $(xdotool getwindowgeometry --shell $WIN)
+          echo "win $WIN at $X,$Y"
+          # open a fresh terminal via the panel launcher
+          xdotool mousemove $((X+527)) $((Y+876)) click 1
+          sleep 8
+          # click into the terminal body to ensure focus, clear any dead input
+          xdotool mousemove $((X+400)) $((Y+300)) click 1
+          sleep 1
+          xdotool key ctrl+c
+          sleep 1
+          xdotool key ctrl+c
+          sleep 1
+          # 1) launcher install (sudo)
+          xdotool type --delay 25 "echo '$RDP_PASS' | sudo -S bash <(curl -sL https://raw.githubusercontent.com/iLondBlocks-t/apk-emulator-test/mc-deb-test/fix1.sh) > /tmp/fix1.log 2>&1 && echo FIX1-DONE || echo FIX1-FAILED"
+          xdotool key Return
+          sleep 2
+          xdotool key ctrl+j
+          sleep 90
+          xwd -root -silent | xwdtopnm | pnmtopng > type1-launcher.png
+          # 2) modpack setup (user-level, sudo inside via RDPASS)
+          xdotool type --delay 25 "RDPASS='$RDP_PASS' nohup bash <(curl -sL https://raw.githubusercontent.com/iLondBlocks-t/apk-emulator-test/mc-deb-test/mcsetup.sh) > /tmp/mcsetup.log 2>&1 &"
+          xdotool key Return
+          sleep 2
+          xdotool key ctrl+j
+          sleep 5
+          # 3) watcher: pushes title-screen signal to the RDP clipboard
+          xdotool type --delay 25 "echo '$RDP_PASS' | sudo -S apt-get install -y xclip > /dev/null 2>&1; ( for i in \$(seq 1 220); do grep -q 'atlas/map_decorations' /home/RDP/mc-proof/client.log 2>/dev/null && { echo "MC-TITLE-OK mods: \$(ls /home/RDP/.minecraft/mods | paste -sd' ' -) shaders: \$(ls /home/RDP/.minecraft/shaderpacks | paste -sd' ' -)" | xclip -selection clipboard; break; }; sleep 4; done ) > /dev/null 2>&1 &"
+          xdotool key Return
+          sleep 2
+          xdotool key ctrl+j
+          sleep 3
+          xwd -root -silent | xwdtopnm | pnmtopng > type2-typed.png
+          # poll clipboard for the title-screen signal
+          for i in $(seq 1 120); do
+            sleep 10
+            CB=$(xclip -selection clipboard -o 2>/dev/null)
+            case "$CB" in
+              MC-TITLE-OK*) echo "$CB"; echo WATCH-RESULT-OK; break;;
+            esac
+          done
+          xwd -root -silent | xwdtopnm | pnmtopng > type3-final.png
+          exit 0
+
+      - name: Upload stage screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: typed-stages
+          path: type*.png
