@@ -1,0 +1,24 @@
++ adb logcat -c
++ adb shell input swipe 367 16 368 16 150
++ sleep 2
++ adb shell input swipe 302 172 303 172 150
++ sleep 1
++ adb exec-out screencap -p
++ sleep 1
++ adb exec-out screencap -p
++ sleep 1
++ adb exec-out screencap -p
++ adb logcat -d
++ grep -i 'dance\|bend'
++ tail -10
+12-08 17:30:19.056 27141 27159 I REPLAYMOD: own: piece 3 src 1f4 mode 2 inf 0.00 mat 0x0 pose 1 pos 0.00 0.19 1.74 rot -0.22 -0.00 0.00 bend 0.66 bodyBend 1
+12-08 17:30:19.057 27141 27159 I REPLAYMOD: own: piece 4 src 7a0 mode 2 inf 0.25 mat 0xc2aafc24 pose 1 pos 0.00 0.19 1.74 rot -0.22 -0.00 0.00 bend 0.66 bodyBend 1
+12-08 17:30:19.057 27141 27159 I REPLAYMOD: own: piece 6 src 294 mode 1 inf 0.00 mat 0x0 pose 2 pos 2.28 0.61 -0.82 rot -0.14 -0.01 0.54 bend 1.02 bodyBend 1
+12-08 17:30:19.057 27141 27159 I REPLAYMOD: own: piece 7 src 520 mode 1 inf 0.25 mat 0xc2aafc24 pose 2 pos 2.28 0.61 -0.82 rot -0.14 -0.01 0.54 bend 1.02 bodyBend 1
+12-08 17:30:19.057 27141 27159 I REPLAYMOD: own: piece 9 src 334 mode 1 inf 0.00 mat 0x0 pose 3 pos 6.26 5.02 -0.41 rot 0.21 0.01 0.46 bend 0.00 bodyBend 1
+12-08 17:30:19.057 27141 27159 I REPLAYMOD: own: piece 10 src 5c0 mode 1 inf 0.25 mat 0xc2aafc24 pose 3 pos 6.26 5.02 -0.41 rot 0.21 0.01 0.46 bend 0.00 bodyBend 1
+12-08 17:30:19.057 27141 27159 I REPLAYMOD: own: piece 12 src 3d4 mode 1 inf 0.00 mat 0x0 pose 4 pos -1.90 11.90 -0.87 rot -0.22 -0.00 0.00 bend 0.00 bodyBend 1
+12-08 17:30:19.057 27141 27159 I REPLAYMOD: own: piece 13 src 700 mode 1 inf 0.25 mat 0xc2aafc24 pose 4 pos -1.90 11.90 -0.87 rot -0.22 -0.00 0.00 bend 0.00 bodyBend 1
+12-08 17:30:19.057 27141 27159 I REPLAYMOD: own: piece 14 src 474 mode 1 inf 0.00 mat 0x0 pose 5 pos 0.00 0.21 1.84 rot -0.18 -0.00 0.00 bend 0.05 bodyBend 1
+12-08 17:30:19.057 27141 27159 I REPLAYMOD: own: piece 15 src 660 mode 1 inf 0.25 mat 0xc2aafc24 pose 5 pos 0.00 0.21 1.84 rot -0.18 -0.00 0.00 bend 0.05 bodyBend 1
+agent runtime 6.979045207s
