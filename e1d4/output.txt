@@ -1,0 +1,89 @@
+[08:38:47.754 t26811] libminecraftpe base 0xd25aa000
+[08:38:47.756 t26811] hooks installed: 60 handle slots x2 vtables + LocalPlayer::normalTick (orig=0xd29d5c09)
+[08:38:47.757 t26811] gates: voice=1 studio=1
+[08:38:47.758 t26811] ItemInstance::setNull=0xd2ac366d
+[08:38:47.759 t26811] symbol missing: _ZN16SynchedEntityData12assignValuesERKSt6vectorISt10unique_ptrI8DataItemSt14default_deleteIS3_EESaIS6_EER6Entity
+[08:38:47.764 t26811] single-player layer ready=1 (empty rep 0xd3b6da6c, vtIn 0xd2c9a328, vtOut 0xd2c9fdd8)
+[08:38:47.766 t26811] freeze: Entity::tick hooked
+[08:38:47.766 t26811] freeze: ParticleEngine::tick hooked
+[08:38:47.777 t26811] particles: Level::addParticle hooked
+[08:38:47.778 t26811] nametag icons: LevelRenderer::renderNameTags hooked (own icon, third person)
+[08:38:47.778 t26811] nametag icons: EntityRenderer::renderText hooked (other players)
+[08:38:47.780 t26811] Options rows: Voice Chat + Replay Studio added after Hide GUI (Experimental)
+[08:38:47.780 t26811] controls visibility: game touch-control render rule hooked
+[08:38:47.780 t26811] PauseScreen render/tick hooked (game menu detection)
+[08:38:47.780 t26811] fx: fullbright hook ready
+[08:38:47.781 t26811] fx: hitbox flag hook ready
+[08:38:47.781 t26811] fx: hitbox render hook ready
+[08:38:47.781 t26811] touch: stock buttons, no touch hooks (build 72)
+[08:38:47.781 t26811] dance: ModelPart::render hooked (stock parts replaced at the call site)
+[08:38:47.781 t26811] dance: _ZTV13HumanoidModel render/setupAnim hooked (vtable)
+[08:38:47.781 t26811] dance: _ZTV11PlayerModel render/setupAnim hooked (vtable)
+[08:38:47.782 t26811] voice: gnustl assign=0xd3b4fcf1
+[08:38:47.782 t26811] send block installed (vtable 0xd2ca1400, orig 0xd2a40f11 0xd2a40f51)
+[08:38:47.782 t26811] export: eglSwapBuffers hooked via GOT 0xd2d04b9c (real 0xd2db5d1d)
+[08:38:47.783 t26811] auto-record setting: 0
+====STATUS:
+actors=0
+actrec=0
+acttype=32
+actkeys=0
+autorec=0
+rec=0
+play=0
+paused=0
+speed=1.00
+mode=0
+keys=0
+t=0
+dur=0
+recpackets=0
+skipped=0
+fed=0
+errors=0
+seen=0
+handler=0
+name=
+pos=0
+total=0
+sp=0
+spchunks=0/0
+spents=0/0
+spparticles=0
+freezeskips=0
+in=0
+out=0
+loop=0
+export=0
+expframes=0
+expfps=30
+expname=
+vc=0
+vcrx=0
+vctx=0
+ingame=0
+server=0
+wall=1796719499
+pause=0
+recpaused=0
+ogv=1
+ogs=1
+controls=0
+worldopen=0
+keyt=
+ghost=0
+gup=0
+gconn=-1
+gfail=0
+gaddr=
+lobby=0
+lobbychunks=0
+lobbysaved=0
+lobbyseen=0
+lobbykept=0
+fps=0
+hudpos=0
+px=0.0
+py=-1.6
+pz=0.0
+agent runtime .109861231s
