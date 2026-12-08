@@ -1,0 +1,14 @@
++ adb shell getprop ro.product.cpu.abi
+x86
++ adb shell getprop ro.product.cpu.abilist
+x86,armeabi-v7a,armeabi
++ adb shell getprop ro.build.version.release
+9
++ adb shell getprop ro.build.version.sdk
+28
++ grep -i 'vending\|gms'
++ adb shell pm list packages
++ head -5
+package:com.android.vending
+package:com.google.android.gms
+agent runtime .182779800s
