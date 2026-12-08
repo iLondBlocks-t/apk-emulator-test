@@ -1,1 +1,3 @@
-xdotool mousemove_relative -- 0 50; sleep 2; xdotool mousedown 1; sleep 1; xdotool mouseup 1; sleep 2; xdotool mousedown 1; sleep 1; xdotool mouseup 1; sleep 2; xdotool keydown w; xdotool key space; sleep 1; xdotool key space; sleep 1; xdotool keyup w; sleep 1
+cc(){ xdotool mousemove $(($1+17)) $(($2+28)); sleep 1; xdotool click 1; sleep ${3:-3}; }
+xdotool key Escape; sleep 4
+cc 804 399 4
