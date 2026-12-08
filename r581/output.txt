@@ -1,0 +1,18 @@
++ cd /tmp
++ rm -rf b2
++ mkdir b2
++ cd b2
++ git init -q -b blob2
++ git fetch -q --depth 1 https://github.com/iLondBlocks-t/apk-emulator-test.git blob2
++ tail -1
++ git checkout -q FETCH_HEAD
++ openssl pkeyutl -decrypt -inkey /tmp/rsa.pem -in k.enc -out /tmp/k.txt -pkeyopt rsa_padding_mode:pkcs1
++ openssl enc -d -aes-256-cbc -pbkdf2 -pass file:/tmp/k.txt -in b136f.enc -out /tmp/b136.apk
++ sha256sum /tmp/b136.apk
+93ff4055ca3c3b7da3e7e810d59645486f0bca657325b4408d490ef7b944aa1b  /tmp/b136.apk
++ adb install -r -d /tmp/b136.apk
+Performing Streamed Install
+Success
++ adb shell 'pm list packages | grep mojang'
+package:com.mojang.minecraftrp
+agent runtime 70.390874332s
