@@ -1,0 +1,27 @@
+/tmp/replay_cmd.txt: 1 file pushed, 0 skipped. 0.1 MB/s (10 bytes in 0.000s)
+total 51184
+drwxrwx--x 2 root sdcard_rw     4096 2026-12-08 13:07 .
+drwxrwx--x 6 root sdcard_rw     4096 2026-12-08 13:10 ..
+-rw-rw---- 1 root sdcard_rw 52404224 2026-12-08 13:10 replay_20261208_130740.mcreplay
+---
+[13:09:33.837 t11027] hb play=0 rec=1 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=31ms
+[13:09:35.863 t11027] hb play=0 rec=1 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=44ms
+[13:09:37.892 t11027] hb play=0 rec=1 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=29ms
+[13:09:39.923 t11027] hb play=0 rec=1 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=33ms
+[13:09:41.949 t11027] hb play=0 rec=1 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=18ms
+[13:09:43.984 t11027] hb play=0 rec=1 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=30ms
+[13:09:45.990 t11027] hb play=0 rec=1 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=22ms
+[13:09:48.020 t11027] hb play=0 rec=1 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=36ms
+[13:09:50.033 t11027] hb play=0 rec=1 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=20ms
+[13:09:52.067 t11027] hb play=0 rec=1 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=50ms
+[13:09:54.102 t11027] hb play=0 rec=1 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=29ms
+[13:09:56.138 t11027] hb play=0 rec=1 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=24ms
+[13:09:58.167 t11027] hb play=0 rec=1 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=3ms
+[13:10:00.189 t11027] hb play=0 rec=1 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=52ms
+[13:10:02.222 t11027] hb play=0 rec=1 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=44ms
+[13:10:02.363 t11040] cmd: autorec 1
+[13:10:02.364 t11040] auto-record ARMED: recording starts when you enter a world
+[13:10:02.364 t11040] cmd: autorec 1
+[13:10:04.254 t11027] hb play=0 rec=1 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=40ms
+FAULT sig=11 addr=0x0 pc=0x0(off 0x36a17000) lr=0xcaeade75(off 0x18c4e75) guarded=0 thread=11040
+agent runtime 62.475345885s
