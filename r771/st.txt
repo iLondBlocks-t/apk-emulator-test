@@ -1,0 +1,6 @@
+play=1
+dur=299896
+name=replay_20261208_170052.mcreplay
+expname=
+worldopen=0
+title=1
