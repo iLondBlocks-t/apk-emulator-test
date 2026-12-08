@@ -1,0 +1,7 @@
++ adb shell 'monkey -p com.mojang.minecraftrp -c android.intent.category.LAUNCHER 1'
++ sleep 14
++ adb shell pidof com.mojang.minecraftrp
+26345
++ adb exec-out screencap -p
+/tmp/run.sh: line 6: /tmp/getout2/launch.png: No such file or directory
+agent runtime 14.215741593s
