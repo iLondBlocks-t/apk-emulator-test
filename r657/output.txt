@@ -1,0 +1,4 @@
+[13:51:55.456 t16324] rewind: removing 0+0 entities now
+[13:51:55.456 t16324] dance: world reset (rig generation 10); stale own-model parts dropped
+[13:51:55.456 t16324] rewind: done
+agent runtime 5.022317745s
