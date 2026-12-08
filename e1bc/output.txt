@@ -1,0 +1,17 @@
+gfx_particleviewdistance:0
+gfx_particleviewdistance:0
+t1 pid=13888
+t2 pid=13888
+t3 pid=13888
+t4 pid=13888
+t5 pid=13888
+t6 pid=13888
+12-08 07:24:43.805 13888 13906 I chatty  : uid=10086(com.mojang.minecraftrp) Thread-3 identical 11 lines
+12-08 07:24:43.820 13888 13906 I chatty  : uid=10086(com.mojang.minecraftrp) Thread-3 identical 11 lines
+12-08 07:24:43.838 13888 13906 I chatty  : uid=10086(com.mojang.minecraftrp) Thread-3 identical 11 lines
+12-08 07:24:43.855 13888 13906 I chatty  : uid=10086(com.mojang.minecraftrp) Thread-3 identical 11 lines
+12-08 07:24:43.971 13888 13906 I chatty  : uid=10086(com.mojang.minecraftrp) Thread-3 identical 11 lines
+12-08 07:24:43.972 13888 13906 I chatty  : uid=10086(com.mojang.minecraftrp) Thread-3 identical 4 lines
+12-08 07:24:44.111 13888 13906 I chatty  : uid=10086(com.mojang.minecraftrp) Thread-3 identical 158 lines
+12-08 07:25:17.815  1913  1913 I Zygote  : Process 13448 exited due to signal (9)
+agent runtime 55.726360281s
