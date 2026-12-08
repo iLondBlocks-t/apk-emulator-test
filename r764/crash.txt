@@ -1,0 +1,26 @@
+12-08 17:06:21.426 24888 24911 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0x18 in tid 24911 (Thread-3), pid 24888 (ang.minecraftrp)
+12-08 17:06:21.468 25314 25314 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-08 17:06:21.468 25314 25314 F DEBUG   : Build fingerprint: 'google/sdk_gphone_x86_arm/generic_x86_arm:9/PSR1.180720.117/5875966:user/release-keys'
+12-08 17:06:21.468 25314 25314 F DEBUG   : Revision: '0'
+12-08 17:06:21.468 25314 25314 F DEBUG   : ABI: 'x86'
+12-08 17:06:21.468 25314 25314 F DEBUG   : pid: 24888, tid: 24911, name: Thread-3  >>> com.mojang.minecraftrp <<<
+12-08 17:06:21.468 25314 25314 F DEBUG   : signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0x18
+12-08 17:06:21.468 25314 25314 F DEBUG   : Cause: null pointer dereference
+12-08 17:06:21.468 25314 25314 F DEBUG   :     eax 00000018  ebx c8702480  ecx c87022b8  edx e8d38d9c
+12-08 17:06:21.468 25314 25314 F DEBUG   :     edi 00000002  esi 00000004
+12-08 17:06:21.468 25314 25314 F DEBUG   :     ebp c8702298  esp c8702250  eip e1fa6140
+12-08 17:06:21.474 25314 25314 F DEBUG   : 
+12-08 17:06:21.474 25314 25314 F DEBUG   : backtrace:
+12-08 17:06:21.474 25314 25314 F DEBUG   :     #00 pc 00096140  /system/lib/libndk_translation.so (ndk_translation::InsnInterpreter::FaultyLoad(ndk_translation::Format, ndk_translation::DecoderReg)+128)
+12-08 17:06:21.474 25314 25314 F DEBUG   :     #01 pc 0009b2f6  /system/lib/libndk_translation.so (ndk_translation::(anonymous namespace)::ArmInterpreter::GenFaultyLoad(ndk_translation::Format, int)+70)
+12-08 17:06:21.474 25314 25314 F DEBUG   :     #02 pc 000a8c9d  /system/lib/libndk_translation.so (ndk_translation::SemanticsDecoder::LDR_immediate(ndk_translation::LDR_immediate_Args const&)+813)
+12-08 17:06:21.474 25314 25314 F DEBUG   :     #03 pc 000ef39d  /system/lib/libndk_translation.so (ndk_translation::ArmDecoder::TranslateThumbInsn(unsigned short const*)+6461)
+12-08 17:06:21.474 25314 25314 F DEBUG   :     #04 pc 0009aca0  /system/lib/libndk_translation.so (ndk_translation::(anonymous namespace)::DecodeInsn(unsigned int, ndk_translation::(anonymous namespace)::ArmInterpreter*, ndk_translation::ProcessState*, ndk_translation::ArmDecoder*)+144)
+12-08 17:06:21.475 25314 25314 F DEBUG   :     #05 pc 0009aec7  /system/lib/libndk_translation.so (ndk_translation::InterpretTrace(ndk_translation::ProcessState*)+327)
+12-08 17:06:21.475 25314 25314 F DEBUG   :     #06 pc 00089690  /system/lib/libndk_translation.so (ndk_translation_HandleNotTranslated+288)
+12-08 17:06:21.475 25314 25314 F DEBUG   :     #07 pc 000893f7  /system/lib/libndk_translation.so (ndk_translation::ExecuteGuest(ndk_translation::ProcessState*, unsigned int)+231)
+12-08 17:06:21.475 25314 25314 F DEBUG   :     #08 pc 00080fb4  /system/lib/libndk_translation.so (ndk_translation::RunGuestCall(unsigned int, int, int, unsigned int*)+372)
+12-08 17:06:21.475 25314 25314 F DEBUG   :     #09 pc 00081106  /system/lib/libndk_translation.so (ndk_translation::GuestCall::RunRes32(unsigned int)+38)
+12-08 17:06:21.475 25314 25314 F DEBUG   :     #10 pc 0008393f  /system/lib/libndk_translation.so (ndk_translation::(anonymous namespace)::RunGuestThread(void*)+159)
+12-08 17:06:21.475 25314 25314 F DEBUG   :     #11 pc 0008f065  /system/lib/libc.so (__pthread_start(void*)+53)
+12-08 17:06:21.475 25314 25314 F DEBUG   :     #12 pc 0002485b  /system/lib/libc.so (__start_thread+75)
