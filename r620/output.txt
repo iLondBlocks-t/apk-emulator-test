@@ -1,0 +1,7 @@
+/tmp/replay_cmd.txt: 1 file pushed, 0 skipped. 0.1 MB/s (10 bytes in 0.000s)
+/tmp/replay_cmd.txt: 1 file pushed, 0 skipped. 0.1 MB/s (10 bytes in 0.000s)
+/tmp/replay_cmd.txt: 1 file pushed, 0 skipped. 0.2 MB/s (10 bytes in 0.000s)
+[13:29:20.616 t14869] hb play=0 rec=1 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=43ms menu=00
+[13:29:22.649 t14869] hb play=0 rec=1 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=39ms menu=00
+[13:29:24.681 t14869] hb play=0 rec=1 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=39ms menu=00
+agent runtime 92.462762132s
