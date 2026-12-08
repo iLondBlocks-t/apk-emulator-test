@@ -1,0 +1,7 @@
+12-08 17:05:52.198 24888 24907 I REPLAYMOD: auto-record: world left, saving
+12-08 17:05:52.200 24888 24907 I REPLAYMOD: recording stopped: replay_20261208_170052.mcreplay packets=10045
+12-08 17:05:52.201 24888 24907 I REPLAYMOD: packets seen per handler slot since start: 10:29 13:4 16:20 20:3 22:8 27:21 29:51 31:2 32:22 33:36 35:2 56:2 58:62 | handler self: legacy=0x0 client=0xc3a65400 | freeze skips=0
+12-08 17:06:20.353 24888 24911 I REPLAYMOD: cmd: join 147.185.221.217 49426
+12-08 17:06:20.356 24888 24911 I REPLAYMOD: join requested: 147.185.221.217:49426
+12-08 17:06:20.356 24888 24911 I REPLAYMOD: cmd: join 147.185.221.217 49426
+12-08 17:06:20.401 24888 24911 I REPLAYMOD: join: leaving the world first...
