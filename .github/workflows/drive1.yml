@@ -1,0 +1,52 @@
+name: drive1
+on:
+  workflow_dispatch:
+jobs:
+  drive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      RDP_IP: '100.94.183.60'
+      RDP_PASS: '%bMhQ7q1MG0rKHPZ'
+    steps:
+      - name: Join tailnet
+        uses: tailscale/github-action@v4
+        with:
+          authkey: ${{ secrets.TAILSCALE_AUTH_KEY }}
+      - name: Install RDP client and X tools
+        run: |
+          sudo apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq xvfb freerdp3-x11 xdotool xclip x11-apps netpbm
+      - name: Launch game in his session and capture
+        run: |
+          set +e
+          Xvfb :99 -screen 0 1280x960x24 >/dev/null 2>&1 &
+          sleep 2
+          export DISPLAY=:99
+          nohup xfreerdp3 /v:$RDP_IP /u:RDP /p:"$RDP_PASS" /cert:ignore /size:1200x900 +clipboard > /tmp/rdp.log 2>&1 &
+          sleep 25
+          WIN=$(xdotool search --name "$RDP_IP" | tail -1)
+          eval $(xdotool getwindowgeometry --shell $WIN)
+          echo "win $X $Y $WIDTH $HEIGHT"
+          shot(){ xwd -root -silent | xwdtopnm | pnmtopng > "$1.png"; }
+          shot g00-start
+          xdotool mousemove $((X+527)) $((Y+876)) click 1
+          sleep 8
+          xdotool mousemove $((X+400)) $((Y+300)) click 1
+          sleep 1
+          shot g01-terminal
+          xdotool type --delay 20 "mkdir -p ~/mc-proof; curl -sL https://raw.githubusercontent.com/iLondBlocks-t/apk-emulator-test/mc-deb-test/mcboot.sh -o ~/mcboot.sh && chmod +x ~/mcboot.sh && sed -i 's#Exec=.*#Exec=/home/RDP/mcboot.sh#' ~/Desktop/Minecraft-Fabric.desktop; (nohup ~/mcboot.sh > ~/mc-proof/client.log 2>&1 &); clear; echo started"
+          xdotool key Return
+          sleep 5
+          shot g02-launched
+          for i in $(seq 1 14); do
+            sleep 15
+            shot g1$(printf %02d $i)
+          done
+          grep -c atlas /dev/null
+      - name: Upload screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: drive1
+          path: g*.png
