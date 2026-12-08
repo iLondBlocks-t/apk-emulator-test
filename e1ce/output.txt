@@ -1,0 +1,32 @@
+=== emu1 mod log, join window:
+[08:04:46.275 t22100] export: eglSwapBuffers hooked via GOT 0xd2bb7b9c (real 0xd2c49d1d)
+[08:04:46.275 t22100] auto-record setting: 0
+[08:06:44.232 t23296] === REPLAY EMU SESSION START pid=23296 (game process loaded libreplay) ===
+[08:06:44.251 t23315] === REPLAY EMU worker start (build 72) ===
+[08:06:44.345 t23315] symbols: vtC=0xd2c3ea60 vtL=0xd2c3eba0 vtP=0xd2c3ada8 ctor=0xd2b93427 ctorData=0xd2b934a1 dtor=0xd2b93501 createPacket=0xd29a5a75 addPlayerCtor=0xd2a65899
+[08:06:47.349 t23315] libminecraftpe base 0xd254a000
+[08:06:47.350 t23315] hooks installed: 60 handle slots x2 vtables + LocalPlayer::normalTick (orig=0xd2975c09)
+[08:06:47.351 t23315] gates: voice=1 studio=1
+[08:06:47.352 t23315] ItemInstance::setNull=0xd2a6366d
+[08:06:47.353 t23315] symbol missing: _ZN16SynchedEntityData12assignValuesERKSt6vectorISt10unique_ptrI8DataItemSt14default_deleteIS3_EESaIS6_EER6Entity
+[08:06:47.359 t23315] single-player layer ready=1 (empty rep 0xd3a79a6c, vtIn 0xd2c3a328, vtOut 0xd2c3fdd8)
+[08:06:47.360 t23315] freeze: Entity::tick hooked
+[08:06:47.361 t23315] freeze: ParticleEngine::tick hooked
+[08:06:47.366 t23315] particles: Level::addParticle hooked
+[08:06:47.367 t23315] nametag icons: LevelRenderer::renderNameTags hooked (own icon, third person)
+[08:06:47.367 t23315] nametag icons: EntityRenderer::renderText hooked (other players)
+[08:06:47.370 t23315] controls visibility: game touch-control render rule hooked
+[08:06:47.370 t23315] PauseScreen render/tick hooked (game menu detection)
+[08:06:47.370 t23315] fx: fullbright hook ready
+[08:06:47.371 t23315] fx: hitbox flag hook ready
+[08:06:47.371 t23315] fx: hitbox render hook ready
+[08:06:47.371 t23315] touch: stock buttons, no touch hooks (build 72)
+[08:06:47.371 t23315] dance: ModelPart::render hooked (stock parts replaced at the call site)
+[08:06:47.371 t23315] dance: _ZTV13HumanoidModel render/setupAnim hooked (vtable)
+[08:06:47.371 t23315] dance: _ZTV11PlayerModel render/setupAnim hooked (vtable)
+[08:06:47.373 t23315] voice: gnustl assign=0xd3a5bcf1
+[08:06:47.373 t23315] send block installed (vtable 0xd2c41400, orig 0xd29e0f11 0xd29e0f51)
+[08:06:47.374 t23315] export: eglSwapBuffers hooked via GOT 0xd2ca4b9c (real 0xd2e1dd1d)
+[08:06:47.375 t23315] auto-record setting: 0
+[08:07:20.316 t23316] Options: Voice Chat + Replay Studio rows added under Hide GUI (Experimental)
+agent runtime .060123312s
