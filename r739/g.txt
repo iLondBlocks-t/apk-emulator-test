@@ -1,0 +1,3 @@
+[16:50:22.164 t23622] ghost: stats client 0: from player 2 pkts/2400 B, to player 0 pkts/0 B
+[16:50:27.272 t23622] ghost: stats client 0: from player 2 pkts/2400 B, to player 0 pkts/0 B
+[16:50:32.389 t23622] ghost: stats client 0: from player 2 pkts/2400 B, to player 0 pkts/0 B
