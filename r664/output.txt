@@ -1,0 +1,5 @@
+[16:20:59.022 t16324] cmd: key redo
+[16:20:59.022 t16324] cmd: key redo
+[16:21:00.374 t16324] cmd: key
+[16:21:00.374 t16324] cmd: key
+agent runtime 3.591866983s
