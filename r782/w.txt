@@ -1,0 +1,426 @@
+12-08 17:17:20.507 25828 25849 V MinecraftPE: Root: 32.103/64.253ms (excl: 0.494ms)
+12-08 17:17:20.507 25828 25849 V MinecraftPE: 	Tick: 1.913/5.583ms (excl: 1.619ms)
+12-08 17:17:20.507 25828 25849 V MinecraftPE: 		TickUI: 0.294/1.040ms (excl: 0.240ms) (2 hits)
+12-08 17:17:20.507 25828 25849 V MinecraftPE: 			HandleDirty: 0.054/0.629ms (2 hits)
+12-08 17:17:20.507 25828 25849 V MinecraftPE: 		TickEntity: 9 hits
+12-08 17:17:20.507 25828 25849 V MinecraftPE: 	BeginFrame: 0.157/1.328ms
+12-08 17:17:20.507 25828 25849 V MinecraftPE: 	Render: 13.773/36.427ms (excl: 11.111ms)
+12-08 17:17:20.507 25828 25849 V MinecraftPE: 		RenderLevel: 1.842/4.353ms (excl: 1.111ms)
+12-08 17:17:20.507 25828 25849 V MinecraftPE: 			Culling: 0.732/2.552ms
+12-08 17:17:20.507 25828 25849 V MinecraftPE: 			RenderChunkNear: 77 hits
+12-08 17:17:20.507 25828 25849 V MinecraftPE: 			RenderChunkFar: 26 hits
+12-08 17:17:20.507 25828 25849 V MinecraftPE: 			RenderEntity: 6 hits
+12-08 17:17:20.507 25828 25849 V MinecraftPE: 		RenderUI: 0.820/4.443ms (excl: 0.150ms) (2 hits)
+12-08 17:17:20.507 25828 25849 V MinecraftPE: 			BatchUpdate: 0.378/4.068ms (2 hits)
+12-08 17:17:20.507 25828 25849 V MinecraftPE: 			RenderBatches: 0.292/1.605ms (2 hits)
+12-08 17:17:20.507 25828 25849 V MinecraftPE: 	EndFrame: 16.445/41.133ms (excl: 0.043ms)
+12-08 17:17:20.507 25828 25849 V MinecraftPE: 		Present: 16.402/41.100ms (excl: 0.033ms)
+12-08 17:17:20.507 25828 25849 V MinecraftPE: 			PresentPlatform: 16.370/41.068ms
+12-08 17:17:20.588  1929  1942 W android.os.Debug: failed to get memory consumption info: -1
+12-08 17:17:21.208 25828 25849 I REPLAYMOD: cmd: join 147.185.221.217 49426
+12-08 17:17:21.209 25828 25849 I REPLAYMOD: join requested: 147.185.221.217:49426
+12-08 17:17:21.209 25828 25849 I REPLAYMOD: cmd: join 147.185.221.217 49426
+12-08 17:17:21.259 25828 25849 I REPLAYMOD: join: leaving the world (LeaveLevelScreen path)...
+12-08 17:17:21.353 25828 25855 W System.err: java.net.UnknownHostException: Unable to resolve host "minecraftprod.rtep.msgamestudios.com": No address associated with hostname
+12-08 17:17:21.353 25828 25855 W System.err: 	at org.apache.http.impl.conn.DefaultClientConnectionOperator.openConnection(DefaultClientConnectionOperator.java:142)
+12-08 17:17:21.353 25828 25855 W System.err: Caused by: android.system.GaiException: android_getaddrinfo failed: EAI_NODATA (No address associated with hostname)
+12-08 17:17:21.376 25828 25855 W System.err: java.net.UnknownHostException: Unable to resolve host "minecraftprod.rtep.msgamestudios.com": No address associated with hostname
+12-08 17:17:21.376 25828 25855 W System.err: 	at org.apache.http.impl.conn.DefaultClientConnectionOperator.openConnection(DefaultClientConnectionOperator.java:142)
+12-08 17:17:21.377 25828 25855 W System.err: java.net.UnknownHostException: Unable to resolve host "minecraftprod.rtep.msgamestudios.com": No address associated with hostname
+12-08 17:17:21.378 25828 25855 W System.err: 	at org.apache.http.impl.conn.DefaultClientConnectionOperator.openConnection(DefaultClientConnectionOperator.java:142)
+12-08 17:17:21.378 25828 25855 W System.err: java.net.UnknownHostException: Unable to resolve host "minecraftprod.rtep.msgamestudios.com": No address associated with hostname
+12-08 17:17:21.378 25828 25855 W System.err: 	at org.apache.http.impl.conn.DefaultClientConnectionOperator.openConnection(DefaultClientConnectionOperator.java:142)
+12-08 17:17:21.379 25828 25855 W System.err: java.net.UnknownHostException: Unable to resolve host "minecraftprod.rtep.msgamestudios.com": No address associated with hostname
+12-08 17:17:21.379 25828 25855 W System.err: 	at org.apache.http.impl.conn.DefaultClientConnectionOperator.openConnection(DefaultClientConnectionOperator.java:142)
+12-08 17:17:21.380 25828 25855 W System.err: java.net.UnknownHostException: Unable to resolve host "minecraftprod.rtep.msgamestudios.com": No address associated with hostname
+12-08 17:17:21.380 25828 25855 W System.err: 	at org.apache.http.impl.conn.DefaultClientConnectionOperator.openConnection(DefaultClientConnectionOperator.java:142)
+12-08 17:17:21.380 25828 25855 W System.err: java.net.UnknownHostException: Unable to resolve host "minecraftprod.rtep.msgamestudios.com": No address associated with hostname
+12-08 17:17:21.380 25828 25855 W System.err: 	at org.apache.http.impl.conn.DefaultClientConnectionOperator.openConnection(DefaultClientConnectionOperator.java:142)
+12-08 17:17:21.380 25828 25855 W System.err: java.net.UnknownHostException: Unable to resolve host "minecraftprod.rtep.msgamestudios.com": No address associated with hostname
+12-08 17:17:21.380 25828 25855 W System.err: 	at org.apache.http.impl.conn.DefaultClientConnectionOperator.openConnection(DefaultClientConnectionOperator.java:142)
+12-08 17:17:21.381 25828 25855 W System.err: java.net.UnknownHostException: Unable to resolve host "minecraftprod.rtep.msgamestudios.com": No address associated with hostname
+12-08 17:17:21.381 25828 25855 W System.err: 	at org.apache.http.impl.conn.DefaultClientConnectionOperator.openConnection(DefaultClientConnectionOperator.java:142)
+12-08 17:17:21.382 25828 25855 W System.err: java.net.UnknownHostException: Unable to resolve host "minecraftprod.rtep.msgamestudios.com": No address associated with hostname
+12-08 17:17:21.382 25828 25855 W System.err: 	at org.apache.http.impl.conn.DefaultClientConnectionOperator.openConnection(DefaultClientConnectionOperator.java:142)
+12-08 17:17:21.382 25828 25855 W System.err: java.net.UnknownHostException: Unable to resolve host "minecraftprod.rtep.msgamestudios.com": No address associated with hostname
+12-08 17:17:21.382 25828 25855 W System.err: 	at org.apache.http.impl.conn.DefaultClientConnectionOperator.openConnection(DefaultClientConnectionOperator.java:142)
+12-08 17:17:21.382 25828 25855 W System.err: java.net.UnknownHostException: Unable to resolve host "minecraftprod.rtep.msgamestudios.com": No address associated with hostname
+12-08 17:17:21.383 25828 25855 W System.err: 	at org.apache.http.impl.conn.DefaultClientConnectionOperator.openConnection(DefaultClientConnectionOperator.java:142)
+12-08 17:17:21.383 25828 25855 W System.err: java.net.UnknownHostException: Unable to resolve host "minecraftprod.rtep.msgamestudios.com": No address associated with hostname
+12-08 17:17:21.383 25828 25855 W System.err: 	at org.apache.http.impl.conn.DefaultClientConnectionOperator.openConnection(DefaultClientConnectionOperator.java:142)
+12-08 17:17:21.383 25828 25855 W System.err: java.net.UnknownHostException: Unable to resolve host "minecraftprod.rtep.msgamestudios.com": No address associated with hostname
+12-08 17:17:21.383 25828 25855 W System.err: 	at org.apache.http.impl.conn.DefaultClientConnectionOperator.openConnection(DefaultClientConnectionOperator.java:142)
+12-08 17:17:22.365 25828 25849 I REPLAYMOD: join: connecting to 147.185.221.217:49426
+12-08 17:17:22.507 25828 25849 V MinecraftPE: Root: 64.463/1045.209ms (excl: 0.737ms)
+12-08 17:17:22.507 25828 25849 V MinecraftPE: 	Tick: 38.155/1037.705ms (excl: 37.576ms)
+12-08 17:17:22.507 25828 25849 V MinecraftPE: 		TickUI: 0.510/5.541ms (excl: 0.482ms) (1 hits)
+12-08 17:17:22.507 25828 25849 V MinecraftPE: 			HandleDirty: 0.097/0.891ms (excl: 0.044ms) (2 hits)
+12-08 17:17:22.507 25828 25849 V MinecraftPE: 				PopulateControls: 0.014/0.096ms (0 hits)
+12-08 17:17:22.507 25828 25849 V MinecraftPE: 				BindData: 0.020/0.248ms (0 hits)
+12-08 17:17:22.507 25828 25849 V MinecraftPE: 				SetupPositions: 0.010/0.106ms (0 hits)
+12-08 17:17:22.507 25828 25849 V MinecraftPE: 				Refresh: 0.008/0.115ms (0 hits)
+12-08 17:17:22.507 25828 25849 V MinecraftPE: 		TickEntity: 5 hits
+12-08 17:17:22.507 25828 25849 V MinecraftPE: 	BeginFrame: 0.182/0.986ms
+12-08 17:17:22.507 25828 25849 V MinecraftPE: 	Render: 14.514/48.781ms (excl: 11.074ms)
+12-08 17:17:22.507 25828 25849 V MinecraftPE: 		RenderLevel: 1.910/12.938ms (excl: 1.023ms) (0 hits)
+12-08 17:17:22.507 25828 25849 V MinecraftPE: 			Culling: 0.886/6.888ms (0 hits)
+12-08 17:17:22.507 25828 25849 V MinecraftPE: 			RenderChunkNear: 47 hits
+12-08 17:17:22.507 25828 25849 V MinecraftPE: 			RenderChunkFar: 15 hits
+12-08 17:17:22.507 25828 25849 V MinecraftPE: 			RenderEntity: 3 hits
+12-08 17:17:22.507 25828 25849 V MinecraftPE: 		RenderUI: 1.530/10.446ms (excl: 0.434ms) (1 hits)
+12-08 17:17:22.507 25828 25849 V MinecraftPE: 			BatchUpdate: 0.438/5.441ms (1 hits)
+12-08 17:17:22.507 25828 25849 V MinecraftPE: 			RenderBatches: 0.657/4.912ms (1 hits)
+12-08 17:17:22.507 25828 25849 V MinecraftPE: 	EndFrame: 13.337/44.626ms (excl: 0.042ms)
+12-08 17:17:22.507 25828 25849 V MinecraftPE: 		Present: 13.295/44.574ms (excl: 0.041ms)
+12-08 17:17:22.507 25828 25849 V MinecraftPE: 			PresentPlatform: 13.255/44.546ms
+12-08 17:17:22.871 25828 25939 I REPLAYMOD: ghost: stats client 0: from player 3 pkts/99 B, to player 3 pkts/99 B
+12-08 17:17:24.510 25828 25849 V MinecraftPE: Root: 17.071/31.199ms (excl: 0.297ms)
+12-08 17:17:24.510 25828 25849 V MinecraftPE: 	Tick: 0.358/0.841ms (excl: 0.165ms)
+12-08 17:17:24.510 25828 25849 V MinecraftPE: 		TickUI: 0.192/0.298ms (excl: 0.162ms) (2 hits)
+12-08 17:17:24.510 25828 25849 V MinecraftPE: 			HandleDirty: 0.030/0.109ms (2 hits)
+12-08 17:17:24.510 25828 25849 V MinecraftPE: 	BeginFrame: 0.080/0.271ms
+12-08 17:17:24.510 25828 25849 V MinecraftPE: 	Render: 1.804/18.685ms (excl: 0.806ms)
+12-08 17:17:24.510 25828 25849 V MinecraftPE: 		RenderUI: 0.998/17.258ms (excl: 0.234ms) (2 hits)
+12-08 17:17:24.510 25828 25849 V MinecraftPE: 			BatchUpdate: 0.108/0.388ms (2 hits)
+12-08 17:17:24.510 25828 25849 V MinecraftPE: 			RenderBatches: 0.655/6.699ms (2 hits)
+12-08 17:17:24.510 25828 25849 V MinecraftPE: 	EndFrame: 14.768/27.846ms (excl: 0.081ms)
+12-08 17:17:24.510 25828 25849 V MinecraftPE: 		Present: 14.686/22.091ms (excl: 0.030ms)
+12-08 17:17:24.510 25828 25849 V MinecraftPE: 			PresentPlatform: 14.656/22.064ms
+12-08 17:17:26.512 25828 25849 V MinecraftPE: Root: 16.918/20.464ms (excl: 0.318ms)
+12-08 17:17:26.512 25828 25849 V MinecraftPE: 	Tick: 0.322/0.541ms (excl: 0.148ms)
+12-08 17:17:26.512 25828 25849 V MinecraftPE: 		TickUI: 0.174/0.234ms (excl: 0.147ms) (2 hits)
+12-08 17:17:26.512 25828 25849 V MinecraftPE: 			HandleDirty: 0.027/0.100ms (2 hits)
+12-08 17:17:26.512 25828 25849 V MinecraftPE: 	BeginFrame: 0.078/0.252ms
+12-08 17:17:26.512 25828 25849 V MinecraftPE: 	Render: 1.511/2.390ms (excl: 0.708ms)
+12-08 17:17:26.512 25828 25849 V MinecraftPE: 		RenderUI: 0.803/1.226ms (excl: 0.123ms) (2 hits)
+12-08 17:17:26.512 25828 25849 V MinecraftPE: 			BatchUpdate: 0.102/0.233ms (2 hits)
+12-08 17:17:26.512 25828 25849 V MinecraftPE: 			RenderBatches: 0.577/0.944ms (2 hits)
+12-08 17:17:26.512 25828 25849 V MinecraftPE: 	EndFrame: 14.902/18.469ms (excl: 0.032ms)
+12-08 17:17:26.512 25828 25849 V MinecraftPE: 		Present: 14.871/18.443ms (excl: 0.031ms)
+12-08 17:17:26.512 25828 25849 V MinecraftPE: 			PresentPlatform: 14.840/18.416ms
+12-08 17:17:27.960 25828 25939 I REPLAYMOD: ghost: stats client 0: from player 13 pkts/2706 B, to player 12 pkts/399 B
+12-08 17:17:28.514 25828 25849 V MinecraftPE: Root: 16.919/19.455ms (excl: 0.294ms)
+12-08 17:17:28.514 25828 25849 V MinecraftPE: 	Tick: 0.336/0.508ms (excl: 0.153ms)
+12-08 17:17:28.514 25828 25849 V MinecraftPE: 		TickUI: 0.183/0.202ms (excl: 0.154ms) (2 hits)
+12-08 17:17:28.514 25828 25849 V MinecraftPE: 			HandleDirty: 0.029/0.097ms (2 hits)
+12-08 17:17:28.514 25828 25849 V MinecraftPE: 	BeginFrame: 0.078/0.243ms
+12-08 17:17:28.514 25828 25849 V MinecraftPE: 	Render: 1.537/2.737ms (excl: 0.710ms)
+12-08 17:17:28.514 25828 25849 V MinecraftPE: 		RenderUI: 0.826/1.653ms (excl: 0.130ms) (2 hits)
+12-08 17:17:28.514 25828 25849 V MinecraftPE: 			BatchUpdate: 0.104/0.252ms (2 hits)
+12-08 17:17:28.514 25828 25849 V MinecraftPE: 			RenderBatches: 0.593/1.381ms (2 hits)
+12-08 17:17:28.514 25828 25849 V MinecraftPE: 	EndFrame: 14.896/17.692ms (excl: 0.031ms)
+12-08 17:17:28.514 25828 25849 V MinecraftPE: 		Present: 14.865/17.661ms (excl: 0.031ms)
+12-08 17:17:28.514 25828 25849 V MinecraftPE: 			PresentPlatform: 14.835/17.629ms
+12-08 17:17:30.517 25828 25849 V MinecraftPE: Root: 16.936/20.799ms (excl: 0.283ms)
+12-08 17:17:30.517 25828 25849 V MinecraftPE: 	Tick: 0.330/0.643ms (excl: 0.141ms)
+12-08 17:17:30.517 25828 25849 V MinecraftPE: 		TickUI: 0.189/0.333ms (excl: 0.160ms) (2 hits)
+12-08 17:17:30.517 25828 25849 V MinecraftPE: 			HandleDirty: 0.030/0.149ms (2 hits)
+12-08 17:17:30.517 25828 25849 V MinecraftPE: 	BeginFrame: 0.071/0.190ms
+12-08 17:17:30.517 25828 25849 V MinecraftPE: 	Render: 1.518/4.267ms (excl: 0.713ms)
+12-08 17:17:30.517 25828 25849 V MinecraftPE: 		RenderUI: 0.806/1.265ms (excl: 0.122ms) (2 hits)
+12-08 17:17:30.517 25828 25849 V MinecraftPE: 			BatchUpdate: 0.104/0.351ms (2 hits)
+12-08 17:17:30.517 25828 25849 V MinecraftPE: 			RenderBatches: 0.580/1.098ms (2 hits)
+12-08 17:17:30.517 25828 25849 V MinecraftPE: 	EndFrame: 14.950/18.547ms (excl: 0.031ms)
+12-08 17:17:30.517 25828 25849 V MinecraftPE: 		Present: 14.919/18.515ms (excl: 0.033ms)
+12-08 17:17:30.517 25828 25849 V MinecraftPE: 			PresentPlatform: 14.886/18.483ms
+12-08 17:17:32.510 25828 25849 V MinecraftPE: Root: 17.566/36.857ms (excl: 0.321ms)
+12-08 17:17:32.510 25828 25849 V MinecraftPE: 	Tick: 0.372/1.071ms (excl: 0.160ms)
+12-08 17:17:32.510 25828 25849 V MinecraftPE: 		TickUI: 0.212/0.886ms (excl: 0.169ms) (2 hits)
+12-08 17:17:32.510 25828 25849 V MinecraftPE: 			HandleDirty: 0.184/4.313ms (excl: 0.049ms) (2 hits)
+12-08 17:17:32.510 25828 25849 V MinecraftPE: 				PopulateControls: 0.028/0.338ms (0 hits)
+12-08 17:17:32.510 25828 25849 V MinecraftPE: 				BindData: 0.074/1.674ms (0 hits)
+12-08 17:17:32.510 25828 25849 V MinecraftPE: 				SetupPositions: 0.012/0.188ms (0 hits)
+12-08 17:17:32.510 25828 25849 V MinecraftPE: 				Refresh: 0.021/0.522ms (0 hits)
+12-08 17:17:32.510 25828 25849 V MinecraftPE: 	BeginFrame: 0.334/26.448ms (excl: 0.285ms)
+12-08 17:17:32.510 25828 25849 V MinecraftPE: 	Render: 1.757/7.334ms (excl: 0.696ms)
+12-08 17:17:32.510 25828 25849 V MinecraftPE: 		RenderUI: 1.061/6.419ms (excl: 0.133ms) (2 hits)
+12-08 17:17:32.510 25828 25849 V MinecraftPE: 			BatchUpdate: 0.118/0.420ms (2 hits)
+12-08 17:17:32.510 25828 25849 V MinecraftPE: 			RenderBatches: 0.809/6.227ms (2 hits)
+12-08 17:17:32.510 25828 25849 V MinecraftPE: 	EndFrame: 15.027/27.687ms (excl: 0.035ms)
+12-08 17:17:32.510 25828 25849 V MinecraftPE: 		Present: 14.991/27.656ms (excl: 0.034ms)
+12-08 17:17:32.510 25828 25849 V MinecraftPE: 			PresentPlatform: 14.958/27.623ms
+12-08 17:17:33.079 25828 25939 I REPLAYMOD: ghost: stats client 0: from player 19 pkts/2806 B, to player 19 pkts/506 B
+12-08 17:17:34.513 25828 25849 V MinecraftPE: Root: 17.371/28.255ms (excl: 0.389ms)
+12-08 17:17:34.513 25828 25849 V MinecraftPE: 	Tick: 0.475/3.787ms (excl: 0.213ms)
+12-08 17:17:34.513 25828 25849 V MinecraftPE: 		TickUI: 0.262/3.000ms (excl: 0.237ms) (2 hits)
+12-08 17:17:34.513 25828 25849 V MinecraftPE: 			HandleDirty: 0.026/0.024ms (2 hits)
+12-08 17:17:34.513 25828 25849 V MinecraftPE: 	BeginFrame: 0.077/0.385ms
+12-08 17:17:34.513 25828 25849 V MinecraftPE: 	Render: 2.181/7.610ms (excl: 0.846ms)
+12-08 17:17:34.513 25828 25849 V MinecraftPE: 		RenderUI: 1.334/6.724ms (excl: 0.130ms) (2 hits)
+12-08 17:17:34.513 25828 25849 V MinecraftPE: 			BatchUpdate: 0.116/0.353ms (2 hits)
+12-08 17:17:34.513 25828 25849 V MinecraftPE: 			RenderBatches: 1.089/6.566ms (2 hits)
+12-08 17:17:34.513 25828 25849 V MinecraftPE: 	EndFrame: 14.559/26.537ms (excl: 0.033ms)
+12-08 17:17:34.513 25828 25849 V MinecraftPE: 		Present: 14.526/26.502ms (excl: 0.032ms)
+12-08 17:17:34.513 25828 25849 V MinecraftPE: 			PresentPlatform: 14.494/26.469ms
+12-08 17:17:36.507 25828 25849 V MinecraftPE: Root: 17.758/30.648ms (excl: 0.333ms)
+12-08 17:17:36.507 25828 25849 V MinecraftPE: 	Tick: 0.327/0.995ms (excl: 0.161ms)
+12-08 17:17:36.507 25828 25849 V MinecraftPE: 		TickUI: 0.166/0.207ms (excl: 0.139ms) (2 hits)
+12-08 17:17:36.507 25828 25849 V MinecraftPE: 			HandleDirty: 0.026/0.032ms (2 hits)
+12-08 17:17:36.507 25828 25849 V MinecraftPE: 	BeginFrame: 0.086/0.691ms
+12-08 17:17:36.507 25828 25849 V MinecraftPE: 	Render: 2.300/8.150ms (excl: 0.900ms)
+12-08 17:17:36.507 25828 25849 V MinecraftPE: 		RenderUI: 1.401/7.125ms (excl: 0.177ms) (2 hits)
+12-08 17:17:36.507 25828 25849 V MinecraftPE: 			BatchUpdate: 0.136/0.769ms (2 hits)
+12-08 17:17:36.507 25828 25849 V MinecraftPE: 			RenderBatches: 1.087/6.958ms (2 hits)
+12-08 17:17:36.507 25828 25849 V MinecraftPE: 	EndFrame: 14.921/28.426ms (excl: 0.040ms)
+12-08 17:17:36.507 25828 25849 V MinecraftPE: 		Present: 14.881/28.392ms (excl: 0.035ms)
+12-08 17:17:36.507 25828 25849 V MinecraftPE: 			PresentPlatform: 14.846/28.359ms
+12-08 17:17:38.106 25828 25939 I REPLAYMOD: ghost: stats client 0: from player 26 pkts/2910 B, to player 25 pkts/609 B
+12-08 17:17:38.514 25828 25849 V MinecraftPE: Root: 17.551/33.234ms (excl: 0.371ms)
+12-08 17:17:38.514 25828 25849 V MinecraftPE: 	Tick: 0.317/0.550ms (excl: 0.149ms)
+12-08 17:17:38.514 25828 25849 V MinecraftPE: 		TickUI: 0.168/0.284ms (excl: 0.141ms) (2 hits)
+12-08 17:17:38.514 25828 25849 V MinecraftPE: 			HandleDirty: 0.027/0.047ms (2 hits)
+12-08 17:17:38.514 25828 25849 V MinecraftPE: 	BeginFrame: 0.079/0.303ms
+12-08 17:17:38.514 25828 25849 V MinecraftPE: 	Render: 2.355/7.973ms (excl: 0.851ms)
+12-08 17:17:38.514 25828 25849 V MinecraftPE: 		RenderUI: 1.504/6.824ms (excl: 0.145ms) (2 hits)
+12-08 17:17:38.514 25828 25849 V MinecraftPE: 			BatchUpdate: 0.176/4.449ms (2 hits)
+12-08 17:17:38.514 25828 25849 V MinecraftPE: 			RenderBatches: 1.183/6.635ms (2 hits)
+12-08 17:17:38.514 25828 25849 V MinecraftPE: 	EndFrame: 14.634/31.012ms (excl: 0.037ms)
+12-08 17:17:38.514 25828 25849 V MinecraftPE: 		Present: 14.597/30.980ms (excl: 0.035ms)
+12-08 17:17:38.514 25828 25849 V MinecraftPE: 			PresentPlatform: 14.562/30.949ms
+12-08 17:17:40.519 25828 25849 V MinecraftPE: Root: 17.533/30.360ms (excl: 0.389ms)
+12-08 17:17:40.519 25828 25849 V MinecraftPE: 	Tick: 0.315/0.629ms (excl: 0.146ms)
+12-08 17:17:40.519 25828 25849 V MinecraftPE: 		TickUI: 0.169/0.249ms (excl: 0.142ms) (2 hits)
+12-08 17:17:40.519 25828 25849 V MinecraftPE: 			HandleDirty: 0.027/0.039ms (2 hits)
+12-08 17:17:40.519 25828 25849 V MinecraftPE: 	BeginFrame: 0.087/1.238ms
+12-08 17:17:40.519 25828 25849 V MinecraftPE: 	Render: 2.410/8.455ms (excl: 0.841ms)
+12-08 17:17:40.519 25828 25849 V MinecraftPE: 		RenderUI: 1.569/7.436ms (excl: 0.163ms) (2 hits)
+12-08 17:17:40.519 25828 25849 V MinecraftPE: 			BatchUpdate: 0.208/3.612ms (2 hits)
+12-08 17:17:40.519 25828 25849 V MinecraftPE: 			RenderBatches: 1.198/7.273ms (2 hits)
+12-08 17:17:40.519 25828 25849 V MinecraftPE: 	EndFrame: 14.532/28.026ms (excl: 0.036ms)
+12-08 17:17:40.519 25828 25849 V MinecraftPE: 		Present: 14.496/27.996ms (excl: 0.034ms)
+12-08 17:17:40.519 25828 25849 V MinecraftPE: 			PresentPlatform: 14.462/27.967ms
+12-08 17:17:42.514 25828 25849 V MinecraftPE: Root: 17.759/31.875ms (excl: 0.325ms)
+12-08 17:17:42.514 25828 25849 V MinecraftPE: 	Tick: 0.481/2.850ms (excl: 0.156ms)
+12-08 17:17:42.514 25828 25849 V MinecraftPE: 		TickUI: 0.325/2.633ms (excl: 0.202ms) (2 hits)
+12-08 17:17:42.514 25828 25849 V MinecraftPE: 			HandleDirty: 0.123/2.555ms (excl: 0.033ms) (2 hits)
+12-08 17:17:42.514 25828 25849 V MinecraftPE: 				PopulateControls: 0.024/0.381ms (0 hits)
+12-08 17:17:42.514 25828 25849 V MinecraftPE: 				BindData: 0.023/0.395ms (0 hits)
+12-08 17:17:42.514 25828 25849 V MinecraftPE: 				SetupPositions: 0.021/0.577ms (0 hits)
+12-08 17:17:42.514 25828 25849 V MinecraftPE: 				Refresh: 0.023/0.452ms (0 hits)
+12-08 17:17:42.514 25828 25849 V MinecraftPE: 	BeginFrame: 0.223/11.769ms
+12-08 17:17:42.514 25828 25849 V MinecraftPE: 	Render: 2.443/7.990ms (excl: 0.847ms)
+12-08 17:17:42.514 25828 25849 V MinecraftPE: 		RenderUI: 1.595/6.803ms (excl: 0.181ms) (2 hits)
+12-08 17:17:42.514 25828 25849 V MinecraftPE: 			BatchUpdate: 0.180/3.212ms (2 hits)
+12-08 17:17:42.514 25828 25849 V MinecraftPE: 			RenderBatches: 1.234/6.637ms (2 hits)
+12-08 17:17:42.514 25828 25849 V MinecraftPE: 	EndFrame: 14.601/29.506ms (excl: 0.038ms)
+12-08 17:17:42.514 25828 25849 V MinecraftPE: 		Present: 14.563/29.453ms (excl: 0.034ms)
+12-08 17:17:42.514 25828 25849 V MinecraftPE: 			PresentPlatform: 14.528/29.421ms
+12-08 17:17:43.228 25828 25939 I REPLAYMOD: ghost: stats client 0: from player 32 pkts/3010 B, to player 32 pkts/716 B
+12-08 17:17:44.513 25828 25849 V MinecraftPE: Root: 17.628/30.642ms (excl: 0.372ms)
+12-08 17:17:44.513 25828 25849 V MinecraftPE: 	Tick: 0.390/3.202ms (excl: 0.146ms)
+12-08 17:17:44.513 25828 25849 V MinecraftPE: 		TickUI: 0.244/2.735ms (excl: 0.154ms) (2 hits)
+12-08 17:17:44.513 25828 25849 V MinecraftPE: 			HandleDirty: 0.090/2.553ms (2 hits)
+12-08 17:17:44.513 25828 25849 V MinecraftPE: 	BeginFrame: 0.119/4.791ms
+12-08 17:17:44.513 25828 25849 V MinecraftPE: 	Render: 2.398/9.156ms (excl: 0.838ms)
+12-08 17:17:44.513 25828 25849 V MinecraftPE: 		RenderUI: 1.559/7.141ms (excl: 0.186ms) (2 hits)
+12-08 17:17:44.513 25828 25849 V MinecraftPE: 			BatchUpdate: 0.162/2.182ms (2 hits)
+12-08 17:17:44.513 25828 25849 V MinecraftPE: 			RenderBatches: 1.211/6.865ms (2 hits)
+12-08 17:17:44.513 25828 25849 V MinecraftPE: 	EndFrame: 14.601/28.526ms (excl: 0.032ms)
+12-08 17:17:44.513 25828 25849 V MinecraftPE: 		Present: 14.569/28.490ms (excl: 0.040ms)
+12-08 17:17:44.513 25828 25849 V MinecraftPE: 			PresentPlatform: 14.529/28.451ms
+12-08 17:17:44.575  1827  1827 E netmgr  : Failed to open QEMU pipe 'qemud:network': Invalid argument
+12-08 17:17:44.575  1827  1827 E netmgr  : WifiForwarder unable to open QEMU pipe: Invalid argument
+12-08 17:17:46.505 25828 25849 V MinecraftPE: Root: 17.730/33.663ms (excl: 0.389ms)
+12-08 17:17:46.505 25828 25849 V MinecraftPE: 	Tick: 0.359/0.735ms (excl: 0.171ms)
+12-08 17:17:46.505 25828 25849 V MinecraftPE: 		TickUI: 0.188/0.355ms (excl: 0.152ms) (2 hits)
+12-08 17:17:46.505 25828 25849 V MinecraftPE: 			HandleDirty: 0.036/0.258ms (2 hits)
+12-08 17:17:46.505 25828 25849 V MinecraftPE: 	BeginFrame: 0.096/1.159ms
+12-08 17:17:46.505 25828 25849 V MinecraftPE: 	Render: 2.362/8.191ms (excl: 0.940ms)
+12-08 17:17:46.505 25828 25849 V MinecraftPE: 		RenderUI: 1.422/7.242ms (excl: 0.182ms) (2 hits)
+12-08 17:17:46.505 25828 25849 V MinecraftPE: 			BatchUpdate: 0.168/3.609ms (2 hits)
+12-08 17:17:46.505 25828 25849 V MinecraftPE: 			RenderBatches: 1.073/6.931ms (2 hits)
+12-08 17:17:46.505 25828 25849 V MinecraftPE: 	EndFrame: 14.755/30.642ms (excl: 0.037ms)
+12-08 17:17:46.505 25828 25849 V MinecraftPE: 		Present: 14.719/30.608ms (excl: 0.033ms)
+12-08 17:17:46.505 25828 25849 V MinecraftPE: 			PresentPlatform: 14.686/30.571ms
+12-08 17:17:48.329 25828 25939 I REPLAYMOD: ghost: stats client 0: from player 39 pkts/3114 B, to player 38 pkts/819 B
+12-08 17:17:48.508 25828 25849 V MinecraftPE: Root: 17.649/30.079ms (excl: 0.343ms)
+12-08 17:17:48.508 25828 25849 V MinecraftPE: 	Tick: 0.402/3.622ms (excl: 0.160ms)
+12-08 17:17:48.508 25828 25849 V MinecraftPE: 		TickUI: 0.242/3.121ms (excl: 0.142ms) (2 hits)
+12-08 17:17:48.508 25828 25849 V MinecraftPE: 			HandleDirty: 0.100/3.043ms (2 hits)
+12-08 17:17:48.508 25828 25849 V MinecraftPE: 	BeginFrame: 0.084/0.673ms
+12-08 17:17:48.508 25828 25849 V MinecraftPE: 	Render: 2.251/7.390ms (excl: 0.940ms)
+12-08 17:17:48.508 25828 25849 V MinecraftPE: 		RenderUI: 1.311/5.821ms (excl: 0.147ms) (2 hits)
+12-08 17:17:48.508 25828 25849 V MinecraftPE: 			BatchUpdate: 0.163/4.633ms (2 hits)
+12-08 17:17:48.508 25828 25849 V MinecraftPE: 			RenderBatches: 1.002/4.907ms (2 hits)
+12-08 17:17:48.508 25828 25849 V MinecraftPE: 	EndFrame: 14.827/28.108ms (excl: 0.045ms)
+12-08 17:17:48.508 25828 25849 V MinecraftPE: 		Present: 14.782/28.080ms (excl: 0.033ms)
+12-08 17:17:48.508 25828 25849 V MinecraftPE: 			PresentPlatform: 14.749/28.054ms
+12-08 17:17:50.513 25828 25849 V MinecraftPE: Root: 17.536/31.970ms (excl: 0.423ms)
+12-08 17:17:50.513 25828 25849 V MinecraftPE: 	Tick: 0.578/6.184ms (excl: 0.259ms)
+12-08 17:17:50.513 25828 25849 V MinecraftPE: 		TickUI: 0.319/3.941ms (excl: 0.293ms) (2 hits)
+12-08 17:17:50.513 25828 25849 V MinecraftPE: 			HandleDirty: 0.026/0.040ms (2 hits)
+12-08 17:17:50.513 25828 25849 V MinecraftPE: 	BeginFrame: 0.083/0.405ms
+12-08 17:17:50.513 25828 25849 V MinecraftPE: 	Render: 2.239/8.153ms (excl: 0.943ms)
+12-08 17:17:50.513 25828 25849 V MinecraftPE: 		RenderUI: 1.296/7.447ms (excl: 0.131ms) (2 hits)
+12-08 17:17:50.513 25828 25849 V MinecraftPE: 			BatchUpdate: 0.181/6.456ms (2 hits)
+12-08 17:17:50.513 25828 25849 V MinecraftPE: 			RenderBatches: 0.985/5.591ms (2 hits)
+12-08 17:17:50.513 25828 25849 V MinecraftPE: 	EndFrame: 14.588/30.018ms (excl: 0.035ms)
+12-08 17:17:50.513 25828 25849 V MinecraftPE: 		Present: 14.553/29.984ms (excl: 0.033ms)
+12-08 17:17:50.513 25828 25849 V MinecraftPE: 			PresentPlatform: 14.520/29.954ms
+12-08 17:17:52.508 25828 25849 V MinecraftPE: Root: 17.754/31.957ms (excl: 0.418ms)
+12-08 17:17:52.508 25828 25849 V MinecraftPE: 	Tick: 0.421/1.870ms (excl: 0.181ms)
+12-08 17:17:52.508 25828 25849 V MinecraftPE: 		TickUI: 0.240/1.630ms (excl: 0.176ms) (2 hits)
+12-08 17:17:52.508 25828 25849 V MinecraftPE: 			HandleDirty: 0.064/1.517ms (excl: 0.028ms) (2 hits)
+12-08 17:17:52.508 25828 25849 V MinecraftPE: 				PopulateControls: 0.015/0.602ms (0 hits)
+12-08 17:17:52.508 25828 25849 V MinecraftPE: 				BindData: 0.009/0.374ms (0 hits)
+12-08 17:17:52.508 25828 25849 V MinecraftPE: 				SetupPositions: 0.005/0.220ms (0 hits)
+12-08 17:17:52.508 25828 25849 V MinecraftPE: 				Refresh: 0.006/0.240ms (0 hits)
+12-08 17:17:52.508 25828 25849 V MinecraftPE: 	BeginFrame: 0.094/0.780ms
+12-08 17:17:52.508 25828 25849 V MinecraftPE: 	Render: 2.490/9.620ms (excl: 0.844ms)
+12-08 17:17:52.508 25828 25849 V MinecraftPE: 		RenderUI: 1.646/8.105ms (excl: 0.212ms) (2 hits)
+12-08 17:17:52.508 25828 25849 V MinecraftPE: 			BatchUpdate: 0.176/5.056ms (2 hits)
+12-08 17:17:52.508 25828 25849 V MinecraftPE: 			RenderBatches: 1.257/7.927ms (2 hits)
+12-08 17:17:52.508 25828 25849 V MinecraftPE: 	EndFrame: 14.602/29.271ms (excl: 0.074ms)
+12-08 17:17:52.508 25828 25849 V MinecraftPE: 		Present: 14.527/29.236ms (excl: 0.102ms)
+12-08 17:17:52.508 25828 25849 V MinecraftPE: 			PresentPlatform: 14.426/29.202ms
+12-08 17:17:53.421 25828 25939 I REPLAYMOD: ghost: stats client 0: from player 47 pkts/3225 B, to player 45 pkts/926 B
+12-08 17:17:53.512  1731  1749 E storaged: getDiskStats failed with result NOT_SUPPORTED and size 0
+12-08 17:17:54.505 25828 25849 V MinecraftPE: Root: 17.476/30.557ms (excl: 0.433ms)
+12-08 17:17:54.505 25828 25849 V MinecraftPE: 	Tick: 0.510/5.097ms (excl: 0.279ms)
+12-08 17:17:54.505 25828 25849 V MinecraftPE: 		TickUI: 0.231/2.105ms (excl: 0.147ms) (2 hits)
+12-08 17:17:54.505 25828 25849 V MinecraftPE: 			HandleDirty: 0.083/2.029ms (excl: 0.035ms) (2 hits)
+12-08 17:17:54.505 25828 25849 V MinecraftPE: 				PopulateControls: 0.009/0.361ms (0 hits)
+12-08 17:17:54.505 25828 25849 V MinecraftPE: 				BindData: 0.010/0.420ms (0 hits)
+12-08 17:17:54.505 25828 25849 V MinecraftPE: 				SetupPositions: 0.006/0.247ms (0 hits)
+12-08 17:17:54.505 25828 25849 V MinecraftPE: 				Refresh: 0.023/0.918ms (0 hits)
+12-08 17:17:54.505 25828 25849 V MinecraftPE: 	BeginFrame: 0.108/2.593ms
+12-08 17:17:54.505 25828 25849 V MinecraftPE: 	Render: 2.245/9.030ms (excl: 0.858ms)
+12-08 17:17:54.505 25828 25849 V MinecraftPE: 		RenderUI: 1.387/6.595ms (excl: 0.143ms) (2 hits)
+12-08 17:17:54.505 25828 25849 V MinecraftPE: 			BatchUpdate: 0.124/0.361ms (2 hits)
+12-08 17:17:54.505 25828 25849 V MinecraftPE: 			RenderBatches: 1.120/6.096ms (2 hits)
+12-08 17:17:54.505 25828 25849 V MinecraftPE: 	EndFrame: 14.511/28.308ms (excl: 0.041ms)
+12-08 17:17:54.505 25828 25849 V MinecraftPE: 		Present: 14.469/28.272ms (excl: 0.065ms)
+12-08 17:17:54.505 25828 25849 V MinecraftPE: 			PresentPlatform: 14.405/28.237ms
+12-08 17:17:56.506 25828 25849 V MinecraftPE: Root: 17.499/38.246ms (excl: 0.438ms)
+12-08 17:17:56.506 25828 25849 V MinecraftPE: 	Tick: 0.514/3.752ms (excl: 0.248ms)
+12-08 17:17:56.506 25828 25849 V MinecraftPE: 		TickUI: 0.266/3.143ms (excl: 0.163ms) (2 hits)
+12-08 17:17:56.506 25828 25849 V MinecraftPE: 			HandleDirty: 0.103/3.073ms (2 hits)
+12-08 17:17:56.506 25828 25849 V MinecraftPE: 	BeginFrame: 0.079/0.249ms
+12-08 17:17:56.506 25828 25849 V MinecraftPE: 	Render: 2.266/7.356ms (excl: 0.964ms)
+12-08 17:17:56.506 25828 25849 V MinecraftPE: 		RenderUI: 1.302/6.385ms (excl: 0.143ms) (2 hits)
+12-08 17:17:56.506 25828 25849 V MinecraftPE: 			BatchUpdate: 0.126/0.512ms (2 hits)
+12-08 17:17:56.506 25828 25849 V MinecraftPE: 			RenderBatches: 1.033/6.216ms (2 hits)
+12-08 17:17:56.506 25828 25849 V MinecraftPE: 	EndFrame: 14.536/36.248ms (excl: 0.040ms)
+12-08 17:17:56.506 25828 25849 V MinecraftPE: 		Present: 14.496/36.218ms (excl: 0.034ms)
+12-08 17:17:56.506 25828 25849 V MinecraftPE: 			PresentPlatform: 14.462/36.185ms
+12-08 17:17:58.493 25828 25939 I REPLAYMOD: ghost: stats client 0: from player 54 pkts/3332 B, to player 51 pkts/1026 B
+12-08 17:17:58.506 25828 25849 V MinecraftPE: Root: 17.492/31.248ms (excl: 0.450ms)
+12-08 17:17:58.506 25828 25849 V MinecraftPE: 	Tick: 0.328/0.801ms (excl: 0.156ms)
+12-08 17:17:58.506 25828 25849 V MinecraftPE: 		TickUI: 0.172/0.205ms (excl: 0.143ms) (2 hits)
+12-08 17:17:58.506 25828 25849 V MinecraftPE: 			HandleDirty: 0.028/0.089ms (2 hits)
+12-08 17:17:58.506 25828 25849 V MinecraftPE: 	BeginFrame: 0.150/7.754ms
+12-08 17:17:58.506 25828 25849 V MinecraftPE: 	Render: 2.249/9.033ms (excl: 0.888ms)
+12-08 17:17:58.506 25828 25849 V MinecraftPE: 		RenderUI: 1.361/5.612ms (excl: 0.187ms) (2 hits)
+12-08 17:17:58.506 25828 25849 V MinecraftPE: 			BatchUpdate: 0.148/1.856ms (2 hits)
+12-08 17:17:58.506 25828 25849 V MinecraftPE: 			RenderBatches: 1.026/5.459ms (2 hits)
+12-08 17:17:58.506 25828 25849 V MinecraftPE: 	EndFrame: 14.528/28.739ms (excl: 0.035ms)
+12-08 17:17:58.506 25828 25849 V MinecraftPE: 		Present: 14.493/28.703ms (excl: 0.069ms)
+12-08 17:17:58.506 25828 25849 V MinecraftPE: 			PresentPlatform: 14.424/28.667ms
+12-08 17:18:00.003  1929  1942 W android.os.Debug: failed to get memory consumption info: -1
+12-08 17:18:00.506 25828 25849 V MinecraftPE: Root: 17.959/33.959ms (excl: 0.316ms)
+12-08 17:18:00.506 25828 25849 V MinecraftPE: 	Tick: 0.420/3.744ms (excl: 0.252ms)
+12-08 17:18:00.506 25828 25849 V MinecraftPE: 		TickUI: 0.169/0.193ms (excl: 0.143ms) (2 hits)
+12-08 17:18:00.506 25828 25849 V MinecraftPE: 			HandleDirty: 0.026/0.020ms (2 hits)
+12-08 17:18:00.506 25828 25849 V MinecraftPE: 	BeginFrame: 0.101/1.035ms
+12-08 17:18:00.506 25828 25849 V MinecraftPE: 	Render: 2.430/8.822ms (excl: 0.997ms)
+12-08 17:18:00.506 25828 25849 V MinecraftPE: 		RenderUI: 1.433/7.000ms (excl: 0.143ms) (2 hits)
+12-08 17:18:00.506 25828 25849 V MinecraftPE: 			BatchUpdate: 0.150/3.225ms (2 hits)
+12-08 17:18:00.506 25828 25849 V MinecraftPE: 			RenderBatches: 1.141/6.787ms (2 hits)
+12-08 17:18:00.506 25828 25849 V MinecraftPE: 	EndFrame: 14.960/29.337ms (excl: 0.032ms)
+12-08 17:18:00.506 25828 25849 V MinecraftPE: 		Present: 14.928/29.299ms (excl: 0.065ms)
+12-08 17:18:00.506 25828 25849 V MinecraftPE: 			PresentPlatform: 14.863/29.265ms
+12-08 17:18:02.506 25828 25849 V MinecraftPE: Root: 17.491/32.373ms (excl: 0.402ms)
+12-08 17:18:02.506 25828 25849 V MinecraftPE: 	Tick: 0.418/3.000ms (excl: 0.155ms)
+12-08 17:18:02.506 25828 25849 V MinecraftPE: 		TickUI: 0.262/2.544ms (excl: 0.229ms) (2 hits)
+12-08 17:18:02.506 25828 25849 V MinecraftPE: 			HandleDirty: 0.034/0.146ms (2 hits)
+12-08 17:18:02.506 25828 25849 V MinecraftPE: 	BeginFrame: 0.072/0.133ms
+12-08 17:18:02.506 25828 25849 V MinecraftPE: 	Render: 2.089/9.329ms (excl: 0.738ms)
+12-08 17:18:02.506 25828 25849 V MinecraftPE: 		RenderUI: 1.351/8.058ms (excl: 0.132ms) (2 hits)
+12-08 17:18:02.506 25828 25849 V MinecraftPE: 			BatchUpdate: 0.122/0.277ms (2 hits)
+12-08 17:18:02.506 25828 25849 V MinecraftPE: 			RenderBatches: 1.097/7.881ms (2 hits)
+12-08 17:18:02.506 25828 25849 V MinecraftPE: 	EndFrame: 14.781/29.801ms (excl: 0.034ms)
+12-08 17:18:02.506 25828 25849 V MinecraftPE: 		Present: 14.747/29.752ms (excl: 0.035ms)
+12-08 17:18:02.506 25828 25849 V MinecraftPE: 			PresentPlatform: 14.712/29.721ms
+12-08 17:18:03.611 25828 25939 I REPLAYMOD: ghost: stats client 0: from player 60 pkts/3432 B, to player 57 pkts/1129 B
+12-08 17:18:04.518 25828 25849 V MinecraftPE: Root: 17.853/34.719ms (excl: 0.347ms)
+12-08 17:18:04.518 25828 25849 V MinecraftPE: 	Tick: 0.400/1.979ms (excl: 0.159ms)
+12-08 17:18:04.518 25828 25849 V MinecraftPE: 		TickUI: 0.242/1.648ms (excl: 0.140ms) (2 hits)
+12-08 17:18:04.518 25828 25849 V MinecraftPE: 			HandleDirty: 0.102/1.590ms (excl: 0.033ms) (2 hits)
+12-08 17:18:04.518 25828 25849 V MinecraftPE: 				PopulateControls: 0.018/0.428ms (0 hits)
+12-08 17:18:04.518 25828 25849 V MinecraftPE: 				BindData: 0.026/0.763ms (0 hits)
+12-08 17:18:04.518 25828 25849 V MinecraftPE: 				SetupPositions: 0.012/0.247ms (0 hits)
+12-08 17:18:04.518 25828 25849 V MinecraftPE: 				Refresh: 0.012/0.253ms (0 hits)
+12-08 17:18:04.518 25828 25849 V MinecraftPE: 	BeginFrame: 0.124/2.568ms
+12-08 17:18:04.518 25828 25849 V MinecraftPE: 	Render: 1.945/6.661ms (excl: 0.809ms)
+12-08 17:18:04.518 25828 25849 V MinecraftPE: 		RenderUI: 1.136/5.698ms (excl: 0.129ms) (2 hits)
+12-08 17:18:04.518 25828 25849 V MinecraftPE: 			BatchUpdate: 0.120/0.371ms (2 hits)
+12-08 17:18:04.518 25828 25849 V MinecraftPE: 			RenderBatches: 0.886/5.528ms (2 hits)
+12-08 17:18:04.518 25828 25849 V MinecraftPE: 	EndFrame: 15.294/32.692ms (excl: 0.037ms)
+12-08 17:18:04.518 25828 25849 V MinecraftPE: 		Present: 15.258/32.654ms (excl: 0.039ms)
+12-08 17:18:04.518 25828 25849 V MinecraftPE: 			PresentPlatform: 15.219/32.618ms
+12-08 17:18:06.503 25828 25849 V MinecraftPE: Root: 17.996/42.171ms (excl: 0.323ms)
+12-08 17:18:06.503 25828 25849 V MinecraftPE: 	Tick: 0.444/5.083ms (excl: 0.263ms)
+12-08 17:18:06.503 25828 25849 V MinecraftPE: 		TickUI: 0.181/0.623ms (excl: 0.156ms) (2 hits)
+12-08 17:18:06.503 25828 25849 V MinecraftPE: 			HandleDirty: 0.025/0.031ms (2 hits)
+12-08 17:18:06.503 25828 25849 V MinecraftPE: 	BeginFrame: 0.088/0.671ms
+12-08 17:18:06.503 25828 25849 V MinecraftPE: 	Render: 2.091/8.543ms (excl: 0.877ms)
+12-08 17:18:06.503 25828 25849 V MinecraftPE: 		RenderUI: 1.214/6.296ms (excl: 0.135ms) (2 hits)
+12-08 17:18:06.503 25828 25849 V MinecraftPE: 			BatchUpdate: 0.163/5.183ms (2 hits)
+12-08 17:18:06.503 25828 25849 V MinecraftPE: 			RenderBatches: 0.917/2.031ms (2 hits)
+12-08 17:18:06.503 25828 25849 V MinecraftPE: 	EndFrame: 15.333/38.766ms (excl: 0.043ms)
+12-08 17:18:06.503 25828 25849 V MinecraftPE: 		Present: 15.290/38.725ms (excl: 0.038ms)
+12-08 17:18:06.503 25828 25849 V MinecraftPE: 			PresentPlatform: 15.252/38.689ms
+12-08 17:18:08.505 25828 25849 V MinecraftPE: Root: 17.824/32.014ms (excl: 0.361ms)
+12-08 17:18:08.505 25828 25849 V MinecraftPE: 	Tick: 0.427/4.993ms (excl: 0.149ms)
+12-08 17:18:08.505 25828 25849 V MinecraftPE: 		TickUI: 0.277/4.660ms (excl: 0.251ms) (2 hits)
+12-08 17:18:08.505 25828 25849 V MinecraftPE: 			HandleDirty: 0.026/0.037ms (2 hits)
+12-08 17:18:08.505 25828 25849 V MinecraftPE: 	BeginFrame: 0.083/0.581ms
+12-08 17:18:08.505 25828 25849 V MinecraftPE: 	Render: 1.996/7.490ms (excl: 0.803ms)
+12-08 17:18:08.505 25828 25849 V MinecraftPE: 		RenderUI: 1.193/6.300ms (excl: 0.127ms) (2 hits)
+12-08 17:18:08.505 25828 25849 V MinecraftPE: 			BatchUpdate: 0.128/0.513ms (2 hits)
+12-08 17:18:08.505 25828 25849 V MinecraftPE: 			RenderBatches: 0.937/6.135ms (2 hits)
+12-08 17:18:08.505 25828 25849 V MinecraftPE: 	EndFrame: 15.231/30.060ms (excl: 0.035ms)
+12-08 17:18:08.505 25828 25849 V MinecraftPE: 		Present: 15.196/30.029ms (excl: 0.032ms)
+12-08 17:18:08.505 25828 25849 V MinecraftPE: 			PresentPlatform: 15.163/30.000ms
+12-08 17:18:08.624 25828 25939 I REPLAYMOD: ghost: stats client 0: from player 67 pkts/3539 B, to player 64 pkts/1236 B
+12-08 17:18:10.519 25828 25849 V MinecraftPE: Root: 17.926/39.490ms (excl: 0.309ms)
+12-08 17:18:10.519 25828 25849 V MinecraftPE: 	Tick: 0.552/5.800ms (excl: 0.247ms)
+12-08 17:18:10.519 25828 25849 V MinecraftPE: 		TickUI: 0.305/5.266ms (excl: 0.279ms) (2 hits)
+12-08 17:18:10.519 25828 25849 V MinecraftPE: 			HandleDirty: 0.026/0.019ms (2 hits)
+12-08 17:18:10.519 25828 25849 V MinecraftPE: 	BeginFrame: 0.077/0.228ms
+12-08 17:18:10.519 25828 25849 V MinecraftPE: 	Render: 2.525/8.679ms (excl: 0.872ms)
+12-08 17:18:10.519 25828 25849 V MinecraftPE: 		RenderUI: 1.653/7.589ms (excl: 0.185ms) (2 hits)
+12-08 17:18:10.519 25828 25849 V MinecraftPE: 			BatchUpdate: 0.188/6.137ms (2 hits)
+12-08 17:18:10.519 25828 25849 V MinecraftPE: 			RenderBatches: 1.281/7.418ms (2 hits)
+12-08 17:18:10.519 25828 25849 V MinecraftPE: 	EndFrame: 14.817/34.902ms (excl: 0.040ms)
+12-08 17:18:10.519 25828 25849 V MinecraftPE: 		Present: 14.778/34.866ms (excl: 0.030ms)
+12-08 17:18:10.519 25828 25849 V MinecraftPE: 			PresentPlatform: 14.748/34.833ms
+12-08 17:18:12.511 25828 25849 V MinecraftPE: Root: 17.589/32.250ms (excl: 0.312ms)
+12-08 17:18:12.511 25828 25849 V MinecraftPE: 	Tick: 0.383/1.957ms (excl: 0.166ms)
+12-08 17:18:12.511 25828 25849 V MinecraftPE: 		TickUI: 0.217/1.149ms (excl: 0.187ms) (2 hits)
+12-08 17:18:12.511 25828 25849 V MinecraftPE: 			HandleDirty: 0.031/0.183ms (2 hits)
+12-08 17:18:12.511 25828 25849 V MinecraftPE: 	BeginFrame: 0.170/6.515ms
+12-08 17:18:12.511 25828 25849 V MinecraftPE: 	Render: 2.272/8.351ms (excl: 0.828ms)
+12-08 17:18:12.511 25828 25849 V MinecraftPE: 		RenderUI: 1.444/7.270ms (excl: 0.167ms) (2 hits)
+12-08 17:18:12.511 25828 25849 V MinecraftPE: 			BatchUpdate: 0.163/4.990ms (2 hits)
+12-08 17:18:12.511 25828 25849 V MinecraftPE: 			RenderBatches: 1.114/7.089ms (2 hits)
+12-08 17:18:12.511 25828 25849 V MinecraftPE: 	EndFrame: 14.697/29.237ms (excl: 0.034ms)
+12-08 17:18:12.511 25828 25849 V MinecraftPE: 		Present: 14.663/29.199ms (excl: 0.032ms)
+12-08 17:18:12.511 25828 25849 V MinecraftPE: 			PresentPlatform: 14.631/29.163ms
+12-08 17:18:13.643 25828 25939 I REPLAYMOD: ghost: stats client 0: from player 73 pkts/3639 B, to player 72 pkts/1347 B
+12-08 17:18:14.506 25828 25849 V MinecraftPE: Root: 17.978/32.260ms (excl: 0.371ms)
+12-08 17:18:14.506 25828 25849 V MinecraftPE: 	Tick: 0.537/4.595ms (excl: 0.162ms)
+12-08 17:18:14.506 25828 25849 V MinecraftPE: 		TickUI: 0.375/4.067ms (excl: 0.256ms) (2 hits)
+12-08 17:18:14.506 25828 25849 V MinecraftPE: 			HandleDirty: 0.120/2.500ms (excl: 0.049ms) (2 hits)
+12-08 17:18:14.506 25828 25849 V MinecraftPE: 				PopulateControls: 0.019/0.491ms (0 hits)
+12-08 17:18:14.506 25828 25849 V MinecraftPE: 				BindData: 0.019/0.552ms (0 hits)
+12-08 17:18:14.506 25828 25849 V MinecraftPE: 				SetupPositions: 0.017/0.395ms (0 hits)
+12-08 17:18:14.506 25828 25849 V MinecraftPE: 				Refresh: 0.015/0.340ms (0 hits)
+12-08 17:18:14.506 25828 25849 V MinecraftPE: 	BeginFrame: 0.111/1.443ms
+12-08 17:18:14.506 25828 25849 V MinecraftPE: 	Render: 2.383/8.941ms (excl: 0.840ms)
+12-08 17:18:14.506 25828 25849 V MinecraftPE: 		RenderUI: 1.543/7.957ms (excl: 0.140ms) (2 hits)
+12-08 17:18:14.506 25828 25849 V MinecraftPE: 			BatchUpdate: 0.275/5.765ms (2 hits)
+12-08 17:18:14.506 25828 25849 V MinecraftPE: 			RenderBatches: 1.129/7.488ms (2 hits)
+12-08 17:18:14.506 25828 25849 V MinecraftPE: 	EndFrame: 14.923/29.314ms (excl: 0.033ms)
+12-08 17:18:14.506 25828 25849 V MinecraftPE: 		Present: 14.891/29.284ms (excl: 0.040ms)
+12-08 17:18:14.506 25828 25849 V MinecraftPE: 			PresentPlatform: 14.851/29.255ms
