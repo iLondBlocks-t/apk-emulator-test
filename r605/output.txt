@@ -1,0 +1,14 @@
+67e036ecca1602e47045be6dea38232f  /tmp/b138.apk
+Success
+args: [-p, com.mojang.minecraftrp, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "com.mojang.minecraftrp"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="com.mojang.minecraftrp"
+data="android.intent.category.LAUNCHER"
+[13:01:19.339 t9635] cmd: autorec 0
+[13:01:20.037 t9631] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=11ms
+[13:01:22.076 t9631] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=36ms
+agent runtime 117.669641562s
