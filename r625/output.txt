@@ -1,0 +1,15 @@
+=== logcat tags ===
+0
+0
+=== server files ===
+autorec.txt
+emotes
+minecraftWorlds
+minecraftpe
+replay_java.txt
+replay_log.txt
+replay_status.txt
+replays
+END
+=== tab probe ===
+agent runtime 21.178634608s
