@@ -1,1 +1,2 @@
-xdotool mousemove 585 655; sleep 1; xdotool mousemove 595 663; sleep 2; xdotool click 1; sleep 8
+cc(){ xdotool mousemove $(($1+17)) $(($2+28)); sleep 1; xdotool click 1; sleep ${3:-3}; }
+cc 578 430 8
