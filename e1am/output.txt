@@ -1,0 +1,12 @@
+UI hierchary dumped to: /sdcard/ui4.xml
+text="Social"	bounds="[12,16][70,36]"
+text="  iLondBlocks2"	bounds="[70,21][438,31]"
+text="+ ADD FRIEND"	bounds="[441,11][527,41]"
+text="SIGN OUT"	bounds="[533,11][597,41]"
+text="HOST WORLD: OFF"	bounds="[13,58][115,88]"
+text="ADDRESS"	bounds="[121,58][183,88]"
+text="LondTest1"	bounds="[56,115][524,125]"
+text="Hosting a world"	bounds="[56,125][524,135]"
+text="JOIN"	bounds="[527,110][569,140]"
+text="CHAT"	bounds="[575,110][619,140]"
+agent runtime 6.789245415s
