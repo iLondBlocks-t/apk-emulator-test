@@ -1,1 +1,1 @@
-xdotool mousemove 700 420; sleep 3; xdotool key F1; sleep 25; xdotool mousemove 400 240; sleep 5
+xdotool key alt+F4; sleep 8; xdotool mousemove 120 330; sleep 1; xdotool click 1; sleep 2; xdotool type --delay 25 "(nohup ~/mcboot.sh > ~/mc-proof/client.log 2>&1 &); clear; echo relaunch"; xdotool key Return; sleep 5
