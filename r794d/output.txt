@@ -1,0 +1,29 @@
++ adb shell input swipe 62 72 63 72 150
++ sleep 1
++ adb exec-out screencap -p
++ sleep 3
++ adb exec-out screencap -p
++ tail -20
++ adb logcat -d -t '12-08 17:27:30.000'
++ grep -iv 'REPLAYMOD: hb\|HostConnection\|eglCodec'
+12-08 17:27:42.148 26345 26364 I chatty  : uid=10086(com.mojang.minecraftrp) Thread-3 identical 295 lines
+12-08 17:27:42.148 26345 26364 D emuglGLESv2_enc: sendVertexAttributes: bad offset / len!!!!!
+12-08 17:27:42.161  1887  1897 W SurfaceFlinger: Attempting to destroy on removed layer: 54936c1 Toast#0
+12-08 17:27:42.167 26345 26364 D emuglGLESv2_enc: sendVertexAttributes: bad offset / len!!!!!
+12-08 17:27:42.784 26345 26364 I chatty  : uid=10086(com.mojang.minecraftrp) Thread-3 identical 1024 lines
+12-08 17:27:42.784 26345 26364 D emuglGLESv2_enc: sendVertexAttributes: bad offset / len!!!!!
+12-08 17:27:42.785  1929  2266 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@611e64a)
+12-08 17:27:42.786  1929  1942 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@611e64a)
+12-08 17:27:42.799 26345 26364 D emuglGLESv2_enc: sendVertexAttributes: bad offset / len!!!!!
+12-08 17:27:42.888 26345 26364 I chatty  : uid=10086(com.mojang.minecraftrp) Thread-3 identical 160 lines
+12-08 17:27:42.888 26345 26364 D emuglGLESv2_enc: sendVertexAttributes: bad offset / len!!!!!
+12-08 17:27:42.898  1887  1897 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-08 17:27:42.898  1598  2328 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 823296
+12-08 17:27:42.904 26345 26364 D emuglGLESv2_enc: sendVertexAttributes: bad offset / len!!!!!
+12-08 17:27:42.943 26345 26364 I chatty  : uid=10086(com.mojang.minecraftrp) Thread-3 identical 79 lines
+12-08 17:27:42.943 26345 26364 D emuglGLESv2_enc: sendVertexAttributes: bad offset / len!!!!!
+12-08 17:27:42.960 26345 26364 D emuglGLESv2_enc: sendVertexAttributes: bad offset / len!!!!!
+12-08 17:27:42.978 26345 26364 I chatty  : uid=10086(com.mojang.minecraftrp) Thread-3 identical 52 lines
+12-08 17:27:42.978 26345 26364 D emuglGLESv2_enc: sendVertexAttributes: bad offset / len!!!!!
+12-08 17:27:42.995 26345 26364 D emuglGLESv2_enc: sendVertexAttributes: bad offset / len!!!!!
+agent runtime 5.008958375s
