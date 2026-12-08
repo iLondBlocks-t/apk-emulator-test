@@ -1,0 +1,4 @@
+[13:02:12.973 t9635] auto-record off
+[13:03:22.057 t9635] auto-record ARMED: recording starts when you enter a world
+0
+agent runtime 87.126897729s
