@@ -1,0 +1,40 @@
+[08:34:55.942 t26688] PauseScreen render/tick hooked (game menu detection)
+[08:34:55.942 t26688] fx: fullbright hook ready
+[08:34:55.942 t26688] fx: hitbox flag hook ready
+[08:34:55.942 t26688] fx: hitbox render hook ready
+[08:34:55.942 t26688] touch: stock buttons, no touch hooks (build 72)
+[08:34:55.942 t26688] dance: ModelPart::render hooked (stock parts replaced at the call site)
+[08:34:55.942 t26688] dance: _ZTV13HumanoidModel render/setupAnim hooked (vtable)
+[08:34:55.942 t26688] dance: _ZTV11PlayerModel render/setupAnim hooked (vtable)
+[08:34:55.945 t26688] voice: gnustl assign=0xd3b4ecf1
+[08:34:55.945 t26688] send block installed (vtable 0xd2e3b400, orig 0xd2bdaf11 0xd2bdaf51)
+[08:34:55.945 t26688] export: eglSwapBuffers hooked via GOT 0xd2e9eb9c (real 0xd268ad1d)
+[08:34:55.945 t26688] auto-record setting: 0
+[08:38:44.667 t26791] === REPLAY EMU SESSION START pid=26791 (game process loaded libreplay) ===
+[08:38:44.685 t26811] === REPLAY EMU worker start (build 72) ===
+[08:38:44.748 t26811] symbols: vtC=0xd2c9ea60 vtL=0xd2c9eba0 vtP=0xd2c9ada8 ctor=0xd2bf3427 ctorData=0xd2bf34a1 dtor=0xd2bf3501 createPacket=0xd2a05a75 addPlayerCtor=0xd2ac5899
+[08:38:47.754 t26811] libminecraftpe base 0xd25aa000
+[08:38:47.756 t26811] hooks installed: 60 handle slots x2 vtables + LocalPlayer::normalTick (orig=0xd29d5c09)
+[08:38:47.757 t26811] gates: voice=1 studio=1
+[08:38:47.758 t26811] ItemInstance::setNull=0xd2ac366d
+[08:38:47.759 t26811] symbol missing: _ZN16SynchedEntityData12assignValuesERKSt6vectorISt10unique_ptrI8DataItemSt14default_deleteIS3_EESaIS6_EER6Entity
+[08:38:47.764 t26811] single-player layer ready=1 (empty rep 0xd3b6da6c, vtIn 0xd2c9a328, vtOut 0xd2c9fdd8)
+[08:38:47.766 t26811] freeze: Entity::tick hooked
+[08:38:47.766 t26811] freeze: ParticleEngine::tick hooked
+[08:38:47.777 t26811] particles: Level::addParticle hooked
+[08:38:47.778 t26811] nametag icons: LevelRenderer::renderNameTags hooked (own icon, third person)
+[08:38:47.778 t26811] nametag icons: EntityRenderer::renderText hooked (other players)
+[08:38:47.780 t26811] Options rows: Voice Chat + Replay Studio added after Hide GUI (Experimental)
+[08:38:47.780 t26811] controls visibility: game touch-control render rule hooked
+[08:38:47.780 t26811] PauseScreen render/tick hooked (game menu detection)
+[08:38:47.780 t26811] fx: fullbright hook ready
+[08:38:47.781 t26811] fx: hitbox flag hook ready
+[08:38:47.781 t26811] fx: hitbox render hook ready
+[08:38:47.781 t26811] touch: stock buttons, no touch hooks (build 72)
+[08:38:47.781 t26811] dance: ModelPart::render hooked (stock parts replaced at the call site)
+[08:38:47.781 t26811] dance: _ZTV13HumanoidModel render/setupAnim hooked (vtable)
+[08:38:47.781 t26811] dance: _ZTV11PlayerModel render/setupAnim hooked (vtable)
+[08:38:47.782 t26811] voice: gnustl assign=0xd3b4fcf1
+[08:38:47.782 t26811] send block installed (vtable 0xd2ca1400, orig 0xd2a40f11 0xd2a40f51)
+[08:38:47.782 t26811] export: eglSwapBuffers hooked via GOT 0xd2d04b9c (real 0xd2db5d1d)
+[08:38:47.783 t26811] auto-record setting: 0
