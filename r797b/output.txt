@@ -1,0 +1,7 @@
++ adb shell input swipe 300 260 300 90 600
++ sleep 1
++ adb exec-out screencap -p
++ adb shell input swipe 300 260 300 90 600
++ sleep 1
++ adb exec-out screencap -p
+agent runtime 4.568082206s
