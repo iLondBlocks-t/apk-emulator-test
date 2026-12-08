@@ -1,0 +1,11 @@
+export: game HUD hidden (was %d)
+export: game HUD restored
+/sdcard/games/com.mojang/opt_voice.txt
+export: GOT slot %p holds %p, eglSwapBuffers is %p (lazy binding?)
+hudpos=%d
+hud sampling disabled by replay_nohud.txt
+/sdcard/games/com.mojang/replay_nohud.txt
+/sdcard/games/com.mojang/opt_studio.txt
+export: REAL-TIME export running (the replay plays normally; the HUD is hidden until it finishes)
+Options: Voice Speak %s
+agent runtime .416027842s
