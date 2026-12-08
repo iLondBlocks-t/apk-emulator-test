@@ -30,9 +30,7 @@ jobs:
           echo '__PASS__' | sudo -S apt-get install -y xclip
           ( for i in $(seq 1 200); do
               if grep -q 'atlas/map_decorations' ~/mc-proof/client.log 2>/dev/null; then
-                echo "MC-TITLE-OK | mods: $(ls ~/.minecraft/mods | tr '
-' ' ') | shaderpacks: $(ls ~/.minecraft/shaderpacks | tr '
-' ' ')" | xclip -selection clipboard
+                echo "MC-TITLE-OK | mods: $(ls ~/.minecraft/mods | paste -sd' ' -) | shaderpacks: $(ls ~/.minecraft/shaderpacks | paste -sd' ' -)" | xclip -selection clipboard
                 break
               fi
               sleep 4
