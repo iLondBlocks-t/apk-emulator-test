@@ -1,0 +1,10 @@
+[16:21:17.166 t16324] export: capture stats frames=51 dropped=0 avg readback=87.5 ms avg convert+encode=30.6 ms
+[16:21:17.166 t16324] export: finishing, 51 frames
+[16:21:21.201 t16324] export: DONE export_20261208_162111.mp4 frames=51 video=5.1s took=9933 ms
+[16:21:21.205 t16324] dance: world reset (rig generation 18); stale own-model parts dropped
+[16:21:21.206 t16324] world entered (player tick resumed)
+[16:21:21.218 t16322] export finished cleanly, crash marker removed
+total 8
+drwxrwx--x  2 root sdcard_rw 4096 2026-12-08 12:16 .
+drwxrwx--x 13 root sdcard_rw 4096 2026-12-08 13:08 ..
+agent runtime 15.718605748s
