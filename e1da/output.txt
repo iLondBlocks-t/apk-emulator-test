@@ -1,0 +1,6 @@
+/tmp/b134.apk: 1 file pushed, 0 skipped. 120.7 MB/s (22799906 bytes in 0.180s)
+Success
+exit=0
+f059b8fb71ee4181953765655cff50e88892098bd629bc037ea1c3bd072f8e78  /data/app/com.mojang.minecraftpe-QJp2AipOqRKbtuhIS5tLwQ==/base.apk
+    lastUpdateTime=2026-12-08 06:50:23
+agent runtime 2.471448664s
