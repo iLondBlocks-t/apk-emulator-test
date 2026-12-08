@@ -1,0 +1,2 @@
+UI hierchary dumped to: /sdcard/uib.xml
+agent runtime 4.693203916s
