@@ -1,0 +1,4 @@
+[16:45:05.596 t21624] cmd: ghost on
+[16:45:05.597 t23574] ghost: registering with relay 147.185.221.220:51082 as 'player'
+[16:45:05.597 t21624] cmd: ghost on
+agent runtime 15.976688655s
