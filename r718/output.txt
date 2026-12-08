@@ -1,0 +1,8 @@
+FRIENDS:
+[{"user":"iLondBlocks","online":true,"hosting":0,"world":"","addr":""}]
+1z0AADMhAwA=
+sQIAAODKAAA=
+GEN BYTES:
+52:Generator
+tag type 3 value 0
+agent runtime .300751257s
