@@ -1,0 +1,4 @@
+PATH=/data/app/com.mojang.minecraftrp-xEWAOYdbgSa_HzYM8QbEZw==/base.apk
+/data/app/com.mojang.minecraftrp-xEWAOYdbgSa_HzYM8QbEZw==/base.apk: 1 file pulled, 0 skipped. 96.6 MB/s (22812194 bytes in 0.225s)
+-rw-r--r-- 1 runner runner 22812194 Dec  8 16:29 apk.apk
+agent runtime .407390422s
