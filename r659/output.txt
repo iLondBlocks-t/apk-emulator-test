@@ -1,0 +1,13 @@
+[13:51:55.456 t16324] rewind: done
+[13:52:20.888 t16324] cmd: key
+[13:52:20.892 t16324] cmd: key
+[13:52:40.612 t16324] cmd: key
+[13:52:40.612 t16324] cmd: key
+[13:52:41.536 t16324] cmd: export 10 480
+[13:52:41.537 t16324] export: range too short (0 ms) - put the camera keys further apart (PATH), or use ORBIT/SHOULDER/FIRST with IN/OUT or whole replay
+[13:52:41.537 t16324] cmd: export 10 480
+ls: /sdcard/games/com.mojang/*.mp4: No such file or directory
+total 8
+drwxrwx--x  2 root sdcard_rw 4096 2026-12-08 12:16 .
+drwxrwx--x 13 root sdcard_rw 4096 2026-12-08 13:08 ..
+agent runtime 37.583763174s
