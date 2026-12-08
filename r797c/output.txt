@@ -1,0 +1,26 @@
++ adb shell input swipe 440 38 441 38 150
++ sleep 1
++ RC=/sdcard/games/com.mojang/replay_cmd.txt
++ adb shell 'printf '\''autorec 0\n'\'' > /sdcard/games/com.mojang/replay_cmd.txt'
++ sleep 7
++ adb shell 'printf '\''play replay_20261208_170052.mcreplay\n'\'' > /sdcard/games/com.mojang/replay_cmd.txt'
++ sleep 9
++ adb shell 'tail -5 /sdcard/games/com.mojang/replay_log.txt'
+[17:34:45.054 t27159] blocked outgoing MovePlayer packets (client-only camera): 1
+[17:34:46.926 t27157] hb play=1 rec=0 paused=0 speed=1.00 t=2460/299896 idx=255/12475 fed=219 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=72ms menu=00 mh=14
+[17:34:48.953 t27157] hb play=1 rec=0 paused=0 speed=1.00 t=4559/299896 idx=344/12475 fed=262 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=1ms menu=00 mh=14
+[17:34:50.957 t27157] hb play=1 rec=0 paused=0 speed=1.00 t=6497/299896 idx=417/12475 fed=302 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=67ms menu=00 mh=14
+[17:34:52.977 t27157] hb play=1 rec=0 paused=0 speed=1.00 t=8579/299896 idx=493/12475 fed=342 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=5ms menu=00 mh=14
++ adb logcat -d
++ grep -i REPLAYMOD
++ grep -vi 'hb play'
++ tail -8
+12-08 17:34:43.891 27141 27159 I REPLAYMOD: own: piece 14 src 474 mode 1 inf 0.00 mat 0x0 pose 5 pos 0.00 0.06 1.40 rot -0.34 -0.00 0.00 bend -0.51 bodyBend 1
+12-08 17:34:43.891 27141 27159 I REPLAYMOD: own: piece 15 src 660 mode 1 inf 0.25 mat 0xc2aafc24 pose 5 pos 0.00 0.06 1.40 rot -0.34 -0.00 0.00 bend -0.51 bodyBend 1
+12-08 17:34:44.457 27141 27159 I REPLAYMOD: cmd: play replay_20261208_170052.mcreplay
+12-08 17:34:44.474 27141 27159 I REPLAYMOD: replay loaded: replay_20261208_170052.mcreplay records=12475 (keyframes: restored its own saved set)
+12-08 17:34:44.474 27141 27159 I REPLAYMOD: cmd: play replay_20261208_170052.mcreplay
+12-08 17:34:44.474 27141 27159 I REPLAYMOD: dance: world reset (rig generation 3); stale own-model parts dropped
+12-08 17:34:44.496 27141 27159 I REPLAYMOD: avatar spawned
+12-08 17:34:45.054 27141 27159 I REPLAYMOD: blocked outgoing MovePlayer packets (client-only camera): 1
+agent runtime 20.951431747s
