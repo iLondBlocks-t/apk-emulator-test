@@ -18,7 +18,8 @@ jobs:
         working-directory: skill/engine
         run: |
           xvfb-run -a -s "-screen 0 1280x720x24" python3 tools/scene.py setup || true
-          mkdir -p ../../../_x; true
+      - name: Game font and sound assets from Mojang
+        run: python3 edit_pkg/fetch_assets.py
       - name: Footage from the earlier run
         env:
           GH_TOKEN: ${{ github.token }}
