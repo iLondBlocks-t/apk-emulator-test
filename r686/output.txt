@@ -1,0 +1,21 @@
+[16:28:40.624 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=27ms menu=00
+[16:28:42.629 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=66ms menu=00
+[16:28:44.653 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=84ms menu=00
+[16:28:46.670 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=51ms menu=00
+[16:28:48.694 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=59ms menu=00
+[16:28:50.704 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=13ms menu=00
+[16:28:52.712 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=47ms menu=00
+[16:28:54.722 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=48ms menu=00
+[16:28:56.723 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=107ms menu=00
+[16:28:58.520 t16324] dance: loaded 'kazotsky kick' ticks=62 begin=0 end=60 stop=61 ret=11 loop=1
+[16:28:58.533 t16324] dance: loaded 'kazotsky kick' ticks=62 begin=0 end=60 stop=61 ret=11 loop=1
+[16:28:58.533 t16324] dancesync: player starts kazotsky_kick.emt
+[16:28:58.743 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=59ms menu=00
+[16:29:00.776 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=84ms menu=00
+[16:29:02.814 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=155ms menu=00
+[16:29:04.820 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=64ms menu=00
+[16:29:06.853 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=56ms menu=00
+[16:29:08.886 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=54ms menu=00
+[16:29:10.918 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=72ms menu=00
+[16:29:12.958 t16322] hb play=1 rec=0 paused=1 speed=1.00 t=43206/105976 idx=6428/14162 fed=16337 err=0 sp=1 mode=1 exp=0 rwpend=0 tick_age=16ms menu=00
+agent runtime 3.093634819s
