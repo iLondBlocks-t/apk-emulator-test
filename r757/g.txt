@@ -1,0 +1,3 @@
+[17:00:10.047 t24911] ghost: Multiplayer Game + Broadcast to LAN forced ON - if a world is open, leave and re-enter it once so the listen socket opens
+[17:00:10.048 t24911] cmd: ghost on
+[17:00:10.193 t25008] ghost: relay confirmed - hosting live at 147.185.221.217:49426
