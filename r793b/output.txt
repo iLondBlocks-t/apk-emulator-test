@@ -1,0 +1,7 @@
++ adb logcat -d -s 'ReplayMod:*'
++ tail -20
++ grep -i 'frpanel\|panel\|invite'
++ adb logcat -d
++ grep -i 'frpanel\|repaint\|invite btn\|ownrow\|own row'
++ tail -20
+agent runtime 6.296536903s
