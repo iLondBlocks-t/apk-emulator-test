@@ -1,0 +1,5 @@
+[13:45:42.132 t16324] time key at 71024 ms: speed x4.00 (1 total)
+[13:45:42.132 t16324] cmd: tkey 71024 4
+[13:45:43.349 t16322] hb play=1 rec=0 paused=0 speed=1.00 t=76798/105976 idx=10601/14162 fed=8277 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=15ms menu=00
+[13:45:45.390 t16322] hb play=1 rec=0 paused=0 speed=1.00 t=84762/105976 idx=11571/14162 fed=8483 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=65ms menu=00
+agent runtime 4.632287237s
