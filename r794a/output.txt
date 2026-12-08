@@ -1,0 +1,8 @@
++ adb shell input swipe 554 27 555 27 120
++ sleep 3
++ adb exec-out screencap -p
++ adb logcat -d
++ grep -i 'frpanel\|invite'
++ tail -10
+12-08 17:25:55.163 26345 26345 D rp      : frpanel open: screen=640x320 density=1.0 friends=0 reqs=0
+agent runtime 6.471424736s
