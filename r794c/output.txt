@@ -1,0 +1,21 @@
++ adb shell input swipe 320 188 321 188 120
++ sleep 1
++ adb shell input swipe 62 72 63 72 120
++ sleep 4
++ adb exec-out screencap -p
++ adb logcat -d
++ grep -i 'ghost\|host'
++ tail -12
+12-08 17:26:56.387 26744 26744 D HostConnection: createUnique: call
+12-08 17:26:56.388 26744 26744 D HostConnection: HostConnection::get() New Host Connection established 0xf14a0b90, tid 26744
+12-08 17:26:56.402 26744 26744 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_YUV420_888_to_NV21 ANDROID_EMU_YUV_Cache ANDROID_EMU_sync_buffer_data ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_1 
+12-08 17:26:56.402 26744 26744 E eglCodecCommon: GoldfishAddressSpaceHostMemoryAllocator: ioctl_ping failed for device_type=5, ret=-1
+12-08 17:26:59.087 26758 26758 D HostConnection: createUnique: call
+12-08 17:26:59.087 26758 26758 D HostConnection: HostConnection::get() New Host Connection established 0xee820b90, tid 26758
+12-08 17:26:59.091 26758 26758 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_YUV420_888_to_NV21 ANDROID_EMU_YUV_Cache ANDROID_EMU_sync_buffer_data ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_1 
+12-08 17:26:59.091 26758 26758 E eglCodecCommon: GoldfishAddressSpaceHostMemoryAllocator: ioctl_ping failed for device_type=5, ret=-1
+12-08 17:27:19.076 26828 26828 D HostConnection: createUnique: call
+12-08 17:27:19.077 26828 26828 D HostConnection: HostConnection::get() New Host Connection established 0xe8120b90, tid 26828
+12-08 17:27:19.080 26828 26828 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_YUV420_888_to_NV21 ANDROID_EMU_YUV_Cache ANDROID_EMU_sync_buffer_data ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_1 
+12-08 17:27:19.080 26828 26828 E eglCodecCommon: GoldfishAddressSpaceHostMemoryAllocator: ioctl_ping failed for device_type=5, ret=-1
+agent runtime 8.878473822s
