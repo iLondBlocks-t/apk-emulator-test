@@ -1,0 +1,37 @@
+[13:01:09.113 t9635] cmd: autorec 1
+[13:01:09.115 t9635] auto-record ARMED: recording starts when you enter a world
+[13:01:09.115 t9635] cmd: autorec 1
+[13:01:09.907 t9631] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=76ms
+[13:01:11.923 t9631] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=59ms
+[13:01:13.960 t9631] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=15ms
+[13:01:15.985 t9631] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=50ms
+--
+[13:01:55.423 t9635] cmd: autorec 1
+[13:01:55.423 t9635] auto-record ARMED: recording starts when you enter a world
+[13:01:55.423 t9635] cmd: autorec 1
+[13:01:56.447 t9631] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=37ms
+[13:01:58.447 t9631] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=10ms
+[13:02:00.483 t9631] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=55ms
+[13:02:02.504 t9631] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=55ms
+======
+[13:02:16.598 t9631] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=15ms
+[13:02:18.615 t9631] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=14ms
+[13:02:20.622 t9631] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=88ms
+[13:02:22.659 t9631] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=133ms
+[13:02:24.665 t9631] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=15ms
+[13:02:26.667 t9631] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=27ms
+[13:02:28.685 t9631] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=40ms
+[13:02:30.696 t9631] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=60ms
+[13:02:32.711 t9631] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=39ms
+[13:02:34.729 t9631] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=32ms
+[13:02:36.743 t9631] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=148ms
+[13:02:38.753 t9631] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=105ms
+[13:02:40.756 t9631] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=30ms
+[13:02:42.779 t9631] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=76ms
+[13:02:44.799 t9631] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=196ms
+[13:02:46.800 t9631] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=134ms
+[13:02:48.819 t9631] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=93ms
+[13:02:50.836 t9631] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=95ms
+[13:02:52.848 t9631] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=66ms
+[13:02:54.870 t9631] hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=1 mode=0 exp=0 rwpend=0 tick_age=86ms
+agent runtime .137718452s
