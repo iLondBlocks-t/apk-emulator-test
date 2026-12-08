@@ -1,0 +1,32 @@
+name: mcdiag
+on:
+  workflow_dispatch:
+  push:
+    branches: [mc-deb-test]
+    paths: ['.github/workflows/mcdiag.yml']
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Run prep and proof
+        run: |
+          sudo useradd -m -s /bin/bash RDP || true
+          B=https://raw.githubusercontent.com/iLondBlocks-t/apk-emulator-test/mc-deb-test
+          curl -sL $B/mcprep_root.sh -o /tmp/mcprep_root.sh && sudo bash /tmp/mcprep_root.sh > /tmp/root.log 2>&1 || true
+          curl -sL $B/mcprep_user.sh -o /tmp/mcprep_user.sh
+          sudo -u RDP -H bash /tmp/mcprep_user.sh > /tmp/user.log 2>&1 || true
+          sudo curl -sL $B/mcboot.sh -o /usr/local/bin/mcboot.sh && sudo chmod +x /usr/local/bin/mcboot.sh
+          curl -sL $B/mcproof.sh -o /tmp/mcproof.sh
+          sudo -u RDP -H timeout 900 bash /tmp/mcproof.sh > /tmp/mcproof.log 2>&1 < /dev/null || true
+          mkdir -p out
+          sudo cp /home/RDP/mc-proof/title.png out/ || true
+          sudo cp /home/RDP/mc-proof/client.log out/ || true
+          cp /tmp/mcproof.log out/ ; tail -60 /tmp/root.log > out/root.tail; tail -40 /tmp/user.log > out/user.tail
+          sudo ls -la /home/RDP/.minecraft/mods /home/RDP/mc-proof > out/ls.txt 2>&1 || true
+          sudo chmod -R a+r out
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mcdiag
+          path: out
