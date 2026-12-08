@@ -1,0 +1,21 @@
+[16:21:11.269 t16324] export: OFFLINE frame-by-frame (fixed step 100.00 ms, replay clock paused between frames)
+[16:21:11.481 t20147] export: muxer started track=0
+[16:21:14.887 t16324] export: frame 30, replay time 41064 of 43064 ms (readback avg 88 ms)
+[16:21:17.166 t16324] export: capture stats frames=51 dropped=0 avg readback=87.5 ms avg convert+encode=30.6 ms
+[16:21:17.166 t16324] export: finishing, 51 frames
+[16:21:21.201 t16324] export: DONE export_20261208_162111.mp4 frames=51 video=5.1s took=9933 ms
+total 1088
+drwxrwx--x 6 root sdcard_rw    4096 2026-12-08 16:22 .
+drwxrwx--x 3 root sdcard_rw    4096 2026-12-08 12:19 ..
+-rw-rw---- 1 root sdcard_rw       1 2026-12-08 13:41 autorec.txt
+-rw-rw---- 1 root sdcard_rw     110 2026-12-08 13:51 campreset_p1.txt
+drwxrwx--x 2 root sdcard_rw    4096 2026-12-08 12:19 emotes
+-rw-rw---- 1 root sdcard_rw      33 2026-12-08 13:38 external_servers.txt
+drwxrwx--x 3 root sdcard_rw    4096 2026-12-08 12:26 minecraftWorlds
+drwxrwx--x 2 root sdcard_rw    4096 2026-12-08 13:39 minecraftpe
+-rw-rw---- 1 root sdcard_rw   27447 2026-12-08 16:21 replay_java.txt
+-rw-rw---- 1 root sdcard_rw 1034957 2026-12-08 16:22 replay_log.txt
+-rw-rw---- 1 root sdcard_rw     812 2026-12-08 16:22 replay_status.txt
+drwxrwx--x 2 root sdcard_rw    4096 2026-12-08 16:21 replays
+/sdcard/games/com.mojang/replays/export_20261208_162111.mp4
+agent runtime .198593005s
