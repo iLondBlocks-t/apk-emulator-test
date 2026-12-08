@@ -1,0 +1,10 @@
+12-08 16:59:04.063 24888 24907 I REPLAYMOD: hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms menu=10 mh=14
+12-08 16:59:06.089 24888 24907 I REPLAYMOD: hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms menu=10 mh=14
+12-08 16:59:08.120 24888 24907 I REPLAYMOD: hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms menu=10 mh=14
+12-08 16:59:10.120 24888 24907 I REPLAYMOD: hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms menu=10 mh=14
+12-08 16:59:12.155 24888 24907 I REPLAYMOD: hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms menu=10 mh=14
+12-08 16:59:14.185 24888 24907 I REPLAYMOD: hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms menu=10 mh=14
+12-08 16:59:16.219 24888 24907 I REPLAYMOD: hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms menu=10 mh=14
+12-08 16:59:18.248 24888 24907 I REPLAYMOD: hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms menu=10 mh=14
+12-08 16:59:20.288 24888 24907 I REPLAYMOD: hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms menu=10 mh=14
+12-08 16:59:22.296 24888 24907 I REPLAYMOD: hb play=0 rec=0 paused=0 speed=1.00 t=0/0 idx=0/0 fed=0 err=0 sp=0 mode=0 exp=0 rwpend=0 tick_age=0ms menu=10 mh=14
