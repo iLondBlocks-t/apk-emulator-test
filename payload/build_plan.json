@@ -1,0 +1,461 @@
+{
+ "name": "build",
+ "length": 620,
+ "lead": 20,
+ "tail": 30,
+ "warmup": 60,
+ "stage": {
+  "type": "natural",
+  "seed": "iLondAgent",
+  "dimension": "nether",
+  "at": [
+   -352,
+   64,
+   288
+  ],
+  "structures": true,
+  "level": false
+ },
+ "player": {
+  "pos": [
+   0,
+   2,
+   -10
+  ],
+  "gamemode": "survival",
+  "protect": true
+ },
+ "looks": {
+  "skin": "skins/notch.png",
+  "model": "wide"
+ },
+ "slow": [
+  {
+   "from": 0,
+   "to": 160,
+   "rate": 2
+  }
+ ],
+ "setup": [
+  "fill -367 64 273 -338 76 302 air",
+  "fill -367 63 273 -338 63 302 minecraft:nether_bricks",
+  "setblock -353 63 287 minecraft:chest",
+  "setblock -353 63 288 minecraft:chest",
+  "setblock -352 63 287 minecraft:chest",
+  "setblock -352 63 288 minecraft:chest",
+  "setblock -364 64 276 minecraft:stone_brick_wall",
+  "setblock -364 64 279 minecraft:stone_brick_wall",
+  "setblock -364 64 282 minecraft:stone_brick_wall",
+  "setblock -364 64 285 minecraft:stone_brick_wall",
+  "setblock -364 64 288 minecraft:stone_brick_wall",
+  "setblock -364 64 291 minecraft:stone_brick_wall",
+  "setblock -364 64 294 minecraft:stone_brick_wall",
+  "setblock -364 64 297 minecraft:stone_brick_wall",
+  "setblock -364 64 300 minecraft:stone_brick_wall",
+  "setblock -361 64 276 minecraft:stone_brick_wall",
+  "setblock -361 64 279 minecraft:stone_brick_wall",
+  "setblock -361 64 282 minecraft:stone_brick_wall",
+  "setblock -361 64 285 minecraft:stone_brick_wall",
+  "setblock -361 64 288 minecraft:stone_brick_wall",
+  "setblock -361 64 291 minecraft:stone_brick_wall",
+  "setblock -361 64 294 minecraft:stone_brick_wall",
+  "setblock -361 64 297 minecraft:stone_brick_wall",
+  "setblock -361 64 300 minecraft:stone_brick_wall",
+  "setblock -358 64 276 minecraft:stone_brick_wall",
+  "setblock -358 64 279 minecraft:stone_brick_wall",
+  "setblock -358 64 282 minecraft:stone_brick_wall",
+  "setblock -358 64 285 minecraft:stone_brick_wall",
+  "setblock -358 64 288 minecraft:stone_brick_wall",
+  "setblock -358 64 291 minecraft:stone_brick_wall",
+  "setblock -358 64 294 minecraft:stone_brick_wall",
+  "setblock -358 64 297 minecraft:stone_brick_wall",
+  "setblock -358 64 300 minecraft:stone_brick_wall",
+  "setblock -355 64 276 minecraft:stone_brick_wall",
+  "setblock -355 64 279 minecraft:stone_brick_wall",
+  "setblock -355 64 282 minecraft:stone_brick_wall",
+  "setblock -355 64 285 minecraft:stone_brick_wall",
+  "setblock -355 64 288 minecraft:stone_brick_wall",
+  "setblock -355 64 294 minecraft:stone_brick_wall",
+  "setblock -355 64 297 minecraft:stone_brick_wall",
+  "setblock -355 64 300 minecraft:stone_brick_wall",
+  "setblock -352 64 276 minecraft:stone_brick_wall",
+  "setblock -352 64 279 minecraft:stone_brick_wall",
+  "setblock -352 64 282 minecraft:stone_brick_wall",
+  "setblock -352 64 285 minecraft:stone_brick_wall",
+  "setblock -352 64 294 minecraft:stone_brick_wall",
+  "setblock -352 64 297 minecraft:stone_brick_wall",
+  "setblock -352 64 300 minecraft:stone_brick_wall",
+  "setblock -349 64 276 minecraft:stone_brick_wall",
+  "setblock -349 64 279 minecraft:stone_brick_wall",
+  "setblock -349 64 282 minecraft:stone_brick_wall",
+  "setblock -349 64 285 minecraft:stone_brick_wall",
+  "setblock -349 64 288 minecraft:stone_brick_wall",
+  "setblock -349 64 291 minecraft:stone_brick_wall",
+  "setblock -349 64 294 minecraft:stone_brick_wall",
+  "setblock -349 64 297 minecraft:stone_brick_wall",
+  "setblock -349 64 300 minecraft:stone_brick_wall",
+  "setblock -346 64 276 minecraft:stone_brick_wall",
+  "setblock -346 64 279 minecraft:stone_brick_wall",
+  "setblock -346 64 282 minecraft:stone_brick_wall",
+  "setblock -346 64 285 minecraft:stone_brick_wall",
+  "setblock -346 64 288 minecraft:stone_brick_wall",
+  "setblock -346 64 291 minecraft:stone_brick_wall",
+  "setblock -346 64 294 minecraft:stone_brick_wall",
+  "setblock -346 64 297 minecraft:stone_brick_wall",
+  "setblock -346 64 300 minecraft:stone_brick_wall",
+  "setblock -343 64 276 minecraft:stone_brick_wall",
+  "setblock -343 64 279 minecraft:stone_brick_wall",
+  "setblock -343 64 282 minecraft:stone_brick_wall",
+  "setblock -343 64 285 minecraft:stone_brick_wall",
+  "setblock -343 64 288 minecraft:stone_brick_wall",
+  "setblock -343 64 291 minecraft:stone_brick_wall",
+  "setblock -343 64 294 minecraft:stone_brick_wall",
+  "setblock -343 64 297 minecraft:stone_brick_wall",
+  "setblock -343 64 300 minecraft:stone_brick_wall",
+  "setblock -340 64 276 minecraft:stone_brick_wall",
+  "setblock -340 64 279 minecraft:stone_brick_wall",
+  "setblock -340 64 282 minecraft:stone_brick_wall",
+  "setblock -340 64 285 minecraft:stone_brick_wall",
+  "setblock -340 64 288 minecraft:stone_brick_wall",
+  "setblock -340 64 291 minecraft:stone_brick_wall",
+  "setblock -340 64 294 minecraft:stone_brick_wall",
+  "setblock -340 64 297 minecraft:stone_brick_wall",
+  "setblock -340 64 300 minecraft:stone_brick_wall",
+  "setblock -364 65 276 minecraft:turtle_egg[eggs=1]",
+  "setblock -364 65 300 minecraft:turtle_egg[eggs=1]",
+  "setblock -340 65 276 minecraft:turtle_egg[eggs=1]",
+  "setblock -340 65 300 minecraft:turtle_egg[eggs=1]",
+  "setblock -354 64 286 minecraft:stone_brick_wall",
+  "setblock -354 65 286 minecraft:stone_brick_wall",
+  "setblock -354 66 286 minecraft:smooth_stone_slab",
+  "setblock -354 64 287 minecraft:stone_brick_wall",
+  "setblock -354 65 287 minecraft:stone_brick_wall",
+  "setblock -354 66 287 minecraft:smooth_stone_slab",
+  "setblock -354 64 288 minecraft:stone_brick_wall",
+  "setblock -354 65 288 minecraft:stone_brick_wall",
+  "setblock -354 66 288 minecraft:smooth_stone_slab",
+  "setblock -354 64 289 minecraft:stone_brick_wall",
+  "setblock -354 65 289 minecraft:stone_brick_wall",
+  "setblock -354 66 289 minecraft:smooth_stone_slab",
+  "setblock -353 64 286 minecraft:stone_brick_wall",
+  "setblock -353 65 286 minecraft:stone_brick_wall",
+  "setblock -353 66 286 minecraft:smooth_stone_slab",
+  "setblock -353 64 289 minecraft:iron_bars",
+  "setblock -353 65 289 minecraft:iron_bars",
+  "setblock -353 66 289 minecraft:smooth_stone_slab",
+  "setblock -352 64 286 minecraft:stone_brick_wall",
+  "setblock -352 65 286 minecraft:stone_brick_wall",
+  "setblock -352 66 286 minecraft:smooth_stone_slab",
+  "setblock -352 64 289 minecraft:iron_bars",
+  "setblock -352 65 289 minecraft:iron_bars",
+  "setblock -352 66 289 minecraft:smooth_stone_slab",
+  "setblock -351 64 286 minecraft:stone_brick_wall",
+  "setblock -351 65 286 minecraft:stone_brick_wall",
+  "setblock -351 66 286 minecraft:smooth_stone_slab",
+  "setblock -351 64 287 minecraft:stone_brick_wall",
+  "setblock -351 65 287 minecraft:stone_brick_wall",
+  "setblock -351 66 287 minecraft:smooth_stone_slab",
+  "setblock -351 64 288 minecraft:stone_brick_wall",
+  "setblock -351 65 288 minecraft:stone_brick_wall",
+  "setblock -351 66 288 minecraft:smooth_stone_slab",
+  "setblock -351 64 289 minecraft:stone_brick_wall",
+  "setblock -351 65 289 minecraft:stone_brick_wall",
+  "setblock -351 66 289 minecraft:smooth_stone_slab",
+  "setblock -354 67 286 minecraft:smooth_stone_slab",
+  "setblock -354 67 287 minecraft:smooth_stone_slab",
+  "setblock -354 67 288 minecraft:smooth_stone_slab",
+  "setblock -354 67 289 minecraft:smooth_stone_slab",
+  "setblock -353 67 286 minecraft:smooth_stone_slab",
+  "setblock -353 67 287 minecraft:smooth_stone_slab",
+  "setblock -353 67 288 minecraft:smooth_stone_slab",
+  "setblock -353 67 289 minecraft:smooth_stone_slab",
+  "setblock -352 67 286 minecraft:smooth_stone_slab",
+  "setblock -352 67 287 minecraft:smooth_stone_slab",
+  "setblock -352 67 288 minecraft:smooth_stone_slab",
+  "setblock -352 67 289 minecraft:smooth_stone_slab",
+  "setblock -351 67 286 minecraft:smooth_stone_slab",
+  "setblock -351 67 287 minecraft:smooth_stone_slab",
+  "setblock -351 67 288 minecraft:smooth_stone_slab",
+  "setblock -351 67 289 minecraft:smooth_stone_slab",
+  "setblock -355 64 292 minecraft:obsidian",
+  "setblock -355 68 292 minecraft:obsidian",
+  "setblock -354 64 292 minecraft:obsidian",
+  "setblock -354 68 292 minecraft:obsidian",
+  "setblock -353 64 292 minecraft:obsidian",
+  "setblock -353 68 292 minecraft:obsidian",
+  "setblock -352 64 292 minecraft:obsidian",
+  "setblock -352 68 292 minecraft:obsidian",
+  "setblock -351 64 292 minecraft:obsidian",
+  "setblock -351 68 292 minecraft:obsidian",
+  "setblock -350 64 292 minecraft:obsidian",
+  "setblock -350 68 292 minecraft:obsidian",
+  "setblock -355 64 292 minecraft:obsidian",
+  "setblock -350 64 292 minecraft:obsidian",
+  "setblock -355 65 292 minecraft:obsidian",
+  "setblock -350 65 292 minecraft:obsidian",
+  "setblock -355 66 292 minecraft:obsidian",
+  "setblock -350 66 292 minecraft:obsidian",
+  "setblock -355 67 292 minecraft:obsidian",
+  "setblock -350 67 292 minecraft:obsidian",
+  "setblock -355 68 292 minecraft:obsidian",
+  "setblock -350 68 292 minecraft:obsidian",
+  "setblock -354 64 291 minecraft:stone_brick_stairs[facing=south,half=bottom]",
+  "setblock -353 64 291 minecraft:stone_brick_stairs[facing=south,half=bottom]",
+  "setblock -352 64 291 minecraft:stone_brick_stairs[facing=south,half=bottom]",
+  "setblock -351 64 291 minecraft:stone_brick_stairs[facing=south,half=bottom]",
+  "setblock -355 64 291 minecraft:smooth_stone_slab",
+  "setblock -350 64 291 minecraft:smooth_stone_slab",
+  "fill -354 190 286 -350 190 290 minecraft:white_stained_glass",
+  "setblock -354 191 286 minecraft:white_stained_glass",
+  "setblock -354 191 287 minecraft:white_stained_glass",
+  "setblock -354 191 288 minecraft:white_stained_glass",
+  "setblock -354 191 289 minecraft:white_stained_glass",
+  "setblock -354 191 290 minecraft:white_stained_glass",
+  "setblock -353 191 286 minecraft:white_stained_glass",
+  "setblock -353 191 290 minecraft:white_stained_glass",
+  "setblock -352 191 286 minecraft:white_stained_glass",
+  "setblock -352 191 290 minecraft:white_stained_glass",
+  "setblock -351 191 286 minecraft:white_stained_glass",
+  "setblock -351 191 290 minecraft:white_stained_glass",
+  "setblock -350 191 286 minecraft:white_stained_glass",
+  "setblock -350 191 287 minecraft:white_stained_glass",
+  "setblock -350 191 288 minecraft:white_stained_glass",
+  "setblock -350 191 289 minecraft:white_stained_glass",
+  "setblock -350 191 290 minecraft:white_stained_glass",
+  "setblock -354 192 286 minecraft:white_stained_glass",
+  "setblock -354 192 287 minecraft:white_stained_glass",
+  "setblock -354 192 288 minecraft:white_stained_glass",
+  "setblock -354 192 289 minecraft:white_stained_glass",
+  "setblock -354 192 290 minecraft:white_stained_glass",
+  "setblock -353 192 286 minecraft:white_stained_glass",
+  "setblock -353 192 290 minecraft:white_stained_glass",
+  "setblock -352 192 286 minecraft:white_stained_glass",
+  "setblock -352 192 290 minecraft:white_stained_glass",
+  "setblock -351 192 286 minecraft:white_stained_glass",
+  "setblock -351 192 290 minecraft:white_stained_glass",
+  "setblock -350 192 286 minecraft:white_stained_glass",
+  "setblock -350 192 287 minecraft:white_stained_glass",
+  "setblock -350 192 288 minecraft:white_stained_glass",
+  "setblock -350 192 289 minecraft:white_stained_glass",
+  "setblock -350 192 290 minecraft:white_stained_glass",
+  "setblock -354 193 286 minecraft:white_stained_glass",
+  "setblock -354 193 287 minecraft:white_stained_glass",
+  "setblock -354 193 288 minecraft:white_stained_glass",
+  "setblock -354 193 289 minecraft:white_stained_glass",
+  "setblock -354 193 290 minecraft:white_stained_glass",
+  "setblock -353 193 286 minecraft:white_stained_glass",
+  "setblock -353 193 290 minecraft:white_stained_glass",
+  "setblock -352 193 286 minecraft:white_stained_glass",
+  "setblock -352 193 290 minecraft:white_stained_glass",
+  "setblock -351 193 286 minecraft:white_stained_glass",
+  "setblock -351 193 290 minecraft:white_stained_glass",
+  "setblock -350 193 286 minecraft:white_stained_glass",
+  "setblock -350 193 287 minecraft:white_stained_glass",
+  "setblock -350 193 288 minecraft:white_stained_glass",
+  "setblock -350 193 289 minecraft:white_stained_glass",
+  "setblock -350 193 290 minecraft:white_stained_glass",
+  "fill -354 194 286 -350 194 290 minecraft:white_stained_glass",
+  "setblock -349 191 287 minecraft:obsidian",
+  "setblock -349 194 287 minecraft:obsidian",
+  "setblock -349 191 288 minecraft:obsidian",
+  "setblock -349 194 288 minecraft:obsidian",
+  "setblock -349 191 289 minecraft:obsidian",
+  "setblock -349 194 289 minecraft:obsidian",
+  "setblock -349 191 286 minecraft:obsidian",
+  "setblock -349 191 289 minecraft:obsidian",
+  "setblock -349 192 286 minecraft:obsidian",
+  "setblock -349 192 289 minecraft:obsidian",
+  "setblock -349 193 286 minecraft:obsidian",
+  "setblock -349 193 289 minecraft:obsidian",
+  "setblock -349 194 286 minecraft:obsidian",
+  "setblock -349 194 289 minecraft:obsidian",
+  "fill -349 190 286 -349 190 289 minecraft:obsidian",
+  "setblock -352 191 290 minecraft:oak_door[facing=south,half=lower]",
+  "setblock -352 192 290 minecraft:oak_door[facing=south,half=upper]",
+  "execute in minecraft:overworld positioned -2816 190 2304 run fill ~-2 ~-1 ~-2 ~2 ~5 ~12 air",
+  "execute in minecraft:overworld positioned -2816 190 2304 run fill ~-1 ~-1 ~0 ~1 ~-1 ~10 minecraft:stone_bricks",
+  "execute in minecraft:overworld positioned -2816 190 2304 run fill ~-2 ~0 ~0 ~-2 ~0 ~10 minecraft:stone_bricks",
+  "execute in minecraft:overworld positioned -2816 190 2304 run fill ~2 ~0 ~0 ~2 ~0 ~10 minecraft:stone_bricks",
+  "execute in minecraft:overworld positioned -2816 190 2304 run fill ~-2 ~1 ~0 ~-2 ~1 ~10 minecraft:stone_bricks",
+  "execute in minecraft:overworld positioned -2816 190 2304 run fill ~2 ~1 ~0 ~2 ~1 ~10 minecraft:stone_bricks",
+  "execute in minecraft:overworld positioned -2816 190 2304 run fill ~-2 ~2 ~0 ~-2 ~2 ~10 minecraft:stone_bricks",
+  "execute in minecraft:overworld positioned -2816 190 2304 run fill ~2 ~2 ~0 ~2 ~2 ~10 minecraft:stone_bricks",
+  "execute in minecraft:overworld positioned -2816 190 2304 run fill ~-2 ~3 ~0 ~2 ~3 ~10 minecraft:stone_bricks",
+  "execute in minecraft:overworld positioned -2816 190 2304 run fill ~-2 ~-1 ~10 ~2 ~3 ~10 minecraft:stone_bricks",
+  "execute in minecraft:overworld positioned -2816 190 2304 run fill ~-1 ~0 ~-1 ~1 ~0 ~-1 minecraft:obsidian",
+  "execute in minecraft:overworld positioned -2816 190 2304 run fill ~-2 ~0 ~-1 ~-2 ~4 ~-1 minecraft:obsidian",
+  "execute in minecraft:overworld positioned -2816 190 2304 run fill ~2 ~0 ~-1 ~2 ~4 ~-1 minecraft:obsidian",
+  "execute in minecraft:overworld positioned -2816 190 2304 run fill ~-1 ~4 ~-1 ~1 ~4 ~-1 minecraft:obsidian",
+  "execute in minecraft:overworld positioned -2816 190 2304 run fill ~-1 ~0 ~3 ~1 ~0 ~3 minecraft:cobweb",
+  "execute in minecraft:overworld positioned -2816 190 2304 run fill ~-1 ~1 ~3 ~1 ~1 ~3 minecraft:cobweb",
+  "execute in minecraft:overworld positioned -2816 190 2304 run fill ~-1 ~0 ~4 ~1 ~0 ~4 minecraft:cobweb",
+  "execute in minecraft:overworld positioned -2816 190 2304 run fill ~-1 ~1 ~4 ~1 ~1 ~4 minecraft:cobweb",
+  "execute in minecraft:overworld positioned -2816 190 2304 run fill ~-1 ~0 ~5 ~1 ~0 ~5 minecraft:cobweb",
+  "execute in minecraft:overworld positioned -2816 190 2304 run fill ~-1 ~1 ~5 ~1 ~1 ~5 minecraft:cobweb"
+ ],
+ "events": [
+  {
+   "t": 20,
+   "cmd": "fill -367 63 273 -338 63 302 minecraft:air"
+  },
+  {
+   "t": 30,
+   "cmd": "fill -367 63 273 -338 63 302 minecraft:nether_bricks"
+  },
+  {
+   "t": 240,
+   "cmd": "setblock -352.5 64 287.5 minecraft:iron_block"
+  },
+  {
+   "t": 245,
+   "cmd": "setblock -352 64 288 minecraft:iron_block"
+  },
+  {
+   "t": 250,
+   "cmd": "setblock -352 65 288 minecraft:iron_block"
+  },
+  {
+   "t": 255,
+   "cmd": "setblock -353 65 288 minecraft:iron_block"
+  },
+  {
+   "t": 258,
+   "cmd": "setblock -351 65 288 minecraft:iron_block"
+  },
+  {
+   "t": 262,
+   "cmd": "setblock -352 66 288 minecraft:carved_pumpkin[facing=south]"
+  },
+  {
+   "t": 420,
+   "cmd": "setblock -354 65 292 minecraft:nether_portal[axis=x]"
+  },
+  {
+   "t": 421,
+   "cmd": "fill -354 65 292 -351 67 292 minecraft:nether_portal[axis=x]"
+  }
+ ],
+ "actions": [
+  {
+   "t": 10,
+   "do": "walk",
+   "to": [
+    0,
+    2,
+    -4
+   ],
+   "id": "step_in"
+  },
+  {
+   "t": 60,
+   "do": "walk",
+   "to": [
+    -6,
+    2,
+    4
+   ]
+  },
+  {
+   "t": 150,
+   "do": "walk",
+   "to": [
+    0,
+    2,
+    8
+   ]
+  },
+  {
+   "t": 300,
+   "do": "walk",
+   "to": [
+    3,
+    2,
+    10
+   ]
+  },
+  {
+   "t": 430,
+   "do": "walk",
+   "to": [
+    0,
+    2,
+    6
+   ]
+  }
+ ],
+ "watch": [
+  "iron_golem"
+ ],
+ "cameras": [
+  {
+   "name": "wide",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "look": [
+    0,
+    0,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "top_down",
+   "move": "top_down",
+   "subject": [
+    0,
+    1,
+    0
+   ],
+   "from": 0,
+   "to": 400,
+   "height": [
+    25,
+    45
+   ]
+  },
+  {
+   "name": "orbit",
+   "move": "orbit",
+   "subject": [
+    0,
+    1,
+    0
+   ],
+   "from": 100,
+   "to": 560,
+   "turn": [
+    0,
+    300
+   ],
+   "dist": 16,
+   "height": 18
+  },
+  {
+   "name": "golem_close",
+   "from": 230,
+   "to": 300,
+   "frame": {
+    "subjects": [
+     "player"
+    ],
+    "size": "full",
+    "angle": 20,
+    "height": 10
+   }
+  },
+  {
+   "name": "pov",
+   "pov": true,
+   "from": 230,
+   "to": 460
+  }
+ ],
+ "export": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+ }
+}
