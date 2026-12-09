@@ -64,6 +64,8 @@ jobs:
               done
               START=$(date +%s)
               if (cd /tmp/cmd && timeout 3300 bash cmd.sh) > /tmp/cmd/out.txt 2>&1; then RC=0; else RC=$?; fi
+              sed -E 's#x-access-token:[^@]+@#x-access-token:REDACTED@#g' /tmp/cmd/out.txt | tail -c 9000
+              echo "=== END OF COMMAND OUTPUT ==="
               echo "=== rc=$RC dur=$(( $(date +%s) - START ))s ==="
               OB=/tmp/outbox; mkdir -p "$OB"; cd "$OB"
               git init -q . 2>/dev/null; git config user.email runner@local; git config user.name runner
@@ -84,3 +86,14 @@ jobs:
             sleep 30
           done
           echo LOOP-END
+
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: res-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            /tmp/cmd/files
+            /tmp/cmd/out.txt
+          if-no-files-found: warn
+          retention-days: 1
