@@ -30,7 +30,7 @@ jobs:
       - name: Prewarm game (download MC, build mod, boot to title)
         working-directory: scene
         run: |
-          xvfb-run -a -s "-screen 0 1280x720x24" timeout 1500 python3 engine/tools/scene.py start > /tmp/prewarm.log 2>&1
+          xvfb-run -a -s "-screen 0 1280x720x24" timeout 3300 python3 engine/tools/scene.py start > /tmp/prewarm.log 2>&1
           echo "start exit: $?"
           tail -20 /tmp/prewarm.log
           xvfb-run -a -s "-screen 0 1280x720x24" python3 engine/tools/scene.py status || true
@@ -60,7 +60,7 @@ jobs:
                 git show "FETCH_HEAD:$f" > "/tmp/cmd/$f" 2>/dev/null
               done
               START=$(date +%s)
-              (cd /tmp/cmd && timeout 1500 bash cmd.sh) > /tmp/cmd/out.txt 2>&1
+              (cd /tmp/cmd && timeout 3300 bash cmd.sh) > /tmp/cmd/out.txt 2>&1
               RC=$?
               echo "=== rc=$RC dur=$(( $(date +%s) - START ))s ==="
               git checkout -q wither-out 2>/dev/null || git checkout -q -b wither-out
