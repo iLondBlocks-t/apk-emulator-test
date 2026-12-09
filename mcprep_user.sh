@@ -5,7 +5,6 @@ mkdir -p "$HOME/.minecraft/mods" "$HOME/.minecraft/shaderpacks"
 cd /tmp
 curl -sLO https://maven.fabricmc.net/net/fabricmc/fabric-installer/1.1.2/fabric-installer-1.1.2.jar
 java -jar fabric-installer-1.1.2.jar client -mcversion 1.21.4 -loader 0.20.1 -dir "$HOME/.minecraft" -noprofile
-curl -sL -o "$HOME/.minecraft/mods/Flashback.jar" https://cdn.modrinth.com/data/4das1Fjq/versions/ifmZXBGO/Flashback-0.39.10-for-MC1.21.4.jar
 curl -sL -o "$HOME/.minecraft/mods/sodium.jar" 'https://cdn.modrinth.com/data/AANobbMI/versions/c3YkZvne/sodium-fabric-0.6.13%2Bmc1.21.4.jar'
 curl -sL -o "$HOME/.minecraft/mods/iris.jar" 'https://cdn.modrinth.com/data/YL57xq9U/versions/Ca054sTe/iris-fabric-1.8.8%2Bmc1.21.4.jar'
 curl -sL -o "$HOME/.minecraft/mods/fabric-api.jar" 'https://cdn.modrinth.com/data/P7dR8mSH/versions/p96k10UR/fabric-api-0.119.4%2B1.21.4.jar'
@@ -73,6 +72,17 @@ printf '{"scaleFactor": %s, "upscaleAlgorithm": "LINEAR", "downscaleAlgorithm": 
 echo "RENDER-SCALE ${RES}% scaleFactor=${SCALE}"; cat "$HOME/.minecraft/config/resolutioncontrol.json"
 echo "MOD-JAR-COUNT $(ls -1 "$HOME/.minecraft/mods"/*.jar | wc -l)"
 
+curl -fsSL -o "$HOME/.minecraft/mods/replaymod-1.21.4-2.6.23.jar" 'https://cdn.modrinth.com/data/Nv2fQJo5/versions/Ax2S4lln/replaymod-1.21.4-2.6.23.jar'
+# shader packs for Iris
+curl -fsSL -o "$HOME/.minecraft/shaderpacks/ComplementaryReimagined_r5.10.1.zip" 'https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip'
+curl -fsSL -o "$HOME/.minecraft/shaderpacks/ComplementaryUnbound_r5.10.1.zip" 'https://cdn.modrinth.com/data/R6NEzAwj/versions/6R8q1g3h/ComplementaryUnbound_r5.10.1.zip'
+curl -fsSL -o "$HOME/.minecraft/shaderpacks/photon_v1.4.zip" 'https://cdn.modrinth.com/data/lLqFfGNs/versions/BnGklH5y/photon_v1.4.zip'
+curl -fsSL -o "$HOME/.minecraft/shaderpacks/Sildur%27s Vibrant Shaders v2.02 Extreme.zip" 'https://cdn.modrinth.com/data/z8EjLYqN/versions/J4RlzpKF/Sildur%27s%20Vibrant%20Shaders%20v2.02%20Extreme.zip'
+curl -fsSL -o "$HOME/.minecraft/shaderpacks/rethinking-voxels_r0.1-beta9.zip" 'https://cdn.modrinth.com/data/kmwfVOoi/versions/cpD4esk9/rethinking-voxels_r0.1-beta9.zip'
+curl -fsSL -o "$HOME/.minecraft/shaderpacks/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip" 'https://cdn.modrinth.com/data/ZvMtQlho/versions/kC2Y8q1P/Bliss_v2.1.2_%28Chocapic13_Shaders_edit%29.zip'
+curl -fsSL -o "$HOME/.minecraft/shaderpacks/Solas Shader V3.9.zip" 'https://cdn.modrinth.com/data/EpQFjzrQ/versions/IsqhVpb8/Solas%20Shader%20V3.9.zip'
+curl -fsSL -o "$HOME/.minecraft/shaderpacks/superDuperVanilla.zip" 'https://cdn.modrinth.com/data/LMIZZNxZ/versions/m7R51bAE/superDuperVanilla.zip'
+curl -fsSL -o "$HOME/.minecraft/shaderpacks/BSL_v10.1.9.zip" 'https://cdn.modrinth.com/data/Q1vvjJYV/versions/UOovZBcu/BSL_v10.1.9.zip'
 ls -la "$HOME/.minecraft/mods" "$HOME/.minecraft/shaderpacks"
 echo MC-MODS-INSTALLED
 
