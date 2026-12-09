@@ -69,9 +69,8 @@ jobs:
               echo "$ID" > done.id
               git add -A
               git commit -q -m "out $ID rc=$RC" || true
-              git push -q "$REPO_URL" wither-out 2>&1 | tail -2
+              if git push "$REPO_URL" wither-out 2>&1 | tail -3; then LAST="$ID"; else echo PUSH-FAILED-will-retry; fi
               git checkout -q - 2>/dev/null || true
-              LAST="$ID"
               [ -f /tmp/cmd/STOP ] && break
             fi
             sleep 30
