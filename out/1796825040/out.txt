@@ -1,0 +1,94 @@
++ cd /tmp/cmd
++ timeout 3300 bash cmd.sh
++ ID=1796825040
++ sudo apt-get install -y -qq xserver-xorg-core xserver-xorg-video-dummy
++ tail -1
++ cat
++ pgrep -x Xorg
+++ find /home/runner/work -maxdepth 4 -type d -name scene
+++ head -1
++ SCENE=/home/runner/work/apk-emulator-test/apk-emulator-test/scene
++ cd /home/runner/work/apk-emulator-test/apk-emulator-test/scene
++ mkdir -p /tmp/cmd/files/vid /tmp/cmd/files/frames /tmp/cmd/files/diag
++ PUSHN=0
++ RANDOM=8335
+++ date -u +%H:%M:%S
++ echo '=== F0 clean 14:04:31 ==='
+=== F0 clean 14:04:31 ===
++ pkill -f engine/tools/scene.py
++ pkill -f net.fabricmc
++ pkill -f flashback
++ sleep 5
++ rm -f /home/runner/work/apk-emulator-test/apk-emulator-test/scene/engine/run/.game-lock /home/runner/work/apk-emulator-test/apk-emulator-test/scene/engine/run/scene-engine/game.pid
++ mkdir -p engine/plans/skins
++ cp /tmp/cmd/payload/notch.png engine/plans/skins/
++ sed -i 's/\.withSuppressedOutput()//' engine/src/main/java/dev/sceneengine/Director.java
++ sed -i 's/"wide": ("Actor",/"wide": ("iLondAgent",/' engine/tools/scene.py
++ cp /tmp/cmd/payload/farm_plan3.json /tmp/cmd/payload/farm3.export.json engine/plans/
++ mkdir -p /tmp/cmd/files/vid /tmp/cmd/files/frames /tmp/cmd/files/replays /tmp/cmd/files/diag
+++ date -u +%H:%M:%S
++ echo '=== F1 record farm3 14:04:36 ==='
+=== F1 record farm3 14:04:36 ===
++ env -u VK_ICD_FILENAMES DISPLAY=:1 MESA_GL_VERSION_OVERRIDE=4.6 timeout 1500 python3 engine/tools/scene.py run engine/plans/farm_plan3.json --record --retakes 1
++ echo rec_rc=0
+rec_rc=0
++ tail -25 /tmp/rec-farm3.log
+    t=2565 zombified_piglin#149.appear
+    t=2600 atk2600.miss
+    t=2641 zombified_piglin#63.gone
+    t=2645 atk2645.miss
+    t=2690 zombified_piglin#64.gone
+    t=2690 atk2690.miss
+    t=2692 zombified_piglin#150.appear
+    t=2714 zombified_piglin#151.appear
+    t=2722 zombified_piglin#133.gone
+    t=2724 zombified_piglin#152.appear
+    t=2724 zombified_piglin#153.appear
+    t=2748 zombified_piglin#121.gone
+    t=2749 zombified_piglin#154.appear
+    t=2757 zombified_piglin#116.gone
+    t=2758 zombified_piglin#155.appear
+    t=2774 zombified_piglin#11.gone
+    t=2778 zombified_piglin#74.gone
+    t=2794 zombified_piglin#131.gone
+    t=2795 zombified_piglin#156.appear
+    t=2795 zombified_piglin#157.appear
+    t=2795 zombified_piglin#158.appear
+    t=2795 zombified_piglin#159.appear
+    t=2800 end
+  done: /home/runner/work/apk-emulator-test/apk-emulator-test/scene/engine/out/farm3
+game: stopped
++ GL=/home/runner/work/apk-emulator-test/apk-emulator-test/scene/engine/run/scene-engine/game.log
++ grep -E SKULLS-COUNT /tmp/rec-farm3.log
++ tail -4
++ cp /tmp/rec-farm3.log /tmp/cmd/files/diag/rec-farm3.log
++ cp /home/runner/work/apk-emulator-test/apk-emulator-test/scene/engine/run/scene-engine/game.log /tmp/cmd/files/diag/game-farm.log
++ cp engine/out/farm3/replay.zip /tmp/cmd/files/replays/farm3_replay.zip
++ cp engine/out/farm3/log.json /tmp/cmd/files/replays/farm3_log.json
++ ls -la /tmp/cmd/files/replays
+total 10480
+drwxr-xr-x 2 runner runner    4096 Dec  9 14:09 .
+drwxr-xr-x 6 runner runner    4096 Dec  9 14:04 ..
+-rw-r--r-- 1 runner runner 6693111 Dec  9 14:09 farm3_log.json
+-rw-r--r-- 1 runner runner 4025223 Dec  9 14:09 farm3_replay.zip
++ python3 -
+WITHER-ROWS {}
+GOLEM-ROWS {'iron_golem#1': 2801}
+ATK-COUNT 15
+ATK-SAMPLE [{'t': 2061, 'rec': 2104, 'name': 'atk2060.miss', 'why': 'nothing in range'}, {'t': 2105, 'rec': 2149, 'name': 'atk2105.miss', 'why': 'nothing in range'}, {'t': 2151, 'rec': 2194, 'name': 'atk2150.miss', 'why': 'nothing in range'}, {'t': 2195, 'rec': 2239, 'name': 'atk2195.miss', 'why': 'nothing in range'}, {'t': 2241, 'rec': 2284, 'name': 'atk2240.miss', 'why': 'nothing in range'}, {'t': 2286, 'rec': 2329, 'name': 'atk2285.miss', 'why': 'nothing in range'}]
++ timeout 60 env -u VK_ICD_FILENAMES DISPLAY=:1 python3 engine/tools/scene.py stop
++ sleep 3
+++ date -u +%H:%M:%S
++ echo '=== F1 PUSH 14:09:10 ==='
+=== F1 PUSH 14:09:10 ===
++ push_now
++ PUSHN=1
++ OB=/tmp/outbox
++ mkdir -p /tmp/outbox
++ cd /tmp/outbox
++ '[' -d .git ']'
++ git config user.email runner@local
++ git config user.name runner
++ rm -rf out
++ mkdir -p out/1796825040
++ sed -E 's#x-access-token:REDACTED@]+@#x-access-token:REDACTED@#g' /tmp/cmd/out.txt
