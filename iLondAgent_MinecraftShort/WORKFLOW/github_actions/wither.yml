@@ -1,0 +1,86 @@
+name: wither-producer
+on:
+  workflow_dispatch:
+    inputs:
+      hold_minutes:
+        description: Minutes to keep the production session alive
+        default: "330"
+permissions:
+  contents: write
+jobs:
+  produce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    env:
+      REPO_URL: https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}
+      LIBGL_ALWAYS_SOFTWARE: "1"
+      VK_ICD_FILENAMES: /usr/share/vulkan/icd.d/lvp_icd.x86_64.json
+    steps:
+      - name: System deps
+        run: |
+          sudo apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq xvfb mesa-utils libgl1-mesa-dri libglx-mesa0 libopenal1 ffmpeg xdotool python3 python3-pip python3-venv jq git curl unzip netpbm fonts-noto-core mesa-vulkan-drivers vulkan-tools
+          ffmpeg -version | head -1
+      - name: Clone Scene Engine
+        run: git clone --depth 1 https://github.com/tenaxtime/claude-mc-shorts scene
+      - name: Engine setup (Java 25, Flashback, shaders, whisper model)
+        working-directory: scene
+        run: xvfb-run -a -s "-screen 0 1280x720x24" python3 engine/tools/scene.py setup --whisper --shaders 2>&1 | tail -20
+      - name: Doctor
+        working-directory: scene
+        run: xvfb-run -a -s "-screen 0 1280x720x24" python3 engine/tools/scene.py doctor 2>&1 | tail -25
+      - name: Prewarm game (download MC, build mod, boot to title)
+        working-directory: scene
+        run: |
+          xvfb-run -a -s "-screen 0 1280x720x24" timeout 3300 python3 engine/tools/scene.py start > /tmp/prewarm.log 2>&1 || true
+          echo "start exit: $?"
+          tail -20 /tmp/prewarm.log
+          xvfb-run -a -s "-screen 0 1280x720x24" python3 engine/tools/scene.py status || true
+          xvfb-run -a -s "-screen 0 1280x720x24" python3 engine/tools/scene.py stop || true
+          echo PREWARM-DONE
+      - name: Control loop (poll wither-cmd branch)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PAT: ${{ secrets.WITHER_PAT }}
+        working-directory: scene
+        run: |
+          set -x
+          git config user.email "runner@local"
+          git config user.name "runner"
+          HOLD="${{ github.event.inputs.hold_minutes || '330' }}"
+          LAST=""
+          mkdir -p /tmp/cmd
+          git fetch "$REPO_URL" wither-out -q 2>/dev/null && git branch wither-out FETCH_HEAD -f 2>/dev/null || git branch wither-out
+          for i in $(seq 1 $((HOLD*2))); do
+            git fetch "$REPO_URL" wither-cmd -q 2>/dev/null || { sleep 30; continue; }
+            ID=$(git show FETCH_HEAD:cmd.id 2>/dev/null || echo "")
+            if [ -n "$ID" ] && [ "$ID" != "$LAST" ]; then
+              echo "=== command $ID (loop $i) ==="
+              rm -rf /tmp/cmd; mkdir -p /tmp/cmd
+              git show FETCH_HEAD:cmd.sh > /tmp/cmd/cmd.sh 2>/dev/null
+              for f in $(git ls-tree -r --name-only FETCH_HEAD | grep '^payload/' || true); do
+                mkdir -p "/tmp/cmd/$(dirname $f)"
+                git show "FETCH_HEAD:$f" > "/tmp/cmd/$f" 2>/dev/null
+              done
+              START=$(date +%s)
+              if (cd /tmp/cmd && timeout 3300 bash cmd.sh) > /tmp/cmd/out.txt 2>&1; then RC=0; else RC=$?; fi
+              echo "=== rc=$RC dur=$(( $(date +%s) - START ))s ==="
+              OB=/tmp/outbox; mkdir -p "$OB"; cd "$OB"
+              git init -q . 2>/dev/null; git config user.email runner@local; git config user.name runner
+              rm -rf "out/$ID"; mkdir -p "out/$ID"
+              cp /tmp/cmd/out.txt "out/$ID/out.txt"
+              cp -r /tmp/cmd/files "out/$ID/files" 2>/dev/null || true
+              echo "$ID" > done.id
+              git add -A; git commit -q -m "out $ID rc=$RC" || true
+              PUSHURL="https://x-access-token:${PAT}@github.com/${GITHUB_REPOSITORY}"
+              for t in 1 2 3; do
+                git push -f "$PUSHURL" HEAD:refs/heads/wither-out 2>&1 | tail -5
+                if [ "${PIPESTATUS[0]}" = "0" ]; then echo PUSH-OK; break; else echo "PUSH-FAILED-$t"; sleep 15; fi
+              done
+              cd - > /dev/null
+              LAST="$ID"
+              [ -f /tmp/cmd/STOP ] && break
+            fi
+            sleep 30
+          done
+          echo LOOP-END

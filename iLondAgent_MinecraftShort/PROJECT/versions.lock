@@ -1,0 +1,19 @@
+# versions.lock - what actually ran
+
+Recorded from the build config and the install log of the machine that produced the footage,
+not from memory. Anything not read from a source is marked UNVERIFIED.
+
+| component | version | where it was read |
+|---|---|---|
+| Minecraft Java Edition | 26.3 | engine/gradle.properties -> minecraft_version=26.3 |
+| Fabric Loader | 0.20.1 | engine/gradle.properties -> loader_version=0.20.1 |
+| Fabric API | 0.165.2+26.3 | engine/gradle.properties -> fabric_api_version=0.165.2+26.3 |
+| Flashback | 0.43.6 | install log: "flashback: OK (Flashback-0.43.6-for-MC26.3.jar)" (Modrinth) |
+| ReplayMod | not installed | recording is Flashback only, as briefed |
+| Iris | installed by engine setup (Modrinth, resolved for 26.3); exact build UNVERIFIED in this log | scene.py setup --shaders |
+| Sodium | installed alongside Iris (same dependency pin) | scene.py setup --shaders |
+| Complementary Reimagined | r5.10.1 | install log: "ComplementaryReimagined_r5.10.1.zip" |
+| Shaders in the final render | OFF | every export ran with "shaders": false; see QA/technical_report.md |
+| Scene Engine | tenaxtime/claude-mc-shorts | runner clones --depth 1 at job start; local copy at commit fc808c1 |
+| JDK used to build the mod | 25 (engine setup JDK) | scene.py java_home() |
+| Capture frame size | 1080x1920, 30 fps, H.264 | export blocks in build.export.json / farm.export.json |

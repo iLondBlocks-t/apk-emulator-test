@@ -1,0 +1,22 @@
+{
+ "project": "iLondAgent - Wither Skeleton farm Short",
+ "state": "delivered",
+ "final_file": "FINAL/FINAL_iLondAgent_WitherFarm_Short.mp4",
+ "duration_s": 58.97,
+ "resolution": "1080x1920",
+ "fps": 30,
+ "voiceover": "AUDIO/voiceover/voiceover_ar.mp3",
+ "subtitles": "SUBTITLES/arabic_captions.srt",
+ "footage": "real Flashback renders, 1080x1920",
+ "shaders": "off - documented in QA/technical_report.md",
+ "farm": {
+  "seed": "iLondAgent",
+  "fortress": [
+   -352,
+   288
+  ],
+  "platform_y": 63,
+  "spawn_verified": true
+ },
+ "updated": "2026-12-09T14:39:46.233321Z"
+}

@@ -1,0 +1,199 @@
+{
+ "seed": "iLondAgent",
+ "dimension": "minecraft:the_nether",
+ "structure": "minecraft:fortress",
+ "fortress_nearest_origin": {
+  "x": -352,
+  "z": 288
+ },
+ "fortress_candidates": [
+  [
+   -352,
+   288
+  ],
+  [
+   1072,
+   1328
+  ],
+  [
+   -1424,
+   1424
+  ]
+ ],
+ "soul_sand_valley_biome_sample": [
+  -96,
+  70,
+  96
+ ],
+ "platform": {
+  "from": [
+   -367,
+   63,
+   273
+  ],
+  "to": [
+   -338,
+   63,
+   302
+  ],
+  "size": [
+   30,
+   30
+  ],
+  "block": "minecraft:nether_bricks"
+ },
+ "clear_volume": {
+  "from": [
+   -367,
+   64,
+   273
+  ],
+  "to": [
+   -338,
+   76,
+   302
+  ]
+ },
+ "storage": [
+  [
+   -353,
+   63,
+   287
+  ],
+  [
+   -353,
+   63,
+   288
+  ],
+  [
+   -352,
+   63,
+   287
+  ],
+  [
+   -352,
+   63,
+   288
+  ]
+ ],
+ "golem_cage": {
+  "bars_y": [
+   64,
+   65
+  ],
+  "corner_posts_y": [
+   64,
+   65,
+   66,
+   67
+  ],
+  "bait": "minecraft:iron_golem"
+ },
+ "golem_spawn": [
+  -352.5,
+  64,
+  287.5
+ ],
+ "portal_nether": {
+  "x": [
+   -354,
+   -351
+  ],
+  "y": [
+   65,
+   67
+  ],
+  "z": 292,
+  "axis": "x",
+  "frame_floor_y": 64
+ },
+ "stairs": {
+  "z": 291,
+  "y": 64,
+  "block": "minecraft:stone_brick_stairs",
+  "facing": "south"
+ },
+ "turtle_eggs": [
+  [
+   -364,
+   65,
+   276
+  ],
+  [
+   -364,
+   65,
+   300
+  ],
+  [
+   -340,
+   65,
+   276
+  ],
+  [
+   -340,
+   65,
+   300
+  ]
+ ],
+ "afk_room": {
+  "portal": {
+   "x": [
+    -349,
+    -349
+   ],
+   "y": [
+    191,
+    192
+   ],
+   "z": [
+    287,
+    288
+   ],
+   "axis": "z"
+  },
+  "player_stand": [
+   -351.5,
+   191,
+   286.5
+  ],
+  "height_above_platform": 127,
+  "note": "127 blocks above the platform keeps the platform inside the 128-block spawn sphere and puts most of the fortress outside it"
+ },
+ "overworld_corridor": {
+  "origin": [
+   -2816,
+   190,
+   2304
+  ],
+  "floor": "minecraft:stone_bricks",
+  "inner_width": 3,
+  "length": 11,
+  "cobweb_rows": [
+   3,
+   4,
+   5
+  ],
+  "portal": {
+   "x": [
+    -2817,
+    -2816
+   ],
+   "y": [
+    191,
+    193
+   ],
+   "z": [
+    2303,
+    2303
+   ],
+   "axis": "x"
+  }
+ },
+ "player_loadout": {
+  "weapon": "minecraft:netherite_sword",
+  "enchantments": {
+   "minecraft:looting": 3
+  }
+ },
+ "source_design": "ianxofour / Shulkercraft nether fortress wither skeleton farm layout, rebuilt block by block in-world"
+}

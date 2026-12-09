@@ -1,0 +1,117 @@
+{
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "shots": [
+  {
+   "line": 1,
+   "arabic": "تخيل أن تحول قلعة النذر إلى مصنع كامل لجماجم الويذر",
+   "vo_start": 0.34,
+   "vo_end": 3.64,
+   "clip": "build_orbit.mp4",
+   "clip_offset_s": 0.0,
+   "duration_s": 3.3
+  },
+  {
+   "line": 2,
+   "arabic": "السر أن هياكل الويذر تطارد الغولم لكن القفص يجبرها على المرور عبر البوابة",
+   "vo_start": 3.65,
+   "vo_end": 7.96,
+   "clip": "farm2_pen_close.mp4",
+   "clip_offset_s": 0.5,
+   "duration_s": 4.31
+  },
+  {
+   "line": 3,
+   "arabic": "نبني منصة من طوب النذر داخل حدود القلعة لأن نوع الوحوش يعتمد على الموقع وعلى بلوكات المنصة",
+   "vo_start": 7.97,
+   "vo_end": 13.97,
+   "clip": "build_top_down.mp4",
+   "clip_offset_s": 0.5,
+   "duration_s": 6.0
+  },
+  {
+   "line": 4,
+   "arabic": "ثلاثون في ثلاثين بلوكا وأعمدة كل ثلاثة بلوكات وقفص الغولم في المنتصف",
+   "vo_start": 13.98,
+   "vo_end": 18.3,
+   "clip": "build_orbit.mp4",
+   "clip_offset_s": 4.0,
+   "duration_s": 4.32
+  },
+  {
+   "line": 5,
+   "arabic": "الغولم هو الطعم تراه الهياكل عبر القضبان فتدور حوله وتصعد الدرج إلى البوابة",
+   "vo_start": 18.31,
+   "vo_end": 23.05,
+   "clip": "farm2_portal_front.mp4",
+   "clip_offset_s": 1.0,
+   "duration_s": 4.74
+  },
+  {
+   "line": 6,
+   "arabic": "وبيض السلاحف في الزوايا يجذب الخنازير الزومبية بعيدا عن الطريق",
+   "vo_start": 23.06,
+   "vo_end": 26.53,
+   "clip": "farm2_pen_close.mp4",
+   "clip_offset_s": 9.0,
+   "duration_s": 3.46
+  },
+  {
+   "line": 7,
+   "arabic": "البوابة تنقل الهياكل إلى ممر مغلق في العالم العلوي بينما تنتظر أنت في غرفتك فوق سقف النذر",
+   "vo_start": 26.54,
+   "vo_end": 32.87,
+   "clip": "farm2_corridor_wide.mp4",
+   "clip_offset_s": 0.5,
+   "duration_s": 6.33
+  },
+  {
+   "line": 8,
+   "arabic": "مئة وسبعة وعشرين بلوكا فوق المنصة تبقى المنصة داخل مدى الظهور ويبقى معظم النذر خارجه",
+   "vo_start": 32.88,
+   "vo_end": 38.41,
+   "clip": "build_pov.mp4",
+   "clip_offset_s": 0.5,
+   "duration_s": 5.53
+  },
+  {
+   "line": 9,
+   "arabic": "وعندما تريد الجماجم تعبر بوابتك وتقتلها بنفسك بسيف نهب ثلاثة",
+   "vo_start": 38.42,
+   "vo_end": 42.92,
+   "clip": "farm2_kill_pov.mp4",
+   "clip_offset_s": 0.5,
+   "duration_s": 4.5
+  },
+  {
+   "line": 10,
+   "arabic": "الجمجمة تسقط فقط من قتلك أنت بنسبة اثنين ونصف بالمئة وخمسة ونصف بالمئة مع نهب ثلاثة",
+   "vo_start": 42.93,
+   "vo_end": 48.61,
+   "clip": "farm2_kill_pov.mp4",
+   "clip_offset_s": 5.5,
+   "duration_s": 5.68
+  },
+  {
+   "line": 11,
+   "arabic": "وفي اختبار منشور على هذا الإصدار وصل المعدل إلى نحو مئة وإحدى وثلاثين جمجمة في الساعة",
+   "vo_start": 48.62,
+   "vo_end": 54.18,
+   "clip": "farm2_corridor_wide.mp4",
+   "clip_offset_s": 6.5,
+   "duration_s": 5.56
+  },
+  {
+   "line": 12,
+   "arabic": "السر ليس في قوة البناء بل في استغلال ميكانيكيات اللعبة بطريقة ذكية",
+   "vo_start": 54.19,
+   "vo_end": 58.15,
+   "clip": "build_orbit.mp4",
+   "clip_offset_s": 8.0,
+   "duration_s": 3.96
+  }
+ ]
+}

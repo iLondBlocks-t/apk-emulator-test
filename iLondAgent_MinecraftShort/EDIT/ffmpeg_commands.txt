@@ -1,0 +1,6 @@
+# Every render command, in order.
+
+
+
+# Per-camera clips were produced by the Scene Engine export step (Flashback replay render),
+# then re-encoded with: ffmpeg -i <cam>.mp4 -c:v libx264 -preset veryfast -crf 25 -pix_fmt yuv420p -c:a aac -b:a 96k
