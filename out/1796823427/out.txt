@@ -1,0 +1,145 @@
++ cd /tmp/cmd
++ timeout 3300 bash cmd.sh
++ ID=1796823427
++ sudo apt-get install -y -qq xserver-xorg-core xserver-xorg-video-dummy
++ tail -1
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
++ cat
++ pgrep -x Xorg
++ sleep 6
++ sudo Xorg :1 -config /tmp/dummy.conf
+++ find /home/runner/work -maxdepth 4 -type d -name scene
+++ head -1
++ SCENE=/home/runner/work/apk-emulator-test/apk-emulator-test/scene
++ cd /home/runner/work/apk-emulator-test/apk-emulator-test/scene
++ mkdir -p /tmp/cmd/files/vid /tmp/cmd/files/frames /tmp/cmd/files/diag
++ PUSHN=0
+++ date -u +%H:%M:%S
++ echo '=== H0 clean 13:40:00 ==='
+=== H0 clean 13:40:00 ===
++ pkill -f engine/tools/scene.py
++ pkill -f net.fabricmc
++ pkill -f flashback
++ sleep 5
++ rm -f /home/runner/work/apk-emulator-test/apk-emulator-test/scene/engine/run/.game-lock /home/runner/work/apk-emulator-test/apk-emulator-test/scene/engine/run/scene-engine/game.pid
+++ date -u +%H:%M:%S
++ echo '=== H0b glxinfo 13:40:05 ==='
+=== H0b glxinfo 13:40:05 ===
++ DISPLAY=:1
++ glxinfo -B
++ head -20
+name of display: :1
+display: :1  screen: 0
+direct rendering: Yes
+Extended renderer info (GLX_MESA_query_renderer):
+    Vendor: Mesa (0xffffffff)
+    Device: llvmpipe (LLVM 22.1.2, 256 bits) (0xffffffff)
+    Version: 26.2.4
+    Accelerated: no
+    Video memory: 15983MB
+    Unified memory: yes
+    Preferred profile: core (0x1)
+    Max core profile version: 4.6
+    Max compat profile version: 4.6
+    Max GLES1 profile version: 1.1
+    Max GLES[23] profile version: 3.2
+Memory info (GL_ATI_meminfo):
+    VBO free memory - total: 29 MB, largest block: 29 MB
+    VBO free aux. memory - total: 13888 MB, largest block: 13888 MB
+    Texture free memory - total: 29 MB, largest block: 29 MB
+    Texture free aux. memory - total: 13888 MB, largest block: 13888 MB
++ mkdir -p engine/plans/skins
++ cp /tmp/cmd/payload/notch.png engine/plans/skins/
++ sed -i 's/\.withSuppressedOutput()//' engine/src/main/java/dev/sceneengine/Director.java
++ sed -i 's/"wide": ("Actor",/"wide": ("iLondAgent",/' engine/tools/scene.py
++ cp /tmp/cmd/payload/build.export.json engine/plans/
++ mkdir -p engine/out/build
++ cp /tmp/cmd/payload/build_replay.zip engine/out/build/replay.zip
++ cp /tmp/cmd/payload/build_log.json engine/out/build/log.json
++ ls -la engine/out/build/
+total 2832
+drwxr-xr-x 2 runner runner    4096 Dec  9 13:40 .
+drwxr-xr-x 3 runner runner    4096 Dec  9 13:40 ..
+-rw-r--r-- 1 runner runner   38852 Dec  9 13:40 log.json
+-rw-r--r-- 1 runner runner 2848996 Dec  9 13:40 replay.zip
+++ date -u +%H:%M:%S
++ echo '=== H1 preview 13:40:05 ==='
+=== H1 preview 13:40:05 ===
++ env -u VK_ICD_FILENAMES DISPLAY=:1 MESA_GL_VERSION_OVERRIDE=4.6 timeout 400 python3 engine/tools/scene.py run engine/plans/build.export.json --preview
++ echo prev_rc=0
+prev_rc=0
++ tail -25 /tmp/prev.log
+game: starting ...
+game: ready after 12 s
+== build (build.export.json)
+  build: exporting
+  build: done
+  preview probe: /home/runner/work/apk-emulator-test/apk-emulator-test/scene/engine/out/build/preview/probe_sheet.jpg  (frames at 0.0, 0.1, 0.2, 0.3, 0.3, 0.4, 0.5, 0.6 s)
+  preview wide: /home/runner/work/apk-emulator-test/apk-emulator-test/scene/engine/out/build/preview/wide_sheet.jpg  (frames at 0.3, 0.9, 1.6, 2.2, 2.8, 3.4, 4.1, 4.7 s)
+  preview top_down: /home/runner/work/apk-emulator-test/apk-emulator-test/scene/engine/out/build/preview/top_down_sheet.jpg  (frames at 0.5, 1.4, 2.2, 3.1, 4.0, 5.0, 5.9, 6.8 s)
+  preview orbit: /home/runner/work/apk-emulator-test/apk-emulator-test/scene/engine/out/build/preview/orbit_sheet.jpg  (frames at 0.9, 2.8, 4.7, 6.6, 8.4, 10.3, 12.2, 14.1 s)
+  preview golem_close: /home/runner/work/apk-emulator-test/apk-emulator-test/scene/engine/out/build/preview/golem_close_sheet.jpg  (frames at 0.2, 0.7, 1.1, 1.5, 2.0, 2.4, 2.8, 3.3 s)
+  preview pov: /home/runner/work/apk-emulator-test/apk-emulator-test/scene/engine/out/build/preview/pov_sheet.jpg  (frames at 0.5, 1.4, 2.3, 3.3, 4.2, 5.2, 6.1, 7.0 s)
+  look at every sheet: subject in frame, nothing blocking the view (trees, walls, the player's back), props where they should be. Fix cameras in out/<name>/cameras.json and --preview again; real export only once they're right.
+game: stopped
++ GL=/home/runner/work/apk-emulator-test/apk-emulator-test/scene/engine/run/scene-engine/game.log
++ grep -cE 'Failed to create backend|matching GLX visual' /home/runner/work/apk-emulator-test/apk-emulator-test/scene/engine/run/scene-engine/game.log
+2
++ tail -20 /home/runner/work/apk-emulator-test/apk-emulator-test/scene/engine/run/scene-engine/game.log
+	at knot//com.mojang.blaze3d.audio.Library.init(Library.java:149)
+	at knot//net.minecraft.client.sounds.SoundEngine.loadLibrary(SoundEngine.java:121)
+	at knot//net.minecraft.client.sounds.SoundEngine.reload(SoundEngine.java:110)
+	at knot//net.minecraft.client.sounds.SoundEngine.tick(SoundEngine.java:245)
+	at knot//net.minecraft.client.sounds.SoundManager.tick(SoundManager.java:273)
+	at knot//net.minecraft.client.Minecraft.tick(Minecraft.java:1934)
+	at knot//net.minecraft.client.Minecraft.runTick(Minecraft.java:1255)
+	at knot//net.minecraft.client.Minecraft.run(Minecraft.java:967)
+	at knot//net.minecraft.client.main.Main.main(Main.java:292)
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:517)
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72)
+	at net.fabricmc.loader.impl.launch.knot.KnotClient.main(KnotClient.java:23)
+	at net.fabricmc.devlaunchinjector.Main.main(Main.java:86)
+[13:41:21] [Render thread/INFO] (SceneEngine) SceneEngine: inbox: QUIT found, closing the game
+[13:41:22] [Render thread/INFO] (Minecraft) Stopping!
+
+[Incubating] Problems report is available at: file:///home/runner/work/apk-emulator-test/apk-emulator-test/scene/engine/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 1m 16s
+6 actionable tasks: 2 executed, 4 up-to-date
++ cp /home/runner/work/apk-emulator-test/apk-emulator-test/scene/engine/run/scene-engine/game.log /tmp/cmd/files/diag/game1.log
++ cp /tmp/prev.log /tmp/cmd/files/diag/prev.log
++ ls -la engine/out/build/preview
++ head -20
+total 2976
+drwxr-xr-x 2 runner runner    4096 Dec  9 13:41 .
+drwxr-xr-x 3 runner runner    4096 Dec  9 13:41 ..
+-rw-r--r-- 1 runner runner   48226 Dec  9 13:41 golem_close.mp4
+-rw-r--r-- 1 runner runner   49140 Dec  9 13:41 golem_close_sheet.jpg
+-rw-r--r-- 1 runner runner 1784539 Dec  9 13:41 orbit.mp4
+-rw-r--r-- 1 runner runner   45602 Dec  9 13:41 orbit_sheet.jpg
+-rw-r--r-- 1 runner runner  166962 Dec  9 13:41 pov.mp4
+-rw-r--r-- 1 runner runner   43095 Dec  9 13:41 pov_sheet.jpg
+-rw-r--r-- 1 runner runner   17229 Dec  9 13:40 probe.mp4
+-rw-r--r-- 1 runner runner   37410 Dec  9 13:41 probe_sheet.jpg
+-rw-r--r-- 1 runner runner  717948 Dec  9 13:40 top_down.mp4
+-rw-r--r-- 1 runner runner   47779 Dec  9 13:41 top_down_sheet.jpg
+-rw-r--r-- 1 runner runner   22027 Dec  9 13:40 wide.mp4
+-rw-r--r-- 1 runner runner   33270 Dec  9 13:41 wide_sheet.jpg
++ cp -r engine/out/build/preview /tmp/cmd/files/preview
++ timeout 60 env -u VK_ICD_FILENAMES DISPLAY=:1 python3 engine/tools/scene.py stop
++ sleep 3
+++ date -u +%H:%M:%S
++ echo '=== H1 PUSH 13:41:26 ==='
+=== H1 PUSH 13:41:26 ===
++ push_now
++ PUSHN=1
++ OB=/tmp/outbox
++ mkdir -p /tmp/outbox
++ cd /tmp/outbox
++ '[' -d .git ']'
++ git init -q .
++ git config user.email runner@local
++ git config user.name runner
++ rm -rf out
++ mkdir -p out/1796823427
++ sed -E 's#x-access-token:REDACTED@]+@#x-access-token:REDACTED@#g' /tmp/cmd/out.txt
