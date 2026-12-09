@@ -63,16 +63,20 @@ jobs:
               START=$(date +%s)
               if (cd /tmp/cmd && timeout 3300 bash cmd.sh) > /tmp/cmd/out.txt 2>&1; then RC=0; else RC=$?; fi
               echo "=== rc=$RC dur=$(( $(date +%s) - START ))s ==="
-              git checkout -q wither-out 2>/dev/null || git checkout -q -b wither-out
+              OB=/tmp/outbox; mkdir -p "$OB"; cd "$OB"
+              git init -q . 2>/dev/null; git config user.email runner@local; git config user.name runner
               rm -rf "out/$ID"; mkdir -p "out/$ID"
               cp /tmp/cmd/out.txt "out/$ID/out.txt"
               cp -r /tmp/cmd/files "out/$ID/files" 2>/dev/null || true
               echo "$ID" > done.id
-              git add -A
-              git commit -q -m "out $ID rc=$RC" || true
-              git push "https://x-access-token:${PAT}@github.com/${GITHUB_REPOSITORY}" wither-out 2>&1 | tail -3
-              if [ "${PIPESTATUS[0]}" = "0" ]; then LAST="$ID"; else echo PUSH-FAILED-will-retry; fi
-              git checkout -q - 2>/dev/null || true
+              git add -A; git commit -q -m "out $ID rc=$RC" || true
+              PUSHURL="https://x-access-token:${PAT}@github.com/${GITHUB_REPOSITORY}"
+              for t in 1 2 3; do
+                git push -f "$PUSHURL" HEAD:refs/heads/wither-out 2>&1 | tail -5
+                if [ "${PIPESTATUS[0]}" = "0" ]; then echo PUSH-OK; break; else echo "PUSH-FAILED-$t"; sleep 15; fi
+              done
+              cd - > /dev/null
+              LAST="$ID"
               [ -f /tmp/cmd/STOP ] && break
             fi
             sleep 30
