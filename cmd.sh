@@ -29,7 +29,7 @@ sed -i 's/\.withSuppressedOutput()//' engine/src/main/java/dev/sceneengine/Direc
 sed -i 's/"wide": ("Actor",/"wide": ("iLondAgent",/' engine/tools/scene.py
 mkdir -p engine/plans/skins && cp /tmp/cmd/payload/notch.png engine/plans/skins/
 cp /tmp/cmd/payload/probe2.export.json /tmp/cmd/payload/build.export.json /tmp/cmd/payload/farm.export.json /tmp/cmd/payload/farm2.export.json engine/plans/
-mkdir -p /tmp/cmd/files/vid /tmp/cmd/files/frames
+mkdir -p /tmp/cmd/files/vid /tmp/cmd/files/frames /tmp/cmd/files/replays
 push_now () {
   OB=/tmp/outbox; mkdir -p "$OB"
   cd "$OB"; git init -q . 2>/dev/null; git config user.email runner@local; git config user.name runner
@@ -58,22 +58,23 @@ enc () {
   cp engine/out/$plan/cameras_used.json /tmp/cmd/files/${plan}-cameras_used.json 2>/dev/null
 }
 echo "=== P1 START $(date -u +%H:%M:%S) probe2+build export (fixed cameras) ==="
-env -u VK_ICD_FILENAMES DISPLAY=:1 MESA_GL_VERSION_OVERRIDE=4.6 timeout 1500 python3 engine/tools/scene.py run engine/plans/probe2.export.json engine/plans/build.export.json --export 2>&1 | grep -vE "^    t=" | tail -30
+env -u VK_ICD_FILENAMES DISPLAY=:1 MESA_GL_VERSION_OVERRIDE=4.6 timeout 900 python3 engine/tools/scene.py run engine/plans/probe2.export.json engine/plans/build.export.json --export 2>&1 | grep -vE "^    t=" | tail -25
 echo "=== P1 END $(date -u +%H:%M:%S) ==="
-ls -la engine/out/probe2/ engine/out/build/ 2>/dev/null | head -30
+ls -la engine/out/probe2/ engine/out/build/ 2>/dev/null | head -25
 ffmpeg -v error -y -ss 0.3 -i engine/out/probe2/probe.mp4 -frames:v 1 /tmp/cmd/files/frames/probe2_frame.png 2>&1 | tail -2
 cp engine/run/scene-engine/game.log /tmp/cmd/files/game-p1.log 2>/dev/null
-grep -iE "exception|error|flashback|export" /tmp/cmd/files/game-p1.log 2>/dev/null | tail -15
-enc build
-enc probe2
+grep -iE "exception|error|flashback" /tmp/cmd/files/game-p1.log 2>/dev/null | tail -10
+enc build; enc probe2
 du -sh /tmp/cmd/files
 echo "=== P1 PUSH $(date -u +%H:%M:%S) ==="
 push_now
-echo "=== P2 START $(date -u +%H:%M:%S) farm2+farm export ==="
-env -u VK_ICD_FILENAMES DISPLAY=:1 MESA_GL_VERSION_OVERRIDE=4.6 timeout 1800 python3 engine/tools/scene.py run engine/plans/farm2.export.json engine/plans/farm.export.json --export 2>&1 | grep -vE "^    t=" | tail -30
+echo "=== P2 START $(date -u +%H:%M:%S) farm take1 export ==="
+env -u VK_ICD_FILENAMES DISPLAY=:1 MESA_GL_VERSION_OVERRIDE=4.6 timeout 900 python3 engine/tools/scene.py run engine/plans/farm.export.json --export 2>&1 | grep -vE "^    t=" | tail -20
 echo "=== P2 END $(date -u +%H:%M:%S) ==="
-cp engine/run/scene-engine/game.log /tmp/cmd/files/game-p2.log 2>/dev/null
-enc farm2
 enc farm
-du -sh /tmp/cmd/files; ls -la /tmp/cmd/files/frames
+for p in build farm farm2; do cp engine/out/$p/replay.zip /tmp/cmd/files/replays/${p}_replay.zip 2>/dev/null; done
+for p in build farm farm2; do cp engine/out/$p/log.json /tmp/cmd/files/replays/${p}_log.json 2>/dev/null; done
+du -sh /tmp/cmd/files; ls -la /tmp/cmd/files/frames /tmp/cmd/files/replays 2>/dev/null
+echo "=== P2 PUSH $(date -u +%H:%M:%S) ==="
+push_now
 echo "=== ALL DONE $(date -u +%H:%M:%S) ==="
