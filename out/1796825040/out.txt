@@ -91,7 +91,7 @@ ATK-SAMPLE [{'t': 2061, 'rec': 2104, 'name': 'atk2060.miss', 'why': 'nothing in 
 + git config user.name runner
 + rm -rf out
 + mkdir -p out/1796825040
-+ sed -E 's#x-access-token:REDACTED@]+@#x-access-token:REDACTED@#g' /tmp/cmd/out.txt
++ sed -E 's#x-access-token:[^@]+@#x-access-token:REDACTED@#g' /tmp/cmd/out.txt
 + cp -r /tmp/cmd/files out/1796825040/files
 + echo 1796825040
 + git add -A
@@ -288,4 +288,28 @@ drwxr-xr-x 6 runner runner    4096 Dec  9 14:13 ..
 + git config user.name runner
 + rm -rf out
 + mkdir -p out/1796825040
-+ sed -E 's#x-access-token:REDACTED@]+@#x-access-token:REDACTED@#g' /tmp/cmd/out.txt
++ sed -E 's#x-access-token:[^@]+@#x-access-token:REDACTED@#g' /tmp/cmd/out.txt
++ cp -r /tmp/cmd/files out/1796825040/files
++ echo 1796825040
++ git add -A
++ git commit -q -m 'res 1796825040 2'
+++ du -sh /tmp/outbox
+++ cut -f1
++ echo 'PUSH-SIZE 36M'
+PUSH-SIZE 36M
++ set +x
+PUSH-RC=0
+remote: 
+remote: Create a pull request for 'wither-res-1796825040-2-16366' on GitHub by visiting:        
+remote:      https://github.com/iLondBlocks-t/apk-emulator-test/pull/new/wither-res-1796825040-2-16366        
+remote: 
+To https://github.com/iLondBlocks-t/apk-emulator-test
+ * [new branch]      HEAD -> wither-res-1796825040-2-16366
+1e11ee857e4424b4b1b2d665a7fa60a746f6b34b	refs/heads/wither-res-1796825040-2-16366
+PUSH2-RC=0
+To https://github.com/iLondBlocks-t/apk-emulator-test
+ + 185e1ac...1e11ee8 HEAD -> wither-out (forced update)
++ cd /home/runner/work/apk-emulator-test/apk-emulator-test/scene
+++ date -u +%H:%M:%S
++ echo '=== ALL DONE 14:13:30 ==='
+=== ALL DONE 14:13:30 ===
