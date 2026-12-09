@@ -77,7 +77,7 @@ curl -fsSL -o "$HOME/.minecraft/mods/replaymod-1.21.4-2.6.23.jar" 'https://cdn.m
 curl -fsSL -o "$HOME/.minecraft/shaderpacks/ComplementaryReimagined_r5.10.1.zip" 'https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip'
 curl -fsSL -o "$HOME/.minecraft/shaderpacks/ComplementaryUnbound_r5.10.1.zip" 'https://cdn.modrinth.com/data/R6NEzAwj/versions/6R8q1g3h/ComplementaryUnbound_r5.10.1.zip'
 curl -fsSL -o "$HOME/.minecraft/shaderpacks/photon_v1.4.zip" 'https://cdn.modrinth.com/data/lLqFfGNs/versions/BnGklH5y/photon_v1.4.zip'
-curl -fsSL -o "$HOME/.minecraft/shaderpacks/Sildur%27s Vibrant Shaders v2.02 Extreme.zip" 'https://cdn.modrinth.com/data/z8EjLYqN/versions/J4RlzpKF/Sildur%27s%20Vibrant%20Shaders%20v2.02%20Extreme.zip'
+curl -fsSL -o "$HOME/.minecraft/shaderpacks/Sildurs Vibrant v2.02 Extreme.zip" 'https://cdn.modrinth.com/data/z8EjLYqN/versions/J4RlzpKF/Sildur%27s%20Vibrant%20Shaders%20v2.02%20Extreme.zip'
 curl -fsSL -o "$HOME/.minecraft/shaderpacks/rethinking-voxels_r0.1-beta9.zip" 'https://cdn.modrinth.com/data/kmwfVOoi/versions/cpD4esk9/rethinking-voxels_r0.1-beta9.zip'
 curl -fsSL -o "$HOME/.minecraft/shaderpacks/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip" 'https://cdn.modrinth.com/data/ZvMtQlho/versions/kC2Y8q1P/Bliss_v2.1.2_%28Chocapic13_Shaders_edit%29.zip'
 curl -fsSL -o "$HOME/.minecraft/shaderpacks/Solas Shader V3.9.zip" 'https://cdn.modrinth.com/data/EpQFjzrQ/versions/IsqhVpb8/Solas%20Shader%20V3.9.zip'
