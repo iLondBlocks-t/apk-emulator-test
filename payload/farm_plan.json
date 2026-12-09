@@ -30,6 +30,8 @@
   "model": "wide"
  },
  "setup": [
+  "gamerule spawn_mobs true",
+  "gamerule spawn_monsters true",
   "fill -367 64 273 -338 76 302 air",
   "fill -367 63 273 -338 63 302 minecraft:nether_bricks",
   "setblock -353 63 287 minecraft:chest",

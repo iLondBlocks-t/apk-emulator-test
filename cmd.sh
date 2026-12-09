@@ -29,7 +29,7 @@ sed -i 's/\.withSuppressedOutput()//' engine/src/main/java/dev/sceneengine/Direc
 sed -i 's/"wide": ("Actor",/"wide": ("iLondAgent",/' engine/tools/scene.py
 mkdir -p engine/plans/skins && cp /tmp/cmd/payload/notch.png engine/plans/skins/
 cp /tmp/cmd/payload/farm_plan.json /tmp/cmd/payload/build_plan.json engine/plans/
-env -u VK_ICD_FILENAMES DISPLAY=:1 MESA_GL_VERSION_OVERRIDE=4.6 timeout 2700 python3 engine/tools/scene.py run engine/plans/build_plan.json engine/plans/farm_plan.json --record 2>&1 | tail -40
+env -u VK_ICD_FILENAMES DISPLAY=:1 MESA_GL_VERSION_OVERRIDE=4.6 timeout 2700 python3 engine/tools/scene.py run engine/plans/farm_plan.json --record 2>&1 | tail -40
 mkdir -p /tmp/cmd/files
 cp engine/run/scene-engine/game.log /tmp/cmd/files/farm-game.log 2>/dev/null
 for f in $(find engine -name "log.json" 2>/dev/null | head -6); do cp "$f" "/tmp/cmd/files/$(basename $(dirname $f))-log.json" 2>/dev/null; done
