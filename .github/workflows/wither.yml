@@ -39,6 +39,7 @@ jobs:
       - name: Control loop (poll wither-cmd branch)
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PAT: ${{ secrets.WITHER_PAT }}
         working-directory: scene
         run: |
           set -x
@@ -69,7 +70,8 @@ jobs:
               echo "$ID" > done.id
               git add -A
               git commit -q -m "out $ID rc=$RC" || true
-              if git push "$REPO_URL" wither-out 2>&1 | tail -3; then LAST="$ID"; else echo PUSH-FAILED-will-retry; fi
+              git push "https://x-access-token:${PAT}@github.com/${GITHUB_REPOSITORY}" wither-out 2>&1 | tail -3
+              if [ "${PIPESTATUS[0]}" = "0" ]; then LAST="$ID"; else echo PUSH-FAILED-will-retry; fi
               git checkout -q - 2>/dev/null || true
               [ -f /tmp/cmd/STOP ] && break
             fi
