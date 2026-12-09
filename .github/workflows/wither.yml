@@ -30,7 +30,7 @@ jobs:
       - name: Prewarm game (download MC, build mod, boot to title)
         working-directory: scene
         run: |
-          xvfb-run -a -s "-screen 0 1280x720x24" timeout 3300 python3 engine/tools/scene.py start > /tmp/prewarm.log 2>&1
+          xvfb-run -a -s "-screen 0 1280x720x24" timeout 3300 python3 engine/tools/scene.py start > /tmp/prewarm.log 2>&1 || true
           echo "start exit: $?"
           tail -20 /tmp/prewarm.log
           xvfb-run -a -s "-screen 0 1280x720x24" python3 engine/tools/scene.py status || true
