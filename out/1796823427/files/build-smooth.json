@@ -1,0 +1,86 @@
+[
+ {
+  "video": "/home/runner/work/apk-emulator-test/apk-emulator-test/scene/engine/out/build/probe.mp4",
+  "fps": 30.0,
+  "frames": 19,
+  "frozen_share": 0.0,
+  "frozen_s": [],
+  "backward_s": [],
+  "lurch_s": [],
+  "lurch_size": [],
+  "skipped": 0,
+  "verdict": "OK"
+ },
+ {
+  "video": "/home/runner/work/apk-emulator-test/apk-emulator-test/scene/engine/out/build/wide.mp4",
+  "fps": 30.0,
+  "frames": 151,
+  "frozen_share": 0.0,
+  "frozen_s": [],
+  "backward_s": [],
+  "lurch_s": [],
+  "lurch_size": [],
+  "skipped": 0,
+  "verdict": "OK"
+ },
+ {
+  "video": "/home/runner/work/apk-emulator-test/apk-emulator-test/scene/engine/out/build/top_down.mp4",
+  "fps": 30.0,
+  "frames": 215,
+  "frozen_share": 0.0,
+  "frozen_s": [],
+  "backward_s": [],
+  "lurch_s": [
+   5.27,
+   6.4
+  ],
+  "lurch_size": [
+   1.0,
+   0.7
+  ],
+  "skipped": 0,
+  "verdict": "FAIL"
+ },
+ {
+  "video": "/home/runner/work/apk-emulator-test/apk-emulator-test/scene/engine/out/build/orbit.mp4",
+  "fps": 30.0,
+  "frames": 449,
+  "frozen_share": 0.0,
+  "frozen_s": [],
+  "backward_s": [],
+  "lurch_s": [
+   4.43,
+   13.03
+  ],
+  "lurch_size": [
+   1.7,
+   1.8
+  ],
+  "skipped": 0,
+  "verdict": "FAIL"
+ },
+ {
+  "video": "/home/runner/work/apk-emulator-test/apk-emulator-test/scene/engine/out/build/golem_close.mp4",
+  "fps": 30.0,
+  "frames": 106,
+  "frozen_share": 0.0,
+  "frozen_s": [],
+  "backward_s": [],
+  "lurch_s": [],
+  "lurch_size": [],
+  "skipped": 0,
+  "verdict": "OK"
+ },
+ {
+  "video": "/home/runner/work/apk-emulator-test/apk-emulator-test/scene/engine/out/build/pov.mp4",
+  "fps": 30.0,
+  "frames": 224,
+  "frozen_share": 0.0,
+  "frozen_s": [],
+  "backward_s": [],
+  "lurch_s": [],
+  "lurch_size": [],
+  "skipped": 0,
+  "verdict": "OK"
+ }
+]

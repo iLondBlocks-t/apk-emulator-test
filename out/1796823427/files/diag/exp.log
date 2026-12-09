@@ -1,0 +1,23 @@
+game: starting ...
+game: ready after 10 s
+== build (build.export.json)
+  build: exporting
+  build: done
+  smooth: OK   probe.mp4: 0% frozen, 0 backward, 0 lurch
+  smooth: OK   wide.mp4: 0% frozen, 0 backward, 0 lurch
+  smooth: FAIL top_down.mp4: 0% frozen, 0 backward, 2 lurch (5.27s, 6.4s)
+  smooth: FAIL orbit.mp4: 0% frozen, 0 backward, 2 lurch (4.43s, 13.03s)
+  smooth: OK   golem_close.mp4: 0% frozen, 0 backward, 0 lurch
+  smooth: OK   pov.mp4: 0% frozen, 0 backward, 0 lurch
+  smooth: FAIL above = jumpy or laggy motion a viewer will see. Fix it before editing (camera keys too far apart or uneven, a prop or entity jumping), then --export again.
+    t=0 start
+    t=0 rate
+    t=10 step_in
+    t=60 walk
+    t=150 walk
+    t=160 rate
+    t=301 walk
+    t=430 walk
+    t=620 end
+  done: /home/runner/work/apk-emulator-test/apk-emulator-test/scene/engine/out/build  videos: golem_close.mp4, orbit.mp4, pov.mp4, probe.mp4, top_down.mp4, wide.mp4
+game: stopped
