@@ -1,5 +1,7 @@
-{"name":"probe1","length":20,"warmup":40,
+{"name":"probeA","length":25,"warmup":40,
  "stage":{"type":"natural","seed":"iLondAgent","dimension":"nether","at":[0,70,0],"structures":true,"level":false},
  "setup":["say PROBE-SEED-iLondAgent",
   "execute in minecraft:the_nether positioned 0 70 0 run locate structure minecraft:fortress",
+  "execute in minecraft:the_nether positioned 1600 70 1600 run locate structure minecraft:fortress",
+  "execute in minecraft:the_nether positioned -1600 70 1600 run locate structure minecraft:fortress",
   "execute in minecraft:the_nether positioned 0 70 0 run locate biome minecraft:soul_sand_valley"]}
