@@ -60,8 +60,7 @@ jobs:
                 git show "FETCH_HEAD:$f" > "/tmp/cmd/$f" 2>/dev/null
               done
               START=$(date +%s)
-              (cd /tmp/cmd && timeout 3300 bash cmd.sh) > /tmp/cmd/out.txt 2>&1
-              RC=$?
+              if (cd /tmp/cmd && timeout 3300 bash cmd.sh) > /tmp/cmd/out.txt 2>&1; then RC=0; else RC=$?; fi
               echo "=== rc=$RC dur=$(( $(date +%s) - START ))s ==="
               git checkout -q wither-out 2>/dev/null || git checkout -q -b wither-out
               rm -rf "out/$ID"; mkdir -p "out/$ID"
