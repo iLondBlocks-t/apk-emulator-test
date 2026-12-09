@@ -1,0 +1,67 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "words": "words_v2.json",
+ "lines": "vo_lines.txt",
+ "vo": "vo_v2_trim.mp3",
+ "vo_offset": 0.25,
+ "music": "music_bed.mp3",
+ "music_gain": 0.09,
+ "ass": "subtitles_ar_v2.ass",
+ "tail": 0.8,
+ "crf": 20,
+ "preset": "veryfast",
+ "map": {
+  "1": {
+   "src": "vid/build_wide.mp4",
+   "start": 0.0
+  },
+  "2": {
+   "src": "vid/build_orbit.mp4",
+   "start": 0.0
+  },
+  "3": {
+   "src": "vid/build_top_down.mp4",
+   "start": 0.5
+  },
+  "4": {
+   "src": "vid/build_top_down.mp4",
+   "start": 2.5
+  },
+  "5": {
+   "src": "vid/farm4_golem_bait.mp4",
+   "start": 0.5
+  },
+  "6": {
+   "src": "vid/build_wide.mp4",
+   "start": 1.0
+  },
+  "7": {
+   "src": "vid/farm4_pen_two.mp4",
+   "start": 0.5
+  },
+  "8": {
+   "src": "vid/farm4_pen_wide.mp4",
+   "start": 1.0
+  },
+  "9": {
+   "src": "vid/farm4_pen_close.mp4",
+   "start": 0.5
+  },
+  "10": {
+   "src": "vid/farm4_pen_close.mp4",
+   "start": 4.0
+  },
+  "11": {
+   "src": "vid/build_orbit.mp4",
+   "start": 5.0
+  },
+  "12": {
+   "src": "vid/build_orbit.mp4",
+   "start": 11.0
+  }
+ },
+ "out": "FINAL_v2.mp4",
+ "grade": "eq=brightness=0.08:contrast=1.06:saturation=1.15"
+}

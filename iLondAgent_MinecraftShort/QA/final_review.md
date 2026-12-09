@@ -22,3 +22,11 @@
 - [x] shader limitation documented instead of faked
 - [ ] shaders in the picture (not possible on this runner)
 - [ ] the character visible on screen (no usable shot of iLondAgent in this cut)
+
+## v2 review (2026-12-09)
+- Voice is ElevenLabs, male, Arabic, as asked. Read is brisk (app max speed plus 1.24x tempo).
+- Captions are Rooyin Free, an OFL-1.1 Arabic pixel font; shaping and RTL checked on real frames.
+- Footage is identical to v1; only the timing follows the new narration.
+- Open caveat: the audio is a re-encode of the playback stream, not the original ElevenLabs
+  file. Fixing that needs an ElevenLabs API key.
+- Open caveat: the voice was never heard by the editor; it was checked by transcribing it back.
