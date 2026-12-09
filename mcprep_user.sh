@@ -11,10 +11,9 @@ curl -sL -o "$HOME/.minecraft/mods/iris.jar" 'https://cdn.modrinth.com/data/YL57
 curl -sL -o "$HOME/.minecraft/mods/fabric-api.jar" 'https://cdn.modrinth.com/data/P7dR8mSH/versions/p96k10UR/fabric-api-0.119.4%2B1.21.4.jar'
 curl -sL -o "$HOME/.minecraft/shaderpacks/BSL_v10.1.9.zip" https://cdn.modrinth.com/data/Q1vvjJYV/versions/UOovZBcu/BSL_v10.1.9.zip
 # --- FPS / performance mods, Fabric 1.21.4, all resolved from Modrinth ----------
-# 35 performance mods plus the config libraries they require. Sodium, Iris and
-# Fabric API are installed above. Every URL below was resolved against the
-# Modrinth API for game version 1.21.4 and loader fabric, and checked with a
-# HEAD request before being written here.
+# 35 performance mods plus the config libraries they need and the options
+# companion Sodium Options API requires. Sodium, Iris and Fabric API are above.
+# Every URL was resolved against the Modrinth API for 1.21.4 + fabric and HEAD-checked.
 curl -fsSL -o "$HOME/.minecraft/mods/lithium-fabric-0.15.3+mc1.21.4.jar" 'https://cdn.modrinth.com/data/gvQqBUqZ/versions/u8pHPXJl/lithium-fabric-0.15.3%2Bmc1.21.4.jar'
 curl -fsSL -o "$HOME/.minecraft/mods/ferritecore-7.1.3-fabric.jar" 'https://cdn.modrinth.com/data/uXXizFIs/versions/7KqeXPRS/ferritecore-7.1.3-fabric.jar'
 curl -fsSL -o "$HOME/.minecraft/mods/krypton-0.2.8.jar" 'https://cdn.modrinth.com/data/fQEb0iXm/versions/Acz3ttTp/krypton-0.2.8.jar'
@@ -56,6 +55,7 @@ curl -fsSL -o "$HOME/.minecraft/mods/fzzy_config-0.7.7+1.21.3.jar" 'https://cdn.
 curl -fsSL -o "$HOME/.minecraft/mods/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar" 'https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar'
 curl -fsSL -o "$HOME/.minecraft/mods/Almanac-1.21.3-4-fabric-1.5.0.jar" 'https://cdn.modrinth.com/data/Gi02250Z/versions/37UVvafP/Almanac-1.21.3-4-fabric-1.5.0.jar'
 curl -fsSL -o "$HOME/.minecraft/mods/ForgeConfigAPIPort-v21.4.3-1.21.4-Fabric.jar" 'https://cdn.modrinth.com/data/ohNO6lps/versions/SSKF75hc/ForgeConfigAPIPort-v21.4.3-1.21.4-Fabric.jar'
+curl -fsSL -o "$HOME/.minecraft/mods/reeses-sodium-options-fabric-1.8.3+mc1.21.4.jar" 'https://cdn.modrinth.com/data/Bh37bMuy/versions/KoUrx3jJ/reeses-sodium-options-fabric-1.8.3%2Bmc1.21.4.jar'
 
 # --- resolution control -------------------------------------------------------
 # ResolutionControl+ has no 1.21.4 build. ResolutionControl++ does, so it is the
