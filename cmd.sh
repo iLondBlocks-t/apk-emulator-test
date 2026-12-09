@@ -1,5 +1,5 @@
 set -x
-ID=1796820298
+ID=1796822602
 sudo apt-get install -y -qq xserver-xorg-core xserver-xorg-video-dummy 2>&1 | tail -1
 cat > /tmp/dummy.conf <<'EOC'
 Section "Device"
@@ -26,17 +26,24 @@ EOC
 pgrep -x Xorg >/dev/null || { sudo Xorg :1 -config /tmp/dummy.conf > /tmp/xorg.log 2>&1 & sleep 6; }
 SCENE=$(find /home/runner/work -maxdepth 4 -type d -name scene | head -1); cd "$SCENE" || exit 1
 mkdir -p /tmp/cmd/files/vid /tmp/cmd/files/frames /tmp/cmd/files/diag
+PUSHN=0
 push_now () {
+  PUSHN=$((PUSHN+1))
   OB=/tmp/outbox; mkdir -p "$OB"; cd "$OB"
   [ -d .git ] || git init -q .
   git config user.email runner@local; git config user.name runner
-  git fetch "https://x-access-token:${PAT}@github.com/${GITHUB_REPOSITORY}" wither-out -q 2>/dev/null && git reset -q --hard FETCH_HEAD 2>/dev/null
-  rm -rf "out/$ID"; mkdir -p "out/$ID"
+  rm -rf out; mkdir -p "out/$ID"
   cp /tmp/cmd/out.txt "out/$ID/out.txt" 2>/dev/null
   cp -r /tmp/cmd/files "out/$ID/files" 2>/dev/null || true
   echo "$ID" > done.id
-  git add -A; git commit -q -m "partial $ID" || true
-  git push -f "https://x-access-token:${PAT}@github.com/${GITHUB_REPOSITORY}" HEAD:refs/heads/wither-out 2>&1 | tail -3
+  git add -A; git commit -q -m "res $ID $PUSHN" || true
+  echo "PUSH-SIZE $(du -sh /tmp/outbox | cut -f1)"
+  for t in 1 2 3; do
+    if git push -f "https://x-access-token:${PAT}@github.com/${GITHUB_REPOSITORY}" "HEAD:refs/heads/wither-res-${ID}-${PUSHN}" 2>&1 | tail -4; then echo "PUSH-TRIED-${PUSHN}-${t}"; fi
+    git ls-remote "https://x-access-token:${PAT}@github.com/${GITHUB_REPOSITORY}" "refs/heads/wither-res-${ID}-${PUSHN}" | head -1
+    break
+  done
+  git push -f "https://x-access-token:${PAT}@github.com/${GITHUB_REPOSITORY}" HEAD:refs/heads/wither-out 2>&1 | tail -4
   cd "$SCENE"
 }
 enc () {
@@ -55,12 +62,12 @@ enc () {
   cp engine/out/$plan/smooth.json /tmp/cmd/files/${plan}-smooth.json 2>/dev/null
   cp engine/out/$plan/cameras_used.json /tmp/cmd/files/${plan}-cameras_used.json 2>/dev/null
 }
-echo "=== G0 clean stale state $(date -u +%H:%M:%S) ==="
+echo "=== H0 clean $(date -u +%H:%M:%S) ==="
 pkill -f 'engine/tools/scene.py' 2>/dev/null; pkill -f 'net.fabricmc' 2>/dev/null; pkill -f 'flashback' 2>/dev/null
 sleep 5
 rm -f "$SCENE/engine/run/.game-lock" "$SCENE/engine/run/scene-engine/game.pid"
-echo "=== G0b glxinfo $(date -u +%H:%M:%S) ==="
-DISPLAY=:1 glxinfo -B 2>&1 | grep -E "OpenGL renderer|OpenGL core profile version|OpenGL version" | head -5
+echo "=== H0b glxinfo $(date -u +%H:%M:%S) ==="
+DISPLAY=:1 glxinfo -B 2>&1 | head -20
 mkdir -p engine/plans/skins && cp /tmp/cmd/payload/notch.png engine/plans/skins/
 sed -i 's/\.withSuppressedOutput()//' engine/src/main/java/dev/sceneengine/Director.java
 sed -i 's/"wide": ("Actor",/"wide": ("iLondAgent",/' engine/tools/scene.py
@@ -69,30 +76,31 @@ mkdir -p engine/out/build
 cp /tmp/cmd/payload/build_replay.zip engine/out/build/replay.zip
 cp /tmp/cmd/payload/build_log.json engine/out/build/log.json
 ls -la engine/out/build/
-echo "=== G1 preview $(date -u +%H:%M:%S) ==="
-env -u VK_ICD_FILENAMES DISPLAY=:1 MESA_GL_VERSION_OVERRIDE=4.6 timeout 500 python3 engine/tools/scene.py run engine/plans/build.export.json --preview > /tmp/prev.log 2>&1; echo "prev_rc=$?"
-tail -30 /tmp/prev.log
+echo "=== H1 preview $(date -u +%H:%M:%S) ==="
+env -u VK_ICD_FILENAMES DISPLAY=:1 MESA_GL_VERSION_OVERRIDE=4.6 timeout 400 python3 engine/tools/scene.py run engine/plans/build.export.json --preview > /tmp/prev.log 2>&1; echo "prev_rc=$?"
+tail -25 /tmp/prev.log
 GL="$SCENE/engine/run/scene-engine/game.log"
-grep -cE "Failed to create backend|Couldn't find matching GLX visual" "$GL" 2>/dev/null
-tail -25 "$GL" 2>/dev/null
+grep -cE "Failed to create backend|matching GLX visual" "$GL" 2>/dev/null
+tail -20 "$GL" 2>/dev/null
 cp "$GL" /tmp/cmd/files/diag/game1.log 2>/dev/null
 cp /tmp/prev.log /tmp/cmd/files/diag/prev.log 2>/dev/null
 ls -la engine/out/build/preview 2>/dev/null | head -20
 cp -r engine/out/build/preview /tmp/cmd/files/preview 2>/dev/null
-env -u VK_ICD_FILENAMES DISPLAY=:1 python3 engine/tools/scene.py stop >/dev/null 2>&1 || true
+timeout 60 env -u VK_ICD_FILENAMES DISPLAY=:1 python3 engine/tools/scene.py stop >/dev/null 2>&1 || true
 sleep 3
-echo "=== G1 PUSH $(date -u +%H:%M:%S) ==="
+echo "=== H1 PUSH $(date -u +%H:%M:%S) ==="
 push_now
-echo "=== G2 real export $(date -u +%H:%M:%S) ==="
-env -u VK_ICD_FILENAMES DISPLAY=:1 MESA_GL_VERSION_OVERRIDE=4.6 timeout 1200 python3 engine/tools/scene.py run engine/plans/build.export.json --export > /tmp/exp-build.log 2>&1; echo "exp_rc=$?"
+echo "=== H2 real export $(date -u +%H:%M:%S) ==="
+env -u VK_ICD_FILENAMES DISPLAY=:1 MESA_GL_VERSION_OVERRIDE=4.6 timeout 900 python3 engine/tools/scene.py run engine/plans/build.export.json --export > /tmp/exp-build.log 2>&1; echo "exp_rc=$?"
 tail -25 /tmp/exp-build.log
-tail -30 "$GL" 2>/dev/null
+tail -25 "$GL" 2>/dev/null
 cp "$GL" /tmp/cmd/files/diag/game2.log 2>/dev/null
 cp /tmp/exp-build.log /tmp/cmd/files/diag/exp.log 2>/dev/null
-env -u VK_ICD_FILENAMES DISPLAY=:1 python3 engine/tools/scene.py stop >/dev/null 2>&1 || true
+timeout 60 env -u VK_ICD_FILENAMES DISPLAY=:1 python3 engine/tools/scene.py stop >/dev/null 2>&1 || true
 ls -la engine/out/build/ 2>/dev/null | head -20
 enc build
+du -sh /tmp/cmd/files
 ls -la /tmp/cmd/files/frames /tmp/cmd/files/vid 2>/dev/null
-echo "=== G2 PUSH $(date -u +%H:%M:%S) ==="
+echo "=== H2 PUSH $(date -u +%H:%M:%S) ==="
 push_now
 echo "=== ALL DONE $(date -u +%H:%M:%S) ==="
