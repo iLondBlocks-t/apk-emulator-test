@@ -1,5 +1,5 @@
 set -x
-ID=1796816039
+ID=1796818810
 sudo apt-get install -y -qq xserver-xorg-core xserver-xorg-video-dummy 2>&1 | tail -1
 cat > /tmp/dummy.conf <<'EOC'
 Section "Device"
@@ -25,11 +25,7 @@ EndSection
 EOC
 pgrep -x Xorg >/dev/null || { sudo Xorg :1 -config /tmp/dummy.conf > /tmp/xorg.log 2>&1 & sleep 6; }
 SCENE=$(find /home/runner/work -maxdepth 4 -type d -name scene | head -1); cd "$SCENE" || exit 1
-sed -i 's/\.withSuppressedOutput()//' engine/src/main/java/dev/sceneengine/Director.java
-sed -i 's/"wide": ("Actor",/"wide": ("iLondAgent",/' engine/tools/scene.py
-mkdir -p engine/plans/skins && cp /tmp/cmd/payload/notch.png engine/plans/skins/
-cp /tmp/cmd/payload/build_plan.json /tmp/cmd/payload/farm_plan3.json /tmp/cmd/payload/build.export.json /tmp/cmd/payload/farm3.export.json engine/plans/
-mkdir -p /tmp/cmd/files/vid /tmp/cmd/files/frames /tmp/cmd/files/replays
+mkdir -p /tmp/cmd/files/vid /tmp/cmd/files/frames /tmp/cmd/files/diag
 push_now () {
   OB=/tmp/outbox; mkdir -p "$OB"
   cd "$OB"; git init -q . 2>/dev/null; git config user.email runner@local; git config user.name runner
@@ -57,43 +53,48 @@ enc () {
   cp engine/out/$plan/smooth.json /tmp/cmd/files/${plan}-smooth.json 2>/dev/null
   cp engine/out/$plan/cameras_used.json /tmp/cmd/files/${plan}-cameras_used.json 2>/dev/null
 }
-echo "=== R0 START $(date -u +%H:%M:%S) restore build replay from the results branch ==="
+echo "=== C0 clean stale state $(date -u +%H:%M:%S) ==="
+pkill -f 'engine/tools/scene.py' 2>/dev/null; pkill -f 'net.fabricmc' 2>/dev/null; pkill -f 'flashback' 2>/dev/null
+sleep 5
+find "$SCENE/engine/run" -maxdepth 1 -name '.game-lock' -print -delete 2>/dev/null
+find "$SCENE/engine/run" -maxdepth 2 -name 'game.pid' -print 2>/dev/null
+cat "$SCENE/engine/run/scene-engine/game.pid" 2>/dev/null
+rm -f "$SCENE/engine/run/scene-engine/game.pid"
+mkdir -p engine/plans/skins && cp /tmp/cmd/payload/notch.png engine/plans/skins/
+sed -i 's/\.withSuppressedOutput()//' engine/src/main/java/dev/sceneengine/Director.java
+sed -i 's/"wide": ("Actor",/"wide": ("iLondAgent",/' engine/tools/scene.py
+cp /tmp/cmd/payload/build.export.json engine/plans/
 mkdir -p engine/out/build
 cp /tmp/cmd/payload/build_replay.zip engine/out/build/replay.zip
 cp /tmp/cmd/payload/build_log.json engine/out/build/log.json
 ls -la engine/out/build/
-echo "=== R1 export build $(date -u +%H:%M:%S) ==="
-timeout 900 python3 engine/tools/scene.py run engine/plans/build.export.json --export > /tmp/exp-build.log 2>&1; echo "rc=$?"
-tail -18 /tmp/exp-build.log
-python3 engine/tools/scene.py stop > /dev/null 2>&1 || true
-ls -la engine/out/build/ | head -20
+echo "=== C0b doctor $(date -u +%H:%M:%S) ==="
+timeout 240 python3 engine/tools/scene.py doctor > /tmp/doctor.log 2>&1; echo "doctor_rc=$?"
+tail -30 /tmp/doctor.log
+cp /tmp/doctor.log /tmp/cmd/files/diag/doctor.log 2>/dev/null
+echo "=== C1 preview $(date -u +%H:%M:%S) ==="
+timeout 700 python3 engine/tools/scene.py run engine/plans/build.export.json --preview > /tmp/prev.log 2>&1; echo "prev_rc=$?"
+tail -40 /tmp/prev.log
+GL="$SCENE/engine/run/scene-engine/game.log"; echo "GAMELOG=$GL"; ls -la "$GL" 2>/dev/null
+tail -60 "$GL" 2>/dev/null
+cp "$GL" /tmp/cmd/files/diag/game1.log 2>/dev/null
+cp /tmp/prev.log /tmp/cmd/files/diag/prev.log 2>/dev/null
+ls -la engine/out/build/preview 2>/dev/null | head -20
+cp -r engine/out/build/preview /tmp/cmd/files/preview 2>/dev/null
+python3 engine/tools/scene.py stop >/dev/null 2>&1 || true
+sleep 3
+echo "=== C1 PUSH $(date -u +%H:%M:%S) ==="
+push_now
+echo "=== C2 real export $(date -u +%H:%M:%S) ==="
+timeout 1500 python3 engine/tools/scene.py run engine/plans/build.export.json --export > /tmp/exp-build.log 2>&1; echo "exp_rc=$?"
+tail -25 /tmp/exp-build.log
+tail -40 "$GL" 2>/dev/null
+cp "$GL" /tmp/cmd/files/diag/game2.log 2>/dev/null
+cp /tmp/exp-build.log /tmp/cmd/files/diag/exp.log 2>/dev/null
+python3 engine/tools/scene.py stop >/dev/null 2>&1 || true
+ls -la engine/out/build/ 2>/dev/null | head -20
 enc build
-du -sh /tmp/cmd/files; ls -la /tmp/cmd/files/frames
-echo "=== R1 PUSH $(date -u +%H:%M:%S) ==="
+ls -la /tmp/cmd/files/frames /tmp/cmd/files/vid 2>/dev/null
+echo "=== C2 PUSH $(date -u +%H:%M:%S) ==="
 push_now
-echo "=== R2 record farm3 $(date -u +%H:%M:%S) ==="
-timeout 2400 python3 engine/tools/scene.py run engine/plans/farm_plan3.json --record --retakes 1 > /tmp/rec-farm3.log 2>&1; echo "rc=$?"
-tail -15 /tmp/rec-farm3.log
-python3 engine/tools/scene.py stop > /dev/null 2>&1 || true
-grep -E "SKULLS-COUNT" /tmp/rec-farm3.log | tail -4
-cp engine/out/farm3/replay.zip /tmp/cmd/files/replays/farm3_replay.zip 2>/dev/null
-cp engine/out/farm3/log.json /tmp/cmd/files/replays/farm3_log.json 2>/dev/null
-python3 - <<'PY'
-import json
-try:
-    d=json.load(open('engine/out/farm3/log.json'))
-    e=d.get('entities',{})
-    print('WITHER-ROWS',{k:len(v['rows']) for k,v in e.items() if k.startswith('wither_skeleton')})
-    print('GOLEM-ROWS',{k:len(v['rows']) for k,v in e.items() if 'golem' in k})
-    print('ATK',[x for x in d.get('events',[]) if 'atk' in x.get('name','')][:8])
-except Exception as ex:
-    print('LOG-READ-FAIL',ex)
-PY
-echo "=== R2 PUSH $(date -u +%H:%M:%S) ==="
-push_now
-echo "=== R3 export farm3 $(date -u +%H:%M:%S) ==="
-timeout 1200 python3 engine/tools/scene.py run engine/plans/farm3.export.json --export > /tmp/exp-farm3.log 2>&1; echo "rc=$?"
-tail -18 /tmp/exp-farm3.log
-enc farm3
-du -sh /tmp/cmd/files; ls -la /tmp/cmd/files/frames
 echo "=== ALL DONE $(date -u +%H:%M:%S) ==="
