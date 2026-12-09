@@ -1,5 +1,5 @@
 set -x
-ID=1796814188
+ID=1796816039
 sudo apt-get install -y -qq xserver-xorg-core xserver-xorg-video-dummy 2>&1 | tail -1
 cat > /tmp/dummy.conf <<'EOC'
 Section "Device"
@@ -57,20 +57,26 @@ enc () {
   cp engine/out/$plan/smooth.json /tmp/cmd/files/${plan}-smooth.json 2>/dev/null
   cp engine/out/$plan/cameras_used.json /tmp/cmd/files/${plan}-cameras_used.json 2>/dev/null
 }
-echo "=== Q0 START $(date -u +%H:%M:%S) fresh runner state ==="
-ls -la engine/out/ 2>/dev/null; ls -la engine/plans/skins/ 2>/dev/null
-echo "=== Q1 build record $(date -u +%H:%M:%S) ==="
-env -u VK_ICD_FILENAMES DISPLAY=:1 MESA_GL_VERSION_OVERRIDE=4.6 timeout 1200 python3 engine/tools/scene.py run engine/plans/build_plan.json --record --retakes 1 2>&1 | grep -vE "^    t=" | tail -20
-echo "=== Q1 end $(date -u +%H:%M:%S) ==="
-cp engine/out/build/replay.zip /tmp/cmd/files/replays/build_replay.zip 2>/dev/null
-cp engine/out/build/log.json /tmp/cmd/files/replays/build_log.json 2>/dev/null
-ls -la engine/out/build/ 2>/dev/null
+echo "=== R0 START $(date -u +%H:%M:%S) restore build replay from the results branch ==="
+mkdir -p engine/out/build
+git fetch "$REPO_URL" wither-out -q 2>&1 | tail -2
+git show FETCH_HEAD:out/1796814188/files/replays/build_replay.zip > engine/out/build/replay.zip
+git show FETCH_HEAD:out/1796814188/files/replays/build_log.json > engine/out/build/log.json
+ls -la engine/out/build/
+echo "=== R1 export build $(date -u +%H:%M:%S) ==="
+timeout 900 python3 engine/tools/scene.py run engine/plans/build.export.json --export > /tmp/exp-build.log 2>&1; echo "rc=$?"
+tail -18 /tmp/exp-build.log
+python3 engine/tools/scene.py stop > /dev/null 2>&1 || true
+ls -la engine/out/build/ | head -20
+enc build
+du -sh /tmp/cmd/files; ls -la /tmp/cmd/files/frames
+echo "=== R1 PUSH $(date -u +%H:%M:%S) ==="
 push_now
-echo "=== Q2 farm3 record $(date -u +%H:%M:%S) ==="
-env -u VK_ICD_FILENAMES DISPLAY=:1 MESA_GL_VERSION_OVERRIDE=4.6 timeout 1500 python3 engine/tools/scene.py run engine/plans/farm_plan3.json --record --retakes 1 2>&1 | grep -vE "^    t=" | tail -20
-echo "=== Q2 end $(date -u +%H:%M:%S) ==="
-cp engine/run/scene-engine/game.log /tmp/cmd/files/farm3-game.log 2>/dev/null
-grep -E "SKULLS-COUNT" /tmp/cmd/files/farm3-game.log | tail -4
+echo "=== R2 record farm3 $(date -u +%H:%M:%S) ==="
+timeout 2400 python3 engine/tools/scene.py run engine/plans/farm_plan3.json --record --retakes 1 > /tmp/rec-farm3.log 2>&1; echo "rc=$?"
+tail -15 /tmp/rec-farm3.log
+python3 engine/tools/scene.py stop > /dev/null 2>&1 || true
+grep -E "SKULLS-COUNT" /tmp/rec-farm3.log | tail -4
 cp engine/out/farm3/replay.zip /tmp/cmd/files/replays/farm3_replay.zip 2>/dev/null
 cp engine/out/farm3/log.json /tmp/cmd/files/replays/farm3_log.json 2>/dev/null
 python3 - <<'PY'
@@ -78,20 +84,17 @@ import json
 try:
     d=json.load(open('engine/out/farm3/log.json'))
     e=d.get('entities',{})
-    ws={k:len(v['rows']) for k,v in e.items() if k.startswith('wither_skeleton')}
-    go={k:len(v['rows']) for k,v in e.items() if 'golem' in k}
-    print('WITHER-ROWS', ws)
-    print('GOLEM-ROWS', go)
-    print('ATK', [x for x in d.get('events',[]) if 'atk' in x.get('name','')][:8])
-    print('N-ENTITIES', len(e))
+    print('WITHER-ROWS',{k:len(v['rows']) for k,v in e.items() if k.startswith('wither_skeleton')})
+    print('GOLEM-ROWS',{k:len(v['rows']) for k,v in e.items() if 'golem' in k})
+    print('ATK',[x for x in d.get('events',[]) if 'atk' in x.get('name','')][:8])
 except Exception as ex:
-    print('LOG-READ-FAIL', ex)
+    print('LOG-READ-FAIL',ex)
 PY
+echo "=== R2 PUSH $(date -u +%H:%M:%S) ==="
 push_now
-echo "=== Q3 exports $(date -u +%H:%M:%S) ==="
-env -u VK_ICD_FILENAMES DISPLAY=:1 MESA_GL_VERSION_OVERRIDE=4.6 timeout 1800 python3 engine/tools/scene.py run engine/plans/build.export.json engine/plans/farm3.export.json --export 2>&1 | grep -vE "^    t=" | tail -30
-echo "=== Q3 end $(date -u +%H:%M:%S) ==="
-enc build; enc farm3
+echo "=== R3 export farm3 $(date -u +%H:%M:%S) ==="
+timeout 1200 python3 engine/tools/scene.py run engine/plans/farm3.export.json --export > /tmp/exp-farm3.log 2>&1; echo "rc=$?"
+tail -18 /tmp/exp-farm3.log
+enc farm3
 du -sh /tmp/cmd/files; ls -la /tmp/cmd/files/frames
-push_now
 echo "=== ALL DONE $(date -u +%H:%M:%S) ==="
