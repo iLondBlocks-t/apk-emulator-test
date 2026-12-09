@@ -1,5 +1,5 @@
 set -x
-ID=1796822602
+ID=1796823427
 sudo apt-get install -y -qq xserver-xorg-core xserver-xorg-video-dummy 2>&1 | tail -1
 cat > /tmp/dummy.conf <<'EOC'
 Section "Device"
@@ -33,17 +33,21 @@ push_now () {
   [ -d .git ] || git init -q .
   git config user.email runner@local; git config user.name runner
   rm -rf out; mkdir -p "out/$ID"
-  cp /tmp/cmd/out.txt "out/$ID/out.txt" 2>/dev/null
+  sed -E 's#x-access-token:[^@]+@#x-access-token:REDACTED@#g' /tmp/cmd/out.txt > "out/$ID/out.txt" 2>/dev/null
   cp -r /tmp/cmd/files "out/$ID/files" 2>/dev/null || true
   echo "$ID" > done.id
   git add -A; git commit -q -m "res $ID $PUSHN" || true
   echo "PUSH-SIZE $(du -sh /tmp/outbox | cut -f1)"
-  for t in 1 2 3; do
-    if git push -f "https://x-access-token:${PAT}@github.com/${GITHUB_REPOSITORY}" "HEAD:refs/heads/wither-res-${ID}-${PUSHN}" 2>&1 | tail -4; then echo "PUSH-TRIED-${PUSHN}-${t}"; fi
-    git ls-remote "https://x-access-token:${PAT}@github.com/${GITHUB_REPOSITORY}" "refs/heads/wither-res-${ID}-${PUSHN}" | head -1
-    break
-  done
-  git push -f "https://x-access-token:${PAT}@github.com/${GITHUB_REPOSITORY}" HEAD:refs/heads/wither-out 2>&1 | tail -4
+  set +x
+  BR="wither-res-${ID}-${PUSHN}"
+  git push -f "https://x-access-token:${PAT}@github.com/${GITHUB_REPOSITORY}" "HEAD:refs/heads/$BR" > /tmp/push.log 2>&1
+  echo "PUSH-RC=$?"
+  sed -E 's#x-access-token:[^@]+@#x-access-token:REDACTED@#g' /tmp/push.log | tail -8
+  git ls-remote "https://x-access-token:${PAT}@github.com/${GITHUB_REPOSITORY}" "refs/heads/$BR" | sed -E 's#x-access-token:[^@]+@#REDACTED@#g' | head -2
+  git push -f "https://x-access-token:${PAT}@github.com/${GITHUB_REPOSITORY}" HEAD:refs/heads/wither-out > /tmp/push2.log 2>&1
+  echo "PUSH2-RC=$?"
+  sed -E 's#x-access-token:[^@]+@#x-access-token:REDACTED@#g' /tmp/push2.log | tail -8
+  set -x
   cd "$SCENE"
 }
 enc () {
