@@ -8,7 +8,10 @@
 - Footage: real game render from Flashback replays, no stock footage, no faked drops. The farm
   shots follow two wither skeletons that really spawned in the farm; the video does not show a kill
   or a skull drop, and no skull rate is claimed for our own run.
-- Character: iLondAgent with the classic Notch skin.
+- Character: the scene runs as iLondAgent with the classic Notch skin (set in the plan's looks),
+  but the finished cut contains no on-screen character. Every usable camera is a fixed camera, and
+  the first-person shots were unusable: dark, facing a wall, with the HUD and a tutorial overlay in
+  frame. That requirement is not met in this cut.
 
 ## Sign-off checklist
 - [x] 1080x1920 / 30 fps / H.264
@@ -18,3 +21,4 @@
 - [x] mechanics claims traceable to logs (take 1 and take 2 logs kept in FLASHBACK/original_recordings)
 - [x] shader limitation documented instead of faked
 - [ ] shaders in the picture (not possible on this runner)
+- [ ] the character visible on screen (no usable shot of iLondAgent in this cut)
