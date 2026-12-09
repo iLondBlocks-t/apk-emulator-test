@@ -10,6 +10,20 @@ curl -sL -o "$HOME/.minecraft/mods/sodium.jar" 'https://cdn.modrinth.com/data/AA
 curl -sL -o "$HOME/.minecraft/mods/iris.jar" 'https://cdn.modrinth.com/data/YL57xq9U/versions/Ca054sTe/iris-fabric-1.8.8%2Bmc1.21.4.jar'
 curl -sL -o "$HOME/.minecraft/mods/fabric-api.jar" 'https://cdn.modrinth.com/data/P7dR8mSH/versions/p96k10UR/fabric-api-0.119.4%2B1.21.4.jar'
 curl -sL -o "$HOME/.minecraft/shaderpacks/BSL_v10.1.9.zip" https://cdn.modrinth.com/data/Q1vvjJYV/versions/UOovZBcu/BSL_v10.1.9.zip
+# --- render resolution scale -------------------------------------------------
+# Sodium has no render-scale option (the upstream request is still open), so the
+# scale comes from Better Resolution: the 3D world renders at a percentage of the
+# window resolution and is upscaled, HUD stays sharp. Default 45%.
+RES="${MC_RES_SCALE:-45}"
+case "$RES" in ''|*[!0-9]*) RES=45 ;; esac
+if [ "$RES" -lt 10 ]; then RES=10; fi
+if [ "$RES" -gt 100 ]; then RES=100; fi
+curl -fsSL -o "$HOME/.minecraft/mods/better-resolution.jar" 'https://cdn.modrinth.com/data/tMBy5YgO/versions/jiK9RVJm/BetterResolution-1.1.0%2Bmc1.21.4.jar'
+echo "8963483139c41de71919f779edfde349067a78f7a7e603e891538e955eae39dcf1442d395e80d43ca4350344b013c86f76ab9ee40111241c8bab1c613c334b28  $HOME/.minecraft/mods/better-resolution.jar" | sha512sum -c - || echo "BETTER-RESOLUTION-CHECKSUM-MISMATCH"
+mkdir -p "$HOME/.minecraft/config"
+printf '{\n  "enabled": true,\n  "upscaleMode": "SMOOTH",\n  "resolutionPreset": "QUALITY",\n  "manualScale": true,\n  "scalePercent": %s\n}\n' "$RES" > "$HOME/.minecraft/config/betterresolution.json"
+echo "RENDER-SCALE ${RES}%"; cat "$HOME/.minecraft/config/betterresolution.json"
+
 ls -la "$HOME/.minecraft/mods" "$HOME/.minecraft/shaderpacks"
 echo MC-MODS-INSTALLED
 
