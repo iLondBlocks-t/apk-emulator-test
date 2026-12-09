@@ -246,4 +246,28 @@ drwxr-xr-x 5 runner runner    4096 Dec  9 14:37 ..
 + git config user.name runner
 + rm -rf out
 + mkdir -p out/1796826749
-+ sed -E 's#x-access-token:REDACTED@]+@#x-access-token:REDACTED@#g' /tmp/cmd/out.txt
++ sed -E 's#x-access-token:[^@]+@#x-access-token:REDACTED@#g' /tmp/cmd/out.txt
++ cp -r /tmp/cmd/files out/1796826749/files
++ echo 1796826749
++ git add -A
++ git commit -q -m 'res 1796826749 1'
+++ du -sh /tmp/outbox
+++ cut -f1
++ echo 'PUSH-SIZE 40M'
+PUSH-SIZE 40M
++ set +x
+PUSH-RC=0
+remote: 
+remote: Create a pull request for 'wither-res-1796826749-1-8167' on GitHub by visiting:        
+remote:      https://github.com/iLondBlocks-t/apk-emulator-test/pull/new/wither-res-1796826749-1-8167        
+remote: 
+To https://github.com/iLondBlocks-t/apk-emulator-test
+ * [new branch]      HEAD -> wither-res-1796826749-1-8167
+ea0d83625e50e69bec90392678ba0dc1816eaead	refs/heads/wither-res-1796826749-1-8167
+PUSH2-RC=0
+To https://github.com/iLondBlocks-t/apk-emulator-test
+ + 3e256d1...ea0d836 HEAD -> wither-out (forced update)
++ cd /home/runner/work/apk-emulator-test/apk-emulator-test/scene
+++ date -u +%H:%M:%S
++ echo '=== ALL DONE 14:37:57 ==='
+=== ALL DONE 14:37:57 ===
