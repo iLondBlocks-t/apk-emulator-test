@@ -1,5 +1,5 @@
 set -x
-ID=1796818810
+ID=1796820298
 sudo apt-get install -y -qq xserver-xorg-core xserver-xorg-video-dummy 2>&1 | tail -1
 cat > /tmp/dummy.conf <<'EOC'
 Section "Device"
@@ -27,8 +27,10 @@ pgrep -x Xorg >/dev/null || { sudo Xorg :1 -config /tmp/dummy.conf > /tmp/xorg.l
 SCENE=$(find /home/runner/work -maxdepth 4 -type d -name scene | head -1); cd "$SCENE" || exit 1
 mkdir -p /tmp/cmd/files/vid /tmp/cmd/files/frames /tmp/cmd/files/diag
 push_now () {
-  OB=/tmp/outbox; mkdir -p "$OB"
-  cd "$OB"; git init -q . 2>/dev/null; git config user.email runner@local; git config user.name runner
+  OB=/tmp/outbox; mkdir -p "$OB"; cd "$OB"
+  [ -d .git ] || git init -q .
+  git config user.email runner@local; git config user.name runner
+  git fetch "https://x-access-token:${PAT}@github.com/${GITHUB_REPOSITORY}" wither-out -q 2>/dev/null && git reset -q --hard FETCH_HEAD 2>/dev/null
   rm -rf "out/$ID"; mkdir -p "out/$ID"
   cp /tmp/cmd/out.txt "out/$ID/out.txt" 2>/dev/null
   cp -r /tmp/cmd/files "out/$ID/files" 2>/dev/null || true
@@ -53,13 +55,12 @@ enc () {
   cp engine/out/$plan/smooth.json /tmp/cmd/files/${plan}-smooth.json 2>/dev/null
   cp engine/out/$plan/cameras_used.json /tmp/cmd/files/${plan}-cameras_used.json 2>/dev/null
 }
-echo "=== C0 clean stale state $(date -u +%H:%M:%S) ==="
+echo "=== G0 clean stale state $(date -u +%H:%M:%S) ==="
 pkill -f 'engine/tools/scene.py' 2>/dev/null; pkill -f 'net.fabricmc' 2>/dev/null; pkill -f 'flashback' 2>/dev/null
 sleep 5
-find "$SCENE/engine/run" -maxdepth 1 -name '.game-lock' -print -delete 2>/dev/null
-find "$SCENE/engine/run" -maxdepth 2 -name 'game.pid' -print 2>/dev/null
-cat "$SCENE/engine/run/scene-engine/game.pid" 2>/dev/null
-rm -f "$SCENE/engine/run/scene-engine/game.pid"
+rm -f "$SCENE/engine/run/.game-lock" "$SCENE/engine/run/scene-engine/game.pid"
+echo "=== G0b glxinfo $(date -u +%H:%M:%S) ==="
+DISPLAY=:1 glxinfo -B 2>&1 | grep -E "OpenGL renderer|OpenGL core profile version|OpenGL version" | head -5
 mkdir -p engine/plans/skins && cp /tmp/cmd/payload/notch.png engine/plans/skins/
 sed -i 's/\.withSuppressedOutput()//' engine/src/main/java/dev/sceneengine/Director.java
 sed -i 's/"wide": ("Actor",/"wide": ("iLondAgent",/' engine/tools/scene.py
@@ -68,33 +69,30 @@ mkdir -p engine/out/build
 cp /tmp/cmd/payload/build_replay.zip engine/out/build/replay.zip
 cp /tmp/cmd/payload/build_log.json engine/out/build/log.json
 ls -la engine/out/build/
-echo "=== C0b doctor $(date -u +%H:%M:%S) ==="
-timeout 240 python3 engine/tools/scene.py doctor > /tmp/doctor.log 2>&1; echo "doctor_rc=$?"
-tail -30 /tmp/doctor.log
-cp /tmp/doctor.log /tmp/cmd/files/diag/doctor.log 2>/dev/null
-echo "=== C1 preview $(date -u +%H:%M:%S) ==="
-timeout 700 python3 engine/tools/scene.py run engine/plans/build.export.json --preview > /tmp/prev.log 2>&1; echo "prev_rc=$?"
-tail -40 /tmp/prev.log
-GL="$SCENE/engine/run/scene-engine/game.log"; echo "GAMELOG=$GL"; ls -la "$GL" 2>/dev/null
-tail -60 "$GL" 2>/dev/null
+echo "=== G1 preview $(date -u +%H:%M:%S) ==="
+env -u VK_ICD_FILENAMES DISPLAY=:1 MESA_GL_VERSION_OVERRIDE=4.6 timeout 500 python3 engine/tools/scene.py run engine/plans/build.export.json --preview > /tmp/prev.log 2>&1; echo "prev_rc=$?"
+tail -30 /tmp/prev.log
+GL="$SCENE/engine/run/scene-engine/game.log"
+grep -cE "Failed to create backend|Couldn't find matching GLX visual" "$GL" 2>/dev/null
+tail -25 "$GL" 2>/dev/null
 cp "$GL" /tmp/cmd/files/diag/game1.log 2>/dev/null
 cp /tmp/prev.log /tmp/cmd/files/diag/prev.log 2>/dev/null
 ls -la engine/out/build/preview 2>/dev/null | head -20
 cp -r engine/out/build/preview /tmp/cmd/files/preview 2>/dev/null
-python3 engine/tools/scene.py stop >/dev/null 2>&1 || true
+env -u VK_ICD_FILENAMES DISPLAY=:1 python3 engine/tools/scene.py stop >/dev/null 2>&1 || true
 sleep 3
-echo "=== C1 PUSH $(date -u +%H:%M:%S) ==="
+echo "=== G1 PUSH $(date -u +%H:%M:%S) ==="
 push_now
-echo "=== C2 real export $(date -u +%H:%M:%S) ==="
-timeout 1500 python3 engine/tools/scene.py run engine/plans/build.export.json --export > /tmp/exp-build.log 2>&1; echo "exp_rc=$?"
+echo "=== G2 real export $(date -u +%H:%M:%S) ==="
+env -u VK_ICD_FILENAMES DISPLAY=:1 MESA_GL_VERSION_OVERRIDE=4.6 timeout 1200 python3 engine/tools/scene.py run engine/plans/build.export.json --export > /tmp/exp-build.log 2>&1; echo "exp_rc=$?"
 tail -25 /tmp/exp-build.log
-tail -40 "$GL" 2>/dev/null
+tail -30 "$GL" 2>/dev/null
 cp "$GL" /tmp/cmd/files/diag/game2.log 2>/dev/null
 cp /tmp/exp-build.log /tmp/cmd/files/diag/exp.log 2>/dev/null
-python3 engine/tools/scene.py stop >/dev/null 2>&1 || true
+env -u VK_ICD_FILENAMES DISPLAY=:1 python3 engine/tools/scene.py stop >/dev/null 2>&1 || true
 ls -la engine/out/build/ 2>/dev/null | head -20
 enc build
 ls -la /tmp/cmd/files/frames /tmp/cmd/files/vid 2>/dev/null
-echo "=== C2 PUSH $(date -u +%H:%M:%S) ==="
+echo "=== G2 PUSH $(date -u +%H:%M:%S) ==="
 push_now
 echo "=== ALL DONE $(date -u +%H:%M:%S) ==="
