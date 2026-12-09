@@ -1,0 +1,62 @@
+[
+ {
+  "video": "/home/runner/work/apk-emulator-test/apk-emulator-test/scene/engine/out/farm3/pen_close.mp4",
+  "fps": 30.0,
+  "frames": 449,
+  "frozen_share": 0.0,
+  "frozen_s": [],
+  "backward_s": [],
+  "lurch_s": [],
+  "lurch_size": [],
+  "skipped": 0,
+  "verdict": "OK"
+ },
+ {
+  "video": "/home/runner/work/apk-emulator-test/apk-emulator-test/scene/engine/out/farm3/portal_front.mp4",
+  "fps": 30.0,
+  "frames": 601,
+  "frozen_share": 0.0,
+  "frozen_s": [],
+  "backward_s": [],
+  "lurch_s": [],
+  "lurch_size": [],
+  "skipped": 0,
+  "verdict": "OK"
+ },
+ {
+  "video": "/home/runner/work/apk-emulator-test/apk-emulator-test/scene/engine/out/farm3/corridor_wide.mp4",
+  "fps": 30.0,
+  "frames": 451,
+  "frozen_share": 0.0,
+  "frozen_s": [],
+  "backward_s": [],
+  "lurch_s": [],
+  "lurch_size": [],
+  "skipped": 0,
+  "verdict": "OK"
+ },
+ {
+  "video": "/home/runner/work/apk-emulator-test/apk-emulator-test/scene/engine/out/farm3/kill_pov.mp4",
+  "fps": 30.0,
+  "frames": 451,
+  "frozen_share": 0.002,
+  "frozen_s": [
+   8.4
+  ],
+  "backward_s": [],
+  "lurch_s": [
+   3.4,
+   5.4,
+   9.27,
+   10.37
+  ],
+  "lurch_size": [
+   1.6,
+   1.7,
+   1.5,
+   1.0
+  ],
+  "skipped": 0,
+  "verdict": "FAIL"
+ }
+]
