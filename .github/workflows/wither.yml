@@ -13,11 +13,13 @@ jobs:
     timeout-minutes: 360
     env:
       REPO_URL: https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}
+      LIBGL_ALWAYS_SOFTWARE: "1"
+      VK_ICD_FILENAMES: /usr/share/vulkan/icd.d/lvp_icd.x86_64.json
     steps:
       - name: System deps
         run: |
           sudo apt-get update -qq
-          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq xvfb mesa-utils libgl1-mesa-dri libglx-mesa0 libopenal1 ffmpeg xdotool python3 python3-pip python3-venv jq git curl unzip netpbm fonts-noto-core
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq xvfb mesa-utils libgl1-mesa-dri libglx-mesa0 libopenal1 ffmpeg xdotool python3 python3-pip python3-venv jq git curl unzip netpbm fonts-noto-core mesa-vulkan-drivers vulkan-tools
           ffmpeg -version | head -1
       - name: Clone Scene Engine
         run: git clone --depth 1 https://github.com/tenaxtime/claude-mc-shorts scene
