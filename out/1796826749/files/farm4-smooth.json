@@ -1,0 +1,52 @@
+[
+ {
+  "video": "/home/runner/work/apk-emulator-test/apk-emulator-test/scene/engine/out/farm4/pen_two.mp4",
+  "fps": 30.0,
+  "frames": 331,
+  "frozen_share": 0.0,
+  "frozen_s": [],
+  "backward_s": [],
+  "lurch_s": [],
+  "lurch_size": [],
+  "skipped": 0,
+  "verdict": "OK"
+ },
+ {
+  "video": "/home/runner/work/apk-emulator-test/apk-emulator-test/scene/engine/out/farm4/pen_wide.mp4",
+  "fps": 30.0,
+  "frames": 451,
+  "frozen_share": 0.0,
+  "frozen_s": [],
+  "backward_s": [],
+  "lurch_s": [],
+  "lurch_size": [],
+  "skipped": 0,
+  "verdict": "OK"
+ },
+ {
+  "video": "/home/runner/work/apk-emulator-test/apk-emulator-test/scene/engine/out/farm4/pen_close.mp4",
+  "fps": 30.0,
+  "frames": 511,
+  "frozen_share": 0.333,
+  "frozen_s": [
+   12.4
+  ],
+  "backward_s": [],
+  "lurch_s": [],
+  "lurch_size": [],
+  "skipped": 0,
+  "verdict": "FAIL"
+ },
+ {
+  "video": "/home/runner/work/apk-emulator-test/apk-emulator-test/scene/engine/out/farm4/golem_bait.mp4",
+  "fps": 30.0,
+  "frames": 451,
+  "frozen_share": 0.0,
+  "frozen_s": [],
+  "backward_s": [],
+  "lurch_s": [],
+  "lurch_size": [],
+  "skipped": 0,
+  "verdict": "OK"
+ }
+]
