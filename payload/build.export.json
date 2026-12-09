@@ -353,10 +353,7 @@
    ],
    "fov": 60,
    "from": 60,
-   "to": 80,
-   "width": 270,
-   "height": 480,
-   "fps": 10
+   "to": 72
   },
   {
    "name": "wide",

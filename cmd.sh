@@ -59,9 +59,8 @@ enc () {
 }
 echo "=== R0 START $(date -u +%H:%M:%S) restore build replay from the results branch ==="
 mkdir -p engine/out/build
-git fetch "$REPO_URL" wither-out -q 2>&1 | tail -2
-git show FETCH_HEAD:out/1796814188/files/replays/build_replay.zip > engine/out/build/replay.zip
-git show FETCH_HEAD:out/1796814188/files/replays/build_log.json > engine/out/build/log.json
+cp /tmp/cmd/payload/build_replay.zip engine/out/build/replay.zip
+cp /tmp/cmd/payload/build_log.json engine/out/build/log.json
 ls -la engine/out/build/
 echo "=== R1 export build $(date -u +%H:%M:%S) ==="
 timeout 900 python3 engine/tools/scene.py run engine/plans/build.export.json --export > /tmp/exp-build.log 2>&1; echo "rc=$?"
