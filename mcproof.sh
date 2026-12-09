@@ -10,5 +10,11 @@ xdotool key F3
 sleep 5
 xwd -root -silent | xwdtopnm 2>/dev/null | pnmtopng > $HOME/mc-proof/title.png
 grep -m3 -iE "sodium|iris|flashback" $HOME/mc-proof/client.log
+echo "--- fabric load line ---"
+grep -m1 -E 'Loading [0-9]+ mods' $HOME/mc-proof/client.log
+echo "--- loaded mod ids ---"
+grep -oE '^\s+- [a-z0-9_+-]+ [0-9]' $HOME/mc-proof/client.log | head -80
+echo "--- resolutioncontrol in log ---"
+grep -icE 'resolutioncontrol' $HOME/mc-proof/client.log
 tail -3 $HOME/mc-proof/client.log
 pkill -u $(id -u) -f KnotClient; pkill -u $(id -u) -x java; pkill -u $(id -u) Xvfb; true
