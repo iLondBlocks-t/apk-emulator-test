@@ -68,6 +68,4 @@ maxFps:60
 graphicsMode:0
 soundCategory_master:0.0
 OPT
-
-curl -sL $B/bedrock.sh -o /tmp/bedrock.sh && bash /tmp/bedrock.sh 2>&1 | tail -5 || true
 echo MCPREP-FARM-DONE
