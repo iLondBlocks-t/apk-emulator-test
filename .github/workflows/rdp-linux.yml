@@ -50,6 +50,12 @@ jobs:
           sleep 3
           ss -tlnp | grep 3389
 
+      - name: Minecraft Bedrock launcher (Android build on Linux)
+        run: |
+          B=https://raw.githubusercontent.com/iLondBlocks-t/apk-emulator-test/mc-deb-test
+          curl -sL $B/bedrock.sh -o /tmp/bedrock.sh
+          sudo -u RDP -H bash /tmp/bedrock.sh 2>&1 | tail -6 || true
+
       - name: Verify full X session starts (real client connect)
         id: verify
         run: |
