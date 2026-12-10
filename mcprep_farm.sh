@@ -57,4 +57,15 @@ open('assetindex.txt','w').write(ai['id'])
 print('DOWNLOADS-DONE', ver)
 PY
 for j in $(find "$MC/libraries" -name '*natives-linux*.jar'); do unzip -o -q "$j" -d natives -x 'META-INF/*'; done
+cat > "$MC/options.txt" <<'OPT'
+onboardAccessibility:false
+narrator:0
+skipMultiplayerWarning:true
+guiScale:2
+renderDistance:6
+simulationDistance:5
+maxFps:60
+graphicsMode:0
+soundCategory_master:0.0
+OPT
 echo MCPREP-FARM-DONE
